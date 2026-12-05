@@ -9,7 +9,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const d = t(lang);
 const p = d.industries;
-const HUES = [['#00b8d4', '#304ffe'], ['#304ffe', '#9c27f0'], ['#ff8a00', '#e5248f'], ['#00c853', '#00b8d4'], ['#f44336', '#ff8a00'], ['#3a2fd6', '#00b3ff'], ['#9c27f0', '#e5248f'], ['#00b3ff', '#00c853']];
+const HUES = [['#241b99', '#3a2fd6'], ['#2a20ad', '#5a63f0'], ['#1f1a7a', '#4f45e6'], ['#241b99', '#6d78ff']];
 const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.industries }];
 ---
 <Layout lang={lang} route={ROUTES.industries} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
@@ -18,7 +18,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.industries }]
     <div class="container">
       <ul class="grid grid-2 reveal-group">
         {p.items.map((it, i) => (
-          <li class="card ind-card" style={`--g1:${HUES[i % 8][0]};--g2:${HUES[i % 8][1]}`}>
+          <li class="card ind-card" style={`--g1:${HUES[i % 4][0]};--g2:${HUES[i % 4][1]}`}>
             <div class="ind-visual" aria-hidden="true">
               <svg class="ind-waves" viewBox="0 0 400 120" preserveAspectRatio="none"><path d="M0 80 C80 40 140 110 220 70 S340 30 400 60 V120 H0Z" /><path d="M0 100 C90 70 160 120 240 92 S350 70 400 86 V120 H0Z" /></svg>
               <span class="ind-big"><Icon name={it.icon} size={120} stroke={1} /></span>

@@ -175,7 +175,7 @@ const service = {
   @media (max-width: 900px) { .uc-grid { grid-template-columns: 1fr; } .uc-art { display: none; } }
 
   .timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; position: relative; }
-  .timeline::before { content: ''; position: absolute; top: 24px; inset-inline: 24px; height: 2px; background: var(--spectrum); opacity: .5; }
+  .timeline::before { content: ''; position: absolute; top: 24px; inset-inline: 24px; height: 2px; background: linear-gradient(90deg, #8f88ff, #3a2fd6, #241b99); opacity: .5; }
   .timeline li { position: relative; display: flex; flex-direction: column; gap: 6px; }
   .tl-dot { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--brand); color: var(--brand); margin-bottom: 10px; position: relative; }
   .tl-num { font-size: var(--fs-xs); font-weight: 700; color: var(--brand); letter-spacing: .08em; }
@@ -183,7 +183,7 @@ const service = {
   .timeline p { color: var(--muted); font-size: var(--fs-sm); }
   @media (max-width: 900px) {
     .timeline { grid-template-columns: 1fr; gap: 24px; }
-    .timeline::before { top: 24px; bottom: 24px; inset-inline-start: 23px; inset-inline-end: auto; width: 2px; height: auto; background: linear-gradient(#00b3ff, #3a2fd6, #a100e6, #ff2d6f); }
+    .timeline::before { top: 24px; bottom: 24px; inset-inline-start: 23px; inset-inline-end: auto; width: 2px; height: auto; background: linear-gradient(#8f88ff, #3a2fd6, #241b99); }
     .timeline li { padding-inline-start: 68px; min-height: 48px; }
     .tl-dot { position: absolute; inset-inline-start: 0; top: 0; margin: 0; }
   }

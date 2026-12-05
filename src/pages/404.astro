@@ -155,10 +155,10 @@ const data = { routes, langs: AVAILABLE_LANGS, def: DEFAULT_LANG, i18n };
   .nf-wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
   .code-pill { display: inline-flex; align-items: center; gap: 10px; font: 600 .75rem/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .08em; color: #ffb4c4; padding: 8px 14px; border-radius: 999px; border: 1px solid #ff2d6f55; background: #ff2d6f14; }
   .dot { width: 8px; height: 8px; border-radius: 50%; background: #ff2d6f; box-shadow: 0 0 0 4px #ff2d6f33; animation: blink 1.4s infinite; }
-  .glitch { position: relative; margin: 18px 0 8px; font: 800 clamp(6rem, 16vw, 11rem)/.9 var(--font-sans); letter-spacing: -.06em; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
+  .glitch { position: relative; margin: 18px 0 8px; font: 800 clamp(6rem, 16vw, 11rem)/.9 var(--font-sans); letter-spacing: -.06em; background: linear-gradient(135deg, #ffffff 0%, #c9c5ff 40%, #7d74ff 75%, #4f45e6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
   .glitch::before, .glitch::after { content: attr(data-text); position: absolute; inset: 0; background: inherit; -webkit-background-clip: text; background-clip: text; }
-  .glitch::before { color: #00e5ff; -webkit-text-fill-color: #00e5ffaa; clip-path: inset(10% 0 60% 0); animation: g1 3s infinite steps(1); }
-  .glitch::after { -webkit-text-fill-color: #ff2d6faa; clip-path: inset(55% 0 15% 0); animation: g2 2.6s infinite steps(1); }
+  .glitch::before { color: #00e5ff; -webkit-text-fill-color: #8f88ffaa; clip-path: inset(10% 0 60% 0); animation: g1 3s infinite steps(1); }
+  .glitch::after { -webkit-text-fill-color: #5a63f0aa; clip-path: inset(55% 0 15% 0); animation: g2 2.6s infinite steps(1); }
   .nf h1 { color: #fff; font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); }
   .nf .lead { color: var(--on-dark-muted); margin-top: 14px; max-width: 46ch; }
   .suggest { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 18px; font: 500 .95rem ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #c9cfff; }
