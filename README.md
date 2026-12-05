@@ -3,7 +3,7 @@
 Website of **Seaneb.Net**, the custom software development division of Seaneb Technologies Pvt Ltd.
 Live at <https://www.seaneb.net>.
 
-- **Stack:** [Astro](https://astro.build) static site, no client framework, about 4 KB of JavaScript (header menus and theme toggle).
+- **Stack:** [Astro](https://astro.build) static site, no client framework, about 3 KB of inline JavaScript (header menus and theme toggle).
 - **Languages (10):** English (default, at `/`), Russian `/ru/`, German `/de/`, French `/fr/`, Italian `/it/`, Spanish `/es/`, Polish `/pl/`, Romanian `/ro/`, Dutch `/nl/`, Arabic `/ar/` (Modern Standard Arabic for the Gulf, right-to-left).
 - **Design:** the Seaneb design system from seaneb.org (tokens, header, mega-menu, footer), with light and dark themes that follow the OS by default. The header button cycles System, Light and Dark.
 - **SEO:** canonical URLs, `hreflang` alternates plus `x-default`, an i18n XML sitemap, Open Graph and Twitter cards, and JSON-LD (Organization with parent organization, WebSite, Service, FAQPage, BreadcrumbList).
