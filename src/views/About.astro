@@ -35,7 +35,7 @@ const aboutLd = { '@type': 'AboutPage', name: p.title, url: new URL(url(lang, RO
   <section class="section-alt" aria-labelledby="values-title">
     <div class="container">
       <div class="section-head"><h2 id="values-title">{p.valuesTitle}</h2></div>
-      <ul class="grid grid-4 reveal-group">
+      <ul class="grid grid-4 reveal-group facets">
         {p.values.map((v, i) => <li class="card"><span class="icon-tile"><Icon name={VALUE_ICONS[i]} size={24} /></span><h3>{v.title}</h3><p>{v.text}</p></li>)}
       </ul>
     </div>

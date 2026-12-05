@@ -41,7 +41,7 @@ const contactLd = { '@type': 'ContactPage', name: p.title, url: new URL(url(lang
       </div>
       <aside class="card brief" aria-labelledby="brief-title">
         <h2 id="brief-title" class="h3">{p.briefTitle}</h2>
-        <ul class="brief-list">{p.brief.map((b, i) => <li><span class="icon-tile"><Icon name={CONTACT_BRIEF_ICONS[i] ?? 'tickCircle'} size={18} /></span>{b}</li>)}</ul>
+        <ul class="brief-list facets">{p.brief.map((b, i) => <li><span class="icon-tile"><Icon name={CONTACT_BRIEF_ICONS[i] ?? 'tickCircle'} size={18} /></span>{b}</li>)}</ul>
         <a href={`mailto:${EMAIL}`} class="btn btn-secondary">{d.ui.getQuote}</a>
       </aside>
     </div>

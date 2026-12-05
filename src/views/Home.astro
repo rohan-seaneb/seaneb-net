@@ -36,7 +36,7 @@ const h = d.home;
         </ul>
       </div>
 
-      <div class="hero-visual" role="img" aria-label={h.visualLabel}>
+      <div class="hero-visual facets" role="img" aria-label={h.visualLabel}>
         <div class="editor" dir="ltr">
           <div class="editor-bar"><span></span><span></span><span></span><em>orders.service.ts</em></div>
           <pre class="editor-code" aria-hidden="true"><code><i class="c-k">export async function</i> <i class="c-f">createOrder</i>(input: <i class="c-t">OrderInput</i>) {'{'}
@@ -83,7 +83,7 @@ const h = d.home;
         <p class="eyebrow">{h.aiEyebrow}</p>
         <h2 id="ai-title">{h.aiTitle}</h2>
         <p class="lead">{h.aiLead}</p>
-        <ul class="ai-points reveal-group">
+        <ul class="ai-points reveal-group facets">
           {h.aiPoints.map((p, i) => <li><span class="icon-tile icon-grad"><Icon name={AI_HOME_ICONS[i]} size={20} /></span><span>{p}</span></li>)}
         </ul>
         <a href={url(lang, ROUTES.ai)} class="btn btn-light">{h.aiCta}<Icon name="arrow" size={18} class="flip" /></a>
@@ -99,7 +99,7 @@ const h = d.home;
         <h2 id="why-title">{h.whyTitle}</h2>
         <p class="lead">{h.whyLead}</p>
       </div>
-      <ul class="grid grid-3 reveal-group">
+      <ul class="grid grid-3 reveal-group facets">
         {h.why.map((w, i) => (
           <li class="card card-glow"><span class="icon-tile"><Icon name={WHY_ICONS[i]} size={24} /></span><h3>{w.title}</h3><p>{w.text}</p></li>
         ))}
@@ -115,7 +115,7 @@ const h = d.home;
         <h2 id="process-title">{h.processTitle}</h2>
         <p class="lead">{h.processLead}</p>
       </div>
-      <ol class="steps reveal-group">
+      <ol class="steps reveal-group facets">
         {h.process.map((p, i) => (
           <li class="step"><span class="step-num num">{String(i + 1).padStart(2, '0')}</span><h3>{p.title}</h3><p>{p.text}</p></li>
         ))}
@@ -133,7 +133,7 @@ const h = d.home;
         </div>
         <a href={url(lang, ROUTES.industries)} class="link-arrow">{d.ui.industries}<Icon name="arrow" size={16} class="flip" /></a>
       </div>
-      <ul class="grid grid-4 reveal-group">
+      <ul class="grid grid-4 reveal-group facets">
         {d.industries.items.map((it) => (
           <li class="card ind"><span class="icon-tile"><Icon name={it.icon} size={24} /></span><h3>{it.name}</h3><p>{it.text}</p></li>
         ))}
@@ -160,7 +160,7 @@ const h = d.home;
         <h2 id="models-title">{h.modelsTitle}</h2>
         <p class="lead">{h.modelsLead}</p>
       </div>
-      <ul class="grid grid-3 reveal-group">
+      <ul class="grid grid-3 reveal-group facets">
         {d.hire.models.map((m) => (
           <li class="card model">
             <span class="badge">{m.best}</span>
@@ -182,7 +182,7 @@ const h = d.home;
   .hero-bg { pointer-events: none; position: absolute; inset: 0; }
   .orb { filter: blur(80px); border-radius: 50%; position: absolute; }
   .orb-a { background: var(--spectrum-conic); opacity: .22; width: 520px; height: 520px; top: -140px; inset-inline-end: -80px; }
-  .orb-b { opacity: .1; background: #3a2fd6; width: 420px; height: 420px; bottom: -220px; inset-inline-start: -160px; }
+  .orb-b { opacity: .1; background: #304ffe; width: 420px; height: 420px; bottom: -220px; inset-inline-start: -160px; }
   .grid-lines { background-image: linear-gradient(90deg, var(--grid-line) 1px, transparent 1px), linear-gradient(var(--grid-line) 1px, transparent 1px); background-size: 56px 56px; position: absolute; inset: 0; -webkit-mask-image: radial-gradient(at 70% 30%, #000 0%, transparent 65%); mask-image: radial-gradient(at 70% 30%, #000 0%, transparent 65%); }
   .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: clamp(32px, 4.5vw, 56px); display: grid; position: relative; }
   .hero-title { margin-top: 24px; }

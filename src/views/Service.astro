@@ -30,7 +30,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, hre
   <section aria-labelledby="offer-title">
     <div class="container">
       <div class="section-head"><h2 id="offer-title">{d.services.offeringsTitle}</h2></div>
-      <ul class="grid grid-3 reveal-group">
+      <ul class="grid grid-3 reveal-group facets">
         {s.offerings.map((o, i) => (
           <li class="card card-glow"><span class="icon-tile"><Icon name={icons[i] ?? s.icon} size={24} /></span><h3>{o.title}</h3><p>{o.text}</p></li>
         ))}
@@ -42,7 +42,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, hre
     <div class="container out-grid">
       <div>
         <div class="section-head"><h2 id="out-title">{d.services.outcomesTitle}</h2></div>
-        <ul class="check-list outcomes reveal-group">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
+        <ul class="check-list outcomes reveal-group facets">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
       </div>
       <div class="out-visual reveal"><Mockup kind={SERVICE_MOCKUP[slug] ?? 'dashboard'} /></div>
     </div>

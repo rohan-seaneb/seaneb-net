@@ -9,16 +9,15 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const d = t(lang);
 const p = d.industries;
-const HUES = [['#241b99', '#3a2fd6'], ['#2a20ad', '#5a63f0'], ['#1f1a7a', '#4f45e6'], ['#241b99', '#6d78ff']];
 const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.industries }];
 ---
 <Layout lang={lang} route={ROUTES.industries} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
   <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'globe', sats: ['health', 'bank', 'cart', 'truck', 'factory', 'plane'] }} />
   <section>
     <div class="container">
-      <ul class="grid grid-2 reveal-group">
+      <ul class="grid grid-2 reveal-group facets">
         {p.items.map((it, i) => (
-          <li class="card ind-card" style={`--g1:${HUES[i % 4][0]};--g2:${HUES[i % 4][1]}`}>
+          <li class="card ind-card">
             <div class="ind-visual" aria-hidden="true">
               <svg class="ind-waves" viewBox="0 0 400 120" preserveAspectRatio="none"><path d="M0 80 C80 40 140 110 220 70 S340 30 400 60 V120 H0Z" /><path d="M0 100 C90 70 160 120 240 92 S350 70 400 86 V120 H0Z" /></svg>
               <span class="ind-big"><Icon name={it.icon} size={120} stroke={1} /></span>
@@ -41,13 +40,13 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.industries }]
   :lang(ar) .ex-title { letter-spacing: 0; }
   .check-list { font-size: var(--fs-sm); color: var(--ink); }
   .ind-card { padding-top: 0; }
-  .ind-visual { position: relative; height: 130px; margin: 0 calc(-1 * clamp(22px, 2.6vw, 32px)) 8px; background: linear-gradient(120deg, var(--g1), var(--g2)); overflow: hidden; }
+  .ind-visual { position: relative; height: 130px; margin: 0 calc(-1 * clamp(22px, 2.6vw, 32px)) 8px; background: radial-gradient(90% 140% at 100% 0%, color-mix(in srgb, var(--f2) 85%, #fff) 0%, transparent 55%), linear-gradient(120deg, color-mix(in srgb, var(--f1) 88%, #000), var(--f2)); overflow: hidden; }
   .ind-visual::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(#ffffff40 1px, transparent 1px); background-size: 14px 14px; }
   .ind-waves { position: absolute; inset: auto 0 0; width: 100%; height: 70px; }
   .ind-waves path { fill: #ffffff1f; }
   .ind-waves path + path { fill: #ffffff26; }
   .ind-big { position: absolute; inset-inline-end: 16px; top: 50%; transform: translateY(-50%) rotate(-8deg); color: #ffffff4d; transition: transform .5s ease; }
   .ind-card:hover .ind-big { transform: translateY(-50%) rotate(0) scale(1.06); }
-  .ind-tile { position: absolute; inset-inline-start: clamp(22px, 2.6vw, 32px); bottom: 18px; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: #ffffffe6; color: var(--g2); box-shadow: 0 10px 24px -10px #0006; }
+  .ind-tile { position: absolute; inset-inline-start: clamp(22px, 2.6vw, 32px); bottom: 18px; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: #ffffffe6; color: color-mix(in srgb, var(--f1) 75%, #000); box-shadow: 0 10px 24px -10px #0006; }
   :root[data-theme='dark'] .ind-tile, .ind-tile { backdrop-filter: blur(4px); }
 </style>

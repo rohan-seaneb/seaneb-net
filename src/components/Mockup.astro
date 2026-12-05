@@ -20,15 +20,15 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
         </aside>
         <div class="dash-main">
           <div class="kpis">
-            {[['coins', 'a'], ['users', 'b'], ['activity', 'c']].map(([n, c]) => (
+            {[['coins', 'a facet-1'], ['users', 'b facet-2'], ['activity', 'c facet-4']].map(([n, c]) => (
               <div class:list={['kpi', c]}><span class="kpi-ic"><Icon name={n} size={14} /></span><span class="sk w40"></span><span class="sk big w60"></span></div>
             ))}
           </div>
           {kind === 'dashboard' ? (
             <div class="panel chart">
               <svg viewBox="0 0 300 110" preserveAspectRatio="none">
-                <defs><linearGradient id="mk-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2fd6" stop-opacity=".35" /><stop offset="1" stop-color="#3a2fd6" stop-opacity="0" /></linearGradient>
-                <linearGradient id="mk-line" x1="0" x2="1"><stop offset="0" stop-color="#8f88ff" /><stop offset=".5" stop-color="#3a2fd6" /><stop offset="1" stop-color="#241b99" /></linearGradient></defs>
+                <defs><linearGradient id="mk-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#304ffe" stop-opacity=".35" /><stop offset="1" stop-color="#304ffe" stop-opacity="0" /></linearGradient>
+                <linearGradient id="mk-line" x1="0" x2="1"><stop offset="0" stop-color="#7a8cff" /><stop offset=".5" stop-color="#304ffe" /><stop offset="1" stop-color="#1a35d1" /></linearGradient></defs>
                 <path d="M0 90 C30 80 45 60 75 66 S120 40 150 48 S200 20 225 30 S270 12 300 8 V110 H0Z" fill="url(#mk-area)" />
                 <path d="M0 90 C30 80 45 60 75 66 S120 40 150 48 S200 20 225 30 S270 12 300 8" fill="none" stroke="url(#mk-line)" stroke-width="3" />
                 <path d="M0 98 C40 95 70 88 110 90 S180 80 220 78 S270 70 300 66" fill="none" stroke="var(--line-strong)" stroke-width="2" stroke-dasharray="5 5" />
@@ -116,7 +116,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
     <div class="board">
       <div class="frame f1"><span class="fr-hero"></span><span class="sk w70"></span><span class="sk w50"></span><span class="fr-btn"></span></div>
       <div class="frame f2"><div class="wire"><span></span><span></span><span></span><span></span></div><span class="sk w60"></span><span class="sk w40"></span></div>
-      <div class="swatches">{['#241b99', '#3a2fd6', '#5a63f0', '#a29cff', '#1f2333', '#eceffa'].map((c) => <span style={`background:${c}`}></span>)}</div>
+      <div class="swatches">{['#304ffe', '#00b8d4', '#00c853', '#ffd600', '#f44336', '#e5248f'].map((c) => <span style={`background:${c}`}></span>)}</div>
       <div class="type-spec"><b></b><span class="sk w70"></span><span class="sk w50"></span></div>
       <svg class="cursor" viewBox="0 0 24 24"><path d="M4 3l7 17 2.5-7L21 10.5z" /></svg>
       <span class="sel"></span>
@@ -144,7 +144,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
       <span class="arrow-big"><Icon name="arrow" size={22} class="flip" /></span>
       <div class="new">
         <div class="win-bar"><i></i><i></i><i></i></div>
-        <div class="kpis two">{['gauge', 'shield'].map((n) => <div class="kpi"><span class="kpi-ic"><Icon name={n} size={14} /></span><span class="sk w40"></span><span class="sk big w60"></span></div>)}</div>
+        <div class="kpis two">{['gauge', 'shield'].map((n, i) => <div class:list={['kpi', i ? 'facet-2' : 'facet-1']}><span class="kpi-ic"><Icon name={n} size={14} /></span><span class="sk w40"></span><span class="sk big w60"></span></div>)}</div>
         <div class="panel mini-bars">{[30, 42, 55, 63, 74, 88].map((h) => <span style={`height:${h}%`}></span>)}</div>
       </div>
     </div>
@@ -153,7 +153,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
 
 <style>
   .mock { position: relative; width: 100%; max-width: 560px; margin-inline: auto; isolation: isolate; --sk: light-dark(#e3e6f0, #2a2f48); --sk-2: light-dark(#cfd3e3, #3a4060); }
-  .mock-glow { position: absolute; inset: 8% 6%; border-radius: 50%; background: radial-gradient(circle, #5a63f0, #3a2fd6 55%, #8f88ff00 75%); filter: blur(70px); opacity: .2; z-index: -1; }
+  .mock-glow { position: absolute; inset: 8% 6%; border-radius: 50%; background: radial-gradient(circle, #00b8d4, #304ffe 55%, #7a8cff00 75%); filter: blur(70px); opacity: .2; z-index: -1; }
   .sk { display: block; height: 7px; border-radius: 6px; background: var(--sk); }
   .sk.big { height: 12px; background: var(--sk-2); }
   .sk.light { background: #ffffff8c; }
@@ -175,15 +175,13 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
   .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .kpis.two { grid-template-columns: repeat(2, 1fr); }
   .kpi { border: 1px solid var(--line); border-radius: 12px; padding: 10px; display: grid; gap: 7px; background: var(--surface); }
-  .kpi-ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #fff; background: var(--brand-grad); }
-  .kpi.b .kpi-ic { background: linear-gradient(135deg, #3a2fd6, #6d78ff); }
-  .kpi.c .kpi-ic { background: linear-gradient(135deg, #1f2333, #4f566b); }
+  .kpi-ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, var(--f1), var(--f2)); }
   .chart { padding: 10px 8px 4px; height: 120px; }
   .chart svg { width: 100%; height: 100%; }
   .row2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; }
   .mini-bars { display: flex; align-items: flex-end; gap: 6px; height: 74px; }
-  .mini-bars span { flex: 1; border-radius: 4px 4px 2px 2px; background: linear-gradient(#3a2fd6, #a29cff); opacity: .85; }
-  .mini-bars span:nth-child(odd) { background: linear-gradient(#a29cff, #d6d3ff); }
+  .mini-bars span { flex: 1; border-radius: 4px 4px 2px 2px; background: linear-gradient(#304ffe, #8c9bff); opacity: .85; }
+  .mini-bars span:nth-child(odd) { background: linear-gradient(#00b8d4, #8fe3f0); }
   .mini-bars.wide { height: 60px; }
   .donut { display: flex; align-items: center; gap: 10px; }
   .donut svg { width: 54px; height: 54px; flex-shrink: 0; }
@@ -205,9 +203,9 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
   .notch { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 60px; height: 14px; border-radius: 10px; background: #0e1120; }
   .app-top { display: flex; align-items: center; gap: 8px; color: var(--subtle); }
   .app-top .sk { flex: 1; }
-  .avatar { width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg, #5a63f0, #a29cff); }
-  .app-hero { border-radius: 16px; padding: 14px 12px; display: grid; gap: 8px; background: var(--brand-grad); min-height: 84px; }
-  .app-hero.b { background: linear-gradient(135deg, #3a2fd6, #6d78ff); min-height: 120px; }
+  .avatar { width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg, #f44336, #e5248f); }
+  .app-hero { border-radius: 16px; padding: 14px 12px; display: grid; gap: 8px; background: linear-gradient(135deg, #1a35d1, #304ffe 45%, #00b8d4); min-height: 84px; }
+  .app-hero.b { background: linear-gradient(135deg, #00b8d4, #00c853); min-height: 120px; }
   .pill-btn { width: 56px; height: 20px; border-radius: 10px; background: #fff; margin-top: 4px; }
   .li { display: flex; align-items: center; gap: 10px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; }
   .li-ic { width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); flex-shrink: 0; }
@@ -249,7 +247,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
   .node-tx { flex: 1; display: grid; gap: 7px; }
   .approve { position: absolute; inset-inline-end: -10px; top: -10px; width: 24px; height: 24px; border-radius: 50%; background: #19c37d; color: #fff; display: grid; place-items: center; border: 3px solid var(--surface); }
   .conn { width: 2px; height: 26px; background: var(--line-strong); position: relative; overflow: hidden; }
-  .conn i { position: absolute; left: 0; width: 2px; height: 10px; background: linear-gradient(#3a2fd6, #8f88ff); animation: drop 1.6s linear infinite; }
+  .conn i { position: absolute; left: 0; width: 2px; height: 10px; background: linear-gradient(#304ffe, #7a8cff); animation: drop 1.6s linear infinite; }
 
   /* pipeline */
   .pipe { padding: 16px; display: grid; gap: 14px; }
@@ -267,7 +265,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
   .nb-head { display: flex; align-items: center; gap: 6px; color: var(--subtle); }
   .nb-head .sk { flex: 1; }
   .pods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
-  .pods i { height: 16px; border-radius: 5px; background: linear-gradient(135deg, #3a2fd6, #6d78ff); opacity: .85; }
+  .pods i { height: 16px; border-radius: 5px; background: linear-gradient(135deg, #304ffe, #00b8d4); opacity: .85; }
   .pods i.off { background: var(--sk); }
 
   /* design */
@@ -275,7 +273,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
   .frame { position: absolute; background: var(--surface); border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow); padding: 12px; display: grid; gap: 8px; align-content: start; }
   .f1 { width: 46%; left: 7%; top: 10%; height: 72%; }
   .f2 { width: 34%; right: 7%; top: 16%; }
-  .fr-hero { height: 90px; border-radius: 10px; background: var(--brand-grad); }
+  .fr-hero { height: 90px; border-radius: 10px; background: linear-gradient(135deg, #ff9100, #f44336 55%, #e5248f); }
   .fr-btn { width: 50%; height: 22px; border-radius: 11px; background: var(--brand-btn); margin-top: 6px; }
   .wire { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
   .wire span { height: 34px; border-radius: 8px; border: 1.5px dashed var(--line-strong); }
@@ -304,7 +302,7 @@ const bars = [38, 62, 45, 80, 56, 92, 70];
   .old-row { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 4px; }
   .old-row span { height: 12px; background: light-dark(#fff, #2a2d3c); border: 1px solid var(--line-strong); }
   .old-ic { position: absolute; bottom: -12px; inset-inline-end: -12px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line-strong); color: var(--subtle); filter: none; }
-  .arrow-big { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--brand-grad); box-shadow: 0 10px 24px -8px #6a3df0aa; }
+  .arrow-big { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--brand-grad); box-shadow: 0 10px 24px -8px #304ffeaa; }
   .new { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-lg); display: grid; gap: 10px; padding-bottom: 12px; }
   .new .kpis, .new .panel { margin-inline: 12px; }
 

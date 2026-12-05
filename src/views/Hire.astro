@@ -19,7 +19,7 @@ const roleIcons = ['globe', 'cpu', 'layers', 'phone', 'spark', 'cloud', 'check',
   <section aria-labelledby="roles-title">
     <div class="container">
       <div class="section-head"><h2 id="roles-title">{p.rolesTitle}</h2></div>
-      <ul class="grid grid-4 reveal-group">
+      <ul class="grid grid-4 reveal-group facets">
         {p.roles.map((r, i) => (
           <li class="card"><span class="icon-tile"><Icon name={roleIcons[i]} size={24} /></span><h3>{r.name}</h3><p dir="ltr" class="stack">{r.stack}</p></li>
         ))}
@@ -29,7 +29,7 @@ const roleIcons = ['globe', 'cpu', 'layers', 'phone', 'spark', 'cloud', 'check',
   <section class="section-alt" aria-labelledby="models-title">
     <div class="container">
       <div class="section-head"><h2 id="models-title">{p.modelsTitle}</h2></div>
-      <ul class="grid grid-3 reveal-group">
+      <ul class="grid grid-3 reveal-group facets">
         {p.models.map((m) => (
           <li class="card model">
             <span class="badge">{m.best}</span><h3>{m.name}</h3><p>{m.text}</p>

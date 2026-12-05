@@ -8,7 +8,7 @@ const AI = ['generative-ai-development', 'ai-agents-automation', 'ai-ml-developm
 let items = d.services.items.filter((s) => !exclude.includes(s.slug));
 if (limit) items = items.slice(0, limit);
 ---
-<ul class="grid grid-3 reveal-group">
+<ul class="grid grid-3 reveal-group facets">
   {items.map((s) => (
     <li class:list={['card is-link card-glow', { 'is-ai': AI.includes(s.slug) }]}>
       <span class="card-top"><span class:list={['icon-tile', { 'icon-grad': AI.includes(s.slug) }]}><Icon name={s.icon} size={24} /></span>{AI.includes(s.slug) && <span class="badge-ai"><Icon name="spark" size={12} />AI</span>}</span>

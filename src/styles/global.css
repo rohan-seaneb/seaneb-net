@@ -23,12 +23,12 @@
   --surface-2: light-dark(#f6f7fb, #121527);
   --surface-3: light-dark(#eceffa, #1b1f36);
   --card-bg: linear-gradient(140deg, light-dark(#f4f2ff, #16163a) 0%, light-dark(#fbf6fc, #1a1530) 50%, light-dark(#eef6ff, #0f1a33) 100%);
-  --brand: light-dark(#3a2fd6, #a29cff);
-  --brand-hover: light-dark(#2a20ad, #bdb8ff);
-  --brand-btn: light-dark(#3a2fd6, #4f45e6);
-  --brand-btn-hover: light-dark(#2a20ad, #3d33d4);
-  --brand-soft: light-dark(#eeedff, #211f4d);
-  --brand-ink: light-dark(#241b99, #cfcbff);
+  --brand: light-dark(#304ffe, #8c9bff);
+  --brand-hover: light-dark(#2441e8, #b3bfff);
+  --brand-btn: light-dark(#304ffe, #3d5cff);
+  --brand-btn-hover: light-dark(#1a35d1, #2441e8);
+  --brand-soft: light-dark(#eaeeff, #17204d);
+  --brand-ink: light-dark(#1a35d1, #c9d1ff);
   --success: light-dark(#0b6b38, #4ade80);
   --dark: light-dark(#0e1120, #05060d);
   --dark-2: #191d33;
@@ -39,11 +39,11 @@
   --float-bg: light-dark(#fffffff2, #161a2ef2);
   --grid-line: light-dark(#0e11200d, #ffffff0d);
   /* Brand gradient: tonal indigo built from the primary button colour (not the generic blue-purple-pink). */
-  --brand-grad: linear-gradient(135deg, #241b99 0%, #3a2fd6 55%, #5a63f0 100%);
-  --brand-grad-hover: linear-gradient(135deg, #2a20ad 0%, #4f45e6 60%, #6d78ff 100%);
-  --brand-tint: light-dark(#8f88ff, #a29cff);
-  --spectrum: linear-gradient(90deg, #00b3ff 0%, #3a2fd6 22%, #a100e6 40%, #ff2d6f 58%, #ff8a00 76%, #ffd000 88%, #19c37d 100%);
-  --spectrum-conic: conic-gradient(from 200deg, #00b3ff, #3a2fd6, #a100e6, #ff2d6f, #ff8a00, #ffd000, #19c37d, #00b3ff);
+  --brand-grad: linear-gradient(135deg, #1a35d1 0%, #304ffe 38%, #00b8d4 78%, #00c853 115%);
+  --brand-grad-hover: linear-gradient(135deg, #304ffe 0%, #00b8d4 60%, #00c853 100%);
+  --brand-tint: light-dark(#7a8cff, #8c9bff);
+  --spectrum: linear-gradient(90deg, #304ffe 0%, #00b8d4 16%, #00c853 33%, #ffd600 50%, #f44336 67%, #e5248f 80%, #d500f9 100%);
+  --spectrum-conic: conic-gradient(from 180deg, #304ffe, #00b8d4, #00c853, #ffd600, #f44336, #e5248f, #d500f9, #304ffe);
   --font-sans: 'Noto Sans Variable', 'Noto Sans Fallback', 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --fs-xs: .8125rem;
   --fs-sm: .875rem;
@@ -88,7 +88,7 @@ img { height: auto; }
 button { font: inherit; }
 ::selection { background: var(--brand-btn); color: #fff; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
-.on-dark :focus-visible, .on-dark:focus-visible { --focus: #a9b4ff; }
+.on-dark :focus-visible, .on-dark:focus-visible { --focus: #a9b8ff; }
 [dir='rtl'] .flip { transform: scaleX(-1); }
 
 .skip-link { z-index: 1000; border-radius: var(--radius-sm); background: var(--ink); color: var(--surface); padding: 12px 18px; font-weight: 600; position: absolute; top: 12px; inset-inline-start: 12px; transform: translateY(-160%); }
@@ -111,7 +111,7 @@ section { padding-block: var(--section-y); }
 .eyebrow { font-size: var(--fs-xs); letter-spacing: .12em; text-transform: uppercase; color: var(--brand); align-items: center; gap: 10px; margin-bottom: 16px; font-weight: 700; display: inline-flex; }
 :lang(ar) .eyebrow { letter-spacing: 0; }
 .eyebrow::before { content: ''; background: var(--spectrum); border-radius: 3px; width: 22px; height: 3px; }
-.section-dark .eyebrow { color: #b8bfff; }
+.section-dark .eyebrow { color: #b3c0ff; }
 
 .grid { gap: clamp(16px, 2.4vw, 28px); display: grid; }
 .grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
@@ -134,7 +134,7 @@ section { padding-block: var(--section-y); }
 .btn-sm { min-height: 40px; font-size: var(--fs-sm); padding: 8px 18px; }
 .link-arrow { min-height: 24px; color: var(--brand); text-underline-offset: 4px; align-items: center; gap: 8px; font-weight: 600; text-decoration: underline 2px transparent; display: inline-flex; }
 .link-arrow:hover { text-decoration-color: currentColor; }
-.section-dark .link-arrow { color: #c9cfff; }
+.section-dark .link-arrow { color: #c3cdff; }
 
 .card { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--card-bg); transition: var(--transition); flex-direction: column; gap: 12px; padding: clamp(22px, 2.6vw, 32px); display: flex; position: relative; }
 .card p { color: var(--muted); }
@@ -182,15 +182,15 @@ html.header-hidden { --header-offset: 0px; }
 
 /* ---- Modern UI layer ---- */
 .card { overflow: hidden; }
-.card::after { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: linear-gradient(135deg, #8f88ff, #3a2fd6 50%, #5a63f0); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.card::after { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: linear-gradient(135deg, #7a8cff, #304ffe 50%, #00b8d4); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); opacity: 0; transition: opacity .3s ease; pointer-events: none; }
 .card:hover::after { opacity: .9; }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .card .icon-tile { transition: transform .3s ease, background .3s ease, color .3s ease; }
 .card:hover .icon-tile { transform: scale(1.06) rotate(-3deg); background: var(--brand-btn); color: #fff; }
 .section-dark .card:hover .icon-tile { background: #ffffff26; }
-.icon-tile.icon-grad, .section-dark .icon-tile.icon-grad { position: relative; color: #fff; background: var(--brand-grad); box-shadow: 0 10px 24px -10px #3a2fd6aa; }
+.icon-tile.icon-grad, .section-dark .icon-tile.icon-grad { position: relative; color: #fff; background: var(--brand-grad); box-shadow: 0 10px 24px -10px #304ffeaa; }
 .card:hover .icon-tile.icon-grad { background: var(--brand-grad-hover); }
-.card-glow::before { content: ''; position: absolute; width: 180px; height: 180px; border-radius: 50%; inset-block-start: -90px; inset-inline-end: -90px; background: radial-gradient(circle, #5a63f0, #3a2fd6 60%, transparent 70%); filter: blur(40px); opacity: 0; transition: opacity .4s ease; pointer-events: none; }
+.card-glow::before { content: ''; position: absolute; width: 180px; height: 180px; border-radius: 50%; inset-block-start: -90px; inset-inline-end: -90px; background: radial-gradient(circle, #00b8d4, #304ffe 60%, transparent 70%); filter: blur(40px); opacity: 0; transition: opacity .4s ease; pointer-events: none; }
 .card-glow:hover::before { opacity: .22; }
 .tech-chip { display: inline-flex; align-items: center; gap: 8px; transition: var(--transition); }
 .tech-chip svg { color: var(--muted); flex-shrink: 0; transition: color .2s ease; }
@@ -204,3 +204,20 @@ html.header-hidden { --header-offset: 0px; }
   .js .reveal-group.in > *, .js .reveal.in { opacity: 1; transform: none; }
 }
 @media print { .js .reveal-group > *, .js .reveal { opacity: 1 !important; transform: none !important; } }
+
+/* ---- Facets: six gradients cut from the SEANEB logo mark (adjacent colours of its conic ring).
+   Lists marked .facets cycle through them so sections stay colourful but on-brand. ---- */
+:root { --f1: #304ffe; --f2: #00b8d4; --f-ink: #fff; }
+.facet-1, .facets > :nth-child(6n+1) { --f1: #304ffe; --f2: #00b8d4; --f-ink: #fff; }
+.facet-2, .facets > :nth-child(6n+2) { --f1: #00a6c4; --f2: #00c853; --f-ink: #fff; }
+.facet-3, .facets > :nth-child(6n+3) { --f1: #00b84a; --f2: #ffd600; --f-ink: #0e1120; }
+.facet-4, .facets > :nth-child(6n+4) { --f1: #ff9100; --f2: #f44336; --f-ink: #fff; }
+.facet-5, .facets > :nth-child(6n+5) { --f1: #f44336; --f2: #e5248f; --f-ink: #fff; }
+.facet-6, .facets > :nth-child(6n+6) { --f1: #e5248f; --f2: #d500f9; --f-ink: #fff; }
+.facets .icon-tile:not(.icon-grad) { background: color-mix(in srgb, var(--f1) 13%, var(--surface)); color: light-dark(color-mix(in srgb, var(--f1) 72%, #000), color-mix(in srgb, var(--f1) 55%, #fff)); }
+.section-dark .facets .icon-tile:not(.icon-grad) { background: color-mix(in srgb, var(--f1) 22%, transparent); color: color-mix(in srgb, var(--f1) 50%, #fff); }
+.facets .card:hover .icon-tile:not(.icon-grad), .facets.card:hover .icon-tile:not(.icon-grad), .facets > .card:hover .icon-tile:not(.icon-grad) { background: linear-gradient(135deg, var(--f1), var(--f2)); color: var(--f-ink); }
+.facets > .card::after { background: linear-gradient(135deg, var(--f1), var(--f2)); }
+.facets > .card-glow::before { background: radial-gradient(circle, var(--f2), var(--f1) 60%, transparent 70%); }
+.facets .icon-tile.icon-grad { background: radial-gradient(120% 120% at 0% 0%, var(--f1) 0%, transparent 60%), linear-gradient(135deg, var(--f1), var(--f2)); color: var(--f-ink); box-shadow: 0 10px 24px -10px color-mix(in srgb, var(--f1) 70%, transparent); }
+.facets > .card:hover .icon-tile.icon-grad { background: linear-gradient(135deg, var(--f2), var(--f1)); }

@@ -48,7 +48,7 @@ const service = {
         <h2 id="solutions-title">{a.solutionsTitle}</h2>
         <p class="lead">{a.solutionsLead}</p>
       </div>
-      <ul class="grid grid-3 reveal-group">
+      <ul class="grid grid-3 reveal-group facets">
         {a.solutions.map((s, i) => (
           <li class="card card-glow sol">
             <span class="icon-tile icon-grad"><Icon name={AI_SOLUTION_ICONS[i]} size={24} /></span>
@@ -72,7 +72,7 @@ const service = {
         </div>
         <div class="uc-art"><Art icon="bot" sats={['chat', 'file', 'chart', 'scan', 'mic', 'search']} /></div>
       </div>
-      <ul class="uc-list reveal-group">
+      <ul class="uc-list reveal-group facets">
         {a.useCases.map((u, i) => (
           <li class="uc">
             <span class="icon-tile"><Icon name={AI_USECASE_ICONS[i]} size={22} /></span>
@@ -89,7 +89,7 @@ const service = {
         <h2 id="ai-proc-title">{a.processTitle}</h2>
         <p class="lead">{a.processLead}</p>
       </div>
-      <ol class="timeline reveal-group">
+      <ol class="timeline reveal-group facets">
         {a.process.map((p, i) => (
           <li>
             <span class="tl-dot"><Icon name={AI_PROCESS_ICONS[i]} size={20} /></span>
@@ -108,7 +108,7 @@ const service = {
         <h2 id="pr-title">{a.principlesTitle}</h2>
         <p class="lead">{a.principlesLead}</p>
       </div>
-      <ul class="grid grid-4 reveal-group">
+      <ul class="grid grid-4 reveal-group facets">
         {a.principles.map((p, i) => (
           <li class="card"><span class="icon-tile"><Icon name={AI_PRINCIPLE_ICONS[i]} size={24} /></span><h3>{p.title}</h3><p>{p.text}</p></li>
         ))}
@@ -175,15 +175,15 @@ const service = {
   @media (max-width: 900px) { .uc-grid { grid-template-columns: 1fr; } .uc-art { display: none; } }
 
   .timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; position: relative; }
-  .timeline::before { content: ''; position: absolute; top: 24px; inset-inline: 24px; height: 2px; background: linear-gradient(90deg, #8f88ff, #3a2fd6, #241b99); opacity: .5; }
+  .timeline::before { content: ''; position: absolute; top: 24px; inset-inline: 24px; height: 2px; background: var(--spectrum); opacity: .5; }
   .timeline li { position: relative; display: flex; flex-direction: column; gap: 6px; }
-  .tl-dot { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--brand); color: var(--brand); margin-bottom: 10px; position: relative; }
-  .tl-num { font-size: var(--fs-xs); font-weight: 700; color: var(--brand); letter-spacing: .08em; }
+  .tl-dot { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--f1); color: light-dark(color-mix(in srgb, var(--f1) 75%, #000), color-mix(in srgb, var(--f1) 55%, #fff)); margin-bottom: 10px; position: relative; }
+  .tl-num { font-size: var(--fs-xs); font-weight: 700; color: light-dark(color-mix(in srgb, var(--f1) 75%, #000), color-mix(in srgb, var(--f1) 55%, #fff)); letter-spacing: .08em; }
   .timeline h3 { font-size: 1.0625rem; }
   .timeline p { color: var(--muted); font-size: var(--fs-sm); }
   @media (max-width: 900px) {
     .timeline { grid-template-columns: 1fr; gap: 24px; }
-    .timeline::before { top: 24px; bottom: 24px; inset-inline-start: 23px; inset-inline-end: auto; width: 2px; height: auto; background: linear-gradient(#8f88ff, #3a2fd6, #241b99); }
+    .timeline::before { top: 24px; bottom: 24px; inset-inline-start: 23px; inset-inline-end: auto; width: 2px; height: auto; background: linear-gradient(#304ffe, #00b8d4, #00c853, #ffd600, #f44336); }
     .timeline li { padding-inline-start: 68px; min-height: 48px; }
     .tl-dot { position: absolute; inset-inline-start: 0; top: 0; margin: 0; }
   }

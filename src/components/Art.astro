@@ -23,7 +23,7 @@ layers.forEach((ys, li) => {
     <defs>
       <pattern id="art-dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".45" /></pattern>
       <linearGradient id="art-line" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#8f88ff" /><stop offset=".55" stop-color="#3a2fd6" /><stop offset="1" stop-color="#5a63f0" />
+        <stop offset="0" stop-color="#7a8cff" /><stop offset=".55" stop-color="#304ffe" /><stop offset="1" stop-color="#00b8d4" />
       </linearGradient>
     </defs>
     <rect class="dots" width="100" height="100" fill="url(#art-dots)" />
@@ -44,7 +44,7 @@ layers.forEach((ys, li) => {
   {variant === 'globe' && (
     <svg class="globe" viewBox="0 0 200 200">
       <defs>
-        <radialGradient id="gl-fill" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#7f8cff" stop-opacity=".35" /><stop offset="1" stop-color="#3a2fd6" stop-opacity=".06" /></radialGradient>
+        <radialGradient id="gl-fill" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#7f95ff" stop-opacity=".35" /><stop offset="1" stop-color="#304ffe" stop-opacity=".06" /></radialGradient>
         <clipPath id="gl-clip"><circle cx="100" cy="100" r="78" /></clipPath>
       </defs>
       <circle cx="100" cy="100" r="78" fill="url(#gl-fill)" class="gl-edge" />
@@ -77,7 +77,7 @@ layers.forEach((ys, li) => {
 
 <style>
   .art { position: relative; width: 100%; max-width: 460px; aspect-ratio: 1; margin-inline: auto; isolation: isolate; }
-  .art::before { content: ''; position: absolute; inset: 14%; border-radius: 50%; background: radial-gradient(circle, #5a63f0, #3a2fd6 55%, #8f88ff00 75%); filter: blur(60px); opacity: .2; z-index: -1; }
+  .art::before { content: ''; position: absolute; inset: 14%; border-radius: 50%; background: radial-gradient(circle, #00b8d4, #304ffe 55%, #7a8cff00 75%); filter: blur(60px); opacity: .2; z-index: -1; }
   .art-bg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
   .dots { fill: var(--line-strong); opacity: .35; mask: radial-gradient(circle at 50% 50%, #000 30%, transparent 70%); -webkit-mask: radial-gradient(circle at 50% 50%, #000 30%, transparent 70%); }
   .ring { stroke-width: 1.2; opacity: .55; transform-origin: 50% 50%; }
@@ -87,28 +87,28 @@ layers.forEach((ys, li) => {
   .edge { stroke: var(--line-strong); stroke-width: .35; opacity: .45; }
   .edge.hot { stroke: url(#art-line); stroke-width: .7; opacity: .9; stroke-dasharray: 3 3; animation: flow 3s linear infinite; }
   .node { fill: var(--surface); stroke: url(#art-line); stroke-width: .9; }
-  .hub { position: absolute; left: 50%; top: 50%; width: 30%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 28%; padding: 3px; background: var(--mark); box-shadow: 0 24px 60px -18px #3a2fd680; }
+  .hub { position: absolute; left: 50%; top: 50%; width: 30%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 28%; padding: 3px; background: var(--mark); box-shadow: 0 24px 60px -18px #304ffe80; }
   .hub-in { display: grid; place-items: center; width: 100%; height: 100%; border-radius: calc(28% - 1px); background: var(--surface); color: var(--ink); }
   .art-network .hub { width: 22%; }
   .art-network .hub-in :global(svg) { width: 34px; height: 34px; }
   .sat { position: absolute; width: 13%; aspect-ratio: 1; transform: translate(-50%, -50%); display: grid; place-items: center; border-radius: 30%; background: var(--float-bg); border: 1px solid var(--line); color: var(--brand); box-shadow: var(--shadow); animation: bob 6s ease-in-out infinite; animation-delay: var(--d); backdrop-filter: blur(6px); }
   :global(.section-dark) .hub-in, :global(.on-dark) .hub-in { background: #0e1120; color: #fff; }
-  :global(.section-dark) .sat { background: #161a2e; border-color: #ffffff1f; color: #c9cfff; }
+  :global(.section-dark) .sat { background: #161a2e; border-color: #ffffff1f; color: #c3cdff; }
   :global(.section-dark) .node { fill: #0e1120; }
   :global(.section-dark) .edge { stroke: #ffffff40; }
   .globe, .map { position: absolute; inset: 4%; width: 92%; height: 92%; overflow: visible; }
   .gl-edge { stroke: url(#art-line); stroke-width: 1.4; }
   .gl-grid ellipse { stroke: var(--line-strong); stroke-width: .5; opacity: .6; }
   .arcs path { stroke-width: 1.4; stroke-dasharray: 4 4; animation: flow 3s linear infinite; }
-  .pin-dot { fill: var(--surface); stroke: #3a2fd6; stroke-width: 1.6; }
-  .home-dot { fill: #3a2fd6; }
-  .home-pulse { fill: #5a63f0; opacity: .25; transform-origin: 128px 112px; animation: pulse 2.4s ease-out infinite; }
+  .pin-dot { fill: var(--surface); stroke: #304ffe; stroke-width: 1.6; }
+  .home-dot { fill: #304ffe; }
+  .home-pulse { fill: #00b8d4; opacity: .25; transform-origin: 128px 112px; animation: pulse 2.4s ease-out infinite; }
   .streets path { stroke: var(--line-strong); stroke-width: 3; opacity: .35; stroke-linecap: round; }
   .streets .main { stroke-width: 6; opacity: .25; }
   .blocks rect { fill: var(--brand-soft); opacity: .9; }
   .radar { fill: none; stroke: url(#art-line); stroke-width: 1.2; opacity: .6; }
   .r-a { stroke-dasharray: 3 4; animation: spin 40s linear infinite; transform-origin: 102px 104px; }
-  .map-pin { fill: url(#art-line); filter: drop-shadow(0 8px 10px #3a2fd655); }
+  .map-pin { fill: url(#art-line); filter: drop-shadow(0 8px 10px #304ffe55); }
   .map-pin-hole { fill: var(--surface); }
   @keyframes pulse { from { transform: scale(.6); opacity: .5; } to { transform: scale(2.4); opacity: 0; } }
   @media (prefers-reduced-motion: reduce) { .arcs path, .home-pulse, .r-a { animation: none !important; } }
