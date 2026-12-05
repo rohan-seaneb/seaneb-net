@@ -28,3 +28,18 @@ export const TECH_GROUP_ICONS: Record<string, string> = {
 };
 export const HIRE_ROLE_ICONS = ['monitor', 'code', 'phone', 'brain', 'cloud', 'bug', 'pen', 'users'];
 export const CONTACT_BRIEF_ICONS = ['users', 'target', 'file', 'clock', 'lock'];
+
+// Vector "product shot" shown on each service page (see components/Mockup.astro).
+export const SERVICE_MOCKUP: Record<string, 'dashboard' | 'phone' | 'chat' | 'agent' | 'pipeline' | 'design' | 'tests' | 'modernize' | 'erp'> = {
+  'custom-software-development': 'erp',
+  'web-application-development': 'dashboard',
+  'mobile-app-development': 'phone',
+  'ai-ml-development': 'chat',
+  'cloud-devops': 'pipeline',
+  'ui-ux-design': 'design',
+  'enterprise-software': 'dashboard',
+  'qa-testing': 'tests',
+  'software-modernization': 'modernize',
+  'generative-ai-development': 'chat',
+  'ai-agents-automation': 'agent',
+};

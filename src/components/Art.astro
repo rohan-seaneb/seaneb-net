@@ -3,7 +3,7 @@
 // Pure SVG + CSS (no photos, no text), theme-aware and mirrored safely in RTL.
 import Icon from './Icon.astro';
 import { MARK_GRADIENT } from '../lib/brand';
-interface Props { icon: string; sats?: string[]; variant?: 'orbit' | 'network'; class?: string }
+interface Props { icon: string; sats?: string[]; variant?: 'orbit' | 'network' | 'globe' | 'map'; class?: string }
 const { icon, sats = [], variant = 'orbit', class: cls } = Astro.props;
 const s = sats.slice(0, 6);
 // Satellite positions on the outer ring (percent of the box), clockwise from top.
@@ -41,7 +41,35 @@ layers.forEach((ys, li) => {
       </g>
     )}
   </svg>
-  <div class="hub" style={`--mark:${MARK_GRADIENT}`}><span class="hub-in"><Icon name={icon} size={44} stroke={1.6} /></span></div>
+  {variant === 'globe' && (
+    <svg class="globe" viewBox="0 0 200 200">
+      <defs>
+        <radialGradient id="gl-fill" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#7f8cff" stop-opacity=".35" /><stop offset="1" stop-color="#3a2fd6" stop-opacity=".06" /></radialGradient>
+        <clipPath id="gl-clip"><circle cx="100" cy="100" r="78" /></clipPath>
+      </defs>
+      <circle cx="100" cy="100" r="78" fill="url(#gl-fill)" class="gl-edge" />
+      <g clip-path="url(#gl-clip)" class="gl-grid" fill="none">
+        {[-60, -30, 0, 30, 60].map((y) => <ellipse cx="100" cy={100 + y} rx={Math.sqrt(78 * 78 - y * y)} ry={Math.sqrt(78 * 78 - y * y) * 0.18} />)}
+        {[0, 26, 52, 78].map((rx) => <ellipse cx="100" cy="100" rx={rx} ry="78" />)}
+      </g>
+      <g class="arcs" fill="none" stroke="url(#art-line)">
+        <path d="M128 112 Q 96 40 60 70" /><path d="M128 112 Q 120 70 104 92" /><path d="M128 112 Q 70 90 34 104" /><path d="M128 112 Q 170 100 160 142" />
+      </g>
+      {[[60, 70], [104, 92], [34, 104], [160, 142]].map(([x, y]) => <circle cx={x} cy={y} r="3.2" class="pin-dot" />)}
+      <circle cx="128" cy="112" r="10" class="home-pulse" /><circle cx="128" cy="112" r="5" class="home-dot" />
+    </svg>
+  )}
+  {variant === 'map' && (
+    <svg class="map" viewBox="0 0 200 200">
+      <g class="streets" fill="none">
+        <path d="M0 70 C60 60 90 90 200 80" /><path d="M0 140 C70 130 120 160 200 150" /><path d="M60 0 C70 70 50 130 70 200" /><path d="M140 0 C130 60 150 140 130 200" /><path d="M0 110 L200 105" class="main" /><path d="M100 0 L104 200" class="main" />
+      </g>
+      <g class="blocks">{[[20, 20, 30, 34], [150, 20, 34, 40], [16, 160, 36, 28], [148, 166, 38, 24], [72, 18, 18, 30], [112, 160, 14, 26]].map(([x, y, w, h]) => <rect x={x} y={y} width={w} height={h} rx="4" />)}</g>
+      <circle cx="102" cy="104" r="44" class="radar r-a" /><circle cx="102" cy="104" r="28" class="radar r-b" />
+      <path class="map-pin" d="M102 58c-14 0-24 10.6-24 23.4C78 99 102 120 102 120s24-21 24-38.6C126 68.6 116 58 102 58z" /><circle cx="102" cy="81" r="8.5" class="map-pin-hole" />
+    </svg>
+  )}
+  {(variant === 'orbit' || variant === 'network') && <div class="hub" style={`--mark:${MARK_GRADIENT}`}><span class="hub-in"><Icon name={icon} size={44} stroke={1.6} /></span></div>}
   {variant === 'orbit' && s.map((n, i) => (
     <span class="sat" style={`left:${POS[i][0]}%;top:${POS[i][1]}%;--d:${i * 0.6}s`}><Icon name={n} size={22} /></span>
   ))}
@@ -68,6 +96,22 @@ layers.forEach((ys, li) => {
   :global(.section-dark) .sat { background: #161a2e; border-color: #ffffff1f; color: #c9cfff; }
   :global(.section-dark) .node { fill: #0e1120; }
   :global(.section-dark) .edge { stroke: #ffffff40; }
+  .globe, .map { position: absolute; inset: 4%; width: 92%; height: 92%; overflow: visible; }
+  .gl-edge { stroke: url(#art-line); stroke-width: 1.4; }
+  .gl-grid ellipse { stroke: var(--line-strong); stroke-width: .5; opacity: .6; }
+  .arcs path { stroke-width: 1.4; stroke-dasharray: 4 4; animation: flow 3s linear infinite; }
+  .pin-dot { fill: var(--surface); stroke: #3a2fd6; stroke-width: 1.6; }
+  .home-dot { fill: #e5248f; }
+  .home-pulse { fill: #e5248f; opacity: .25; transform-origin: 128px 112px; animation: pulse 2.4s ease-out infinite; }
+  .streets path { stroke: var(--line-strong); stroke-width: 3; opacity: .35; stroke-linecap: round; }
+  .streets .main { stroke-width: 6; opacity: .25; }
+  .blocks rect { fill: var(--brand-soft); opacity: .9; }
+  .radar { fill: none; stroke: url(#art-line); stroke-width: 1.2; opacity: .6; }
+  .r-a { stroke-dasharray: 3 4; animation: spin 40s linear infinite; transform-origin: 102px 104px; }
+  .map-pin { fill: url(#art-line); filter: drop-shadow(0 8px 10px #3a2fd655); }
+  .map-pin-hole { fill: var(--surface); }
+  @keyframes pulse { from { transform: scale(.6); opacity: .5; } to { transform: scale(2.4); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .arcs path, .home-pulse, .r-a { animation: none !important; } }
   @keyframes spin { to { transform: rotate(360deg); } }
   @keyframes flow { to { stroke-dashoffset: -12; } }
   @keyframes bob { 50% { margin-top: -8px; } }

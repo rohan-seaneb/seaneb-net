@@ -14,7 +14,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.about }];
 const aboutLd = { '@type': 'AboutPage', name: p.title, url: new URL(url(lang, ROUTES.about), 'https://www.seaneb.net').href, about: { '@id': 'https://www.seaneb.net/#organization' } };
 ---
 <Layout lang={lang} route={ROUTES.about} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs), aboutLd]}>
-  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'building', sats: ['eye', 'target', 'code', 'shield', 'users', 'globe'] }} />
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'globe', variant: 'globe' }} />
   <section aria-labelledby="story-title">
     <div class="container story">
       <div>

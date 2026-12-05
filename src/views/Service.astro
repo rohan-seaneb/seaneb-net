@@ -7,7 +7,8 @@ import FinalCTA from '../components/FinalCTA.astro';
 import Icon from '../components/Icon.astro';
 import { t, url, ROUTES, serviceRoute, LOCALES, type Lang } from '../lib/i18n';
 import { breadcrumbLd, faqLd, serviceLd } from '../lib/schema';
-import { OFFER_ICONS } from '../lib/visuals';
+import { OFFER_ICONS, SERVICE_MOCKUP } from '../lib/visuals';
+import Mockup from '../components/Mockup.astro';
 interface Props { lang: Lang; slug: string }
 const { lang, slug } = Astro.props;
 const d = t(lang);
@@ -39,8 +40,11 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, hre
 
   <section class="section-alt" aria-labelledby="out-title">
     <div class="container out-grid">
-      <div class="section-head"><h2 id="out-title">{d.services.outcomesTitle}</h2></div>
-      <ul class="check-list outcomes reveal-group">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
+      <div>
+        <div class="section-head"><h2 id="out-title">{d.services.outcomesTitle}</h2></div>
+        <ul class="check-list outcomes reveal-group">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
+      </div>
+      <div class="out-visual reveal"><Mockup kind={SERVICE_MOCKUP[slug] ?? 'dashboard'} /></div>
     </div>
   </section>
 
@@ -55,9 +59,9 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, hre
   <FinalCTA lang={lang} />
 </Layout>
 <style>
-  .out-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
-  .out-grid .section-head { margin-bottom: 0; }
-  .outcomes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+  .out-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+  .out-grid .section-head { margin-bottom: 24px; }
+  .outcomes { grid-template-columns: 1fr; gap: 12px; }
   .outcomes li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; font-weight: 600; color: var(--ink); }
   @media (max-width: 860px) { .out-grid { grid-template-columns: 1fr; } }
 </style>

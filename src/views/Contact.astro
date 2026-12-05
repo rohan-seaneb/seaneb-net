@@ -13,7 +13,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.contact }];
 const contactLd = { '@type': 'ContactPage', name: p.title, url: new URL(url(lang, ROUTES.contact), 'https://www.seaneb.net').href, about: { '@id': 'https://www.seaneb.net/#organization' } };
 ---
 <Layout lang={lang} route={ROUTES.contact} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs), contactLd]}>
-  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'mail', sats: ['chat', 'pin', 'clock', 'users', 'file', 'globe'] }} />
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'pin', variant: 'map' }} />
   <section>
     <div class="container contact-grid">
       <div class="grid">
