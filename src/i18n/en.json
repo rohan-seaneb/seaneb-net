@@ -47,7 +47,11 @@
     "faqTitle": "Frequently asked questions",
     "notFoundTitle": "Page not found",
     "notFoundText": "The page you are looking for does not exist or has moved.",
-    "notFoundCta": "Back to home"
+    "notFoundCta": "Back to home",
+    "ai": "AI Solutions",
+    "aiKicker": "AI solutions",
+    "menuAiDesc": "Generative AI, AI agents and automation",
+    "allAi": "Explore AI solutions"
   },
   "home": {
     "metaTitle": "Custom Software Development Company | Seaneb.Net",
@@ -172,7 +176,17 @@
     "ctaTitle": "Have a software idea? Let's make it real.",
     "ctaLead": "Tell us what you want to build. An engineer — not a salesperson — will reply with questions, options and next steps.",
     "ctaButton": "Email hello@seaneb.net",
-    "ctaSecondary": "Hire developers"
+    "ctaSecondary": "Hire developers",
+    "aiEyebrow": "AI solutions",
+    "aiTitle": "Put AI to work across your business",
+    "aiLead": "From assistants that answer customers in seconds to agents that run back-office workflows, we design, build and integrate AI that is secure, measurable and grounded in your own data.",
+    "aiPoints": [
+      "Generative AI apps and copilots",
+      "AI agents that automate multi-step work",
+      "Knowledge search across your documents",
+      "Document, vision and voice AI"
+    ],
+    "aiCta": "Explore AI solutions"
   },
   "services": {
     "metaTitle": "Our Services — Web, Mobile, AI & Cloud | Seaneb.Net",
@@ -351,7 +365,7 @@
       },
       {
         "slug": "ai-ml-development",
-        "icon": "spark",
+        "icon": "brain",
         "name": "AI & Machine Learning",
         "short": "Generative AI assistants, intelligent automation and predictive models that solve real business problems.",
         "metaTitle": "AI & Machine Learning Development Services | Seaneb.Net",
@@ -676,6 +690,116 @@
           {
             "q": "What does a support plan include?",
             "a": "Monitoring, bug fixes, security updates and a monthly allowance of improvement hours, with agreed response times."
+          }
+        ]
+      },
+      {
+        "slug": "generative-ai-development",
+        "icon": "spark",
+        "name": "Generative AI Development",
+        "short": "LLM-powered apps, copilots and chatbots grounded in your data, with privacy and evaluation built in.",
+        "metaTitle": "Generative AI Development Company | Seaneb.Net",
+        "metaDescription": "Generative AI development: LLM apps, copilots, chatbots and RAG knowledge search built on OpenAI, Claude, Gemini or open-source models, securely on your data.",
+        "intro": "Generative AI can draft, summarise, answer and analyse in seconds. We turn that capability into reliable products that use your knowledge, respect your security rules and keep quality measurable.",
+        "offerings": [
+          {
+            "title": "LLM application development",
+            "text": "Custom apps built on GPT, Claude, Gemini or open-source models."
+          },
+          {
+            "title": "Copilots for your software",
+            "text": "AI assistance embedded directly in the tools your teams already use."
+          },
+          {
+            "title": "Chatbots & assistants",
+            "text": "Customer and employee assistants on web, mobile and messaging apps."
+          },
+          {
+            "title": "RAG knowledge search",
+            "text": "Answers from your own documents, with sources and access control."
+          },
+          {
+            "title": "Prompt & evaluation engineering",
+            "text": "Test sets, guardrails and monitoring for consistent quality."
+          },
+          {
+            "title": "Private & on-premise LLMs",
+            "text": "Open-source models deployed in your own cloud for sensitive data."
+          }
+        ],
+        "outcomes": [
+          "Faster answers for customers and staff",
+          "Knowledge that is easy to find",
+          "AI grounded in your own data",
+          "Clear control of quality and cost"
+        ],
+        "faq": [
+          {
+            "q": "Which large language model should we use?",
+            "a": "It depends on accuracy, language, privacy and cost needs. We benchmark a few suitable models on your real examples and recommend the best fit."
+          },
+          {
+            "q": "Can generative AI use our internal documents securely?",
+            "a": "Yes. With retrieval-augmented generation the model reads only the documents a user is allowed to see, and your data is not used to train public models."
+          },
+          {
+            "q": "How long does a generative AI project take?",
+            "a": "A focused prototype usually takes 3 to 6 weeks; a production rollout follows once accuracy and value are proven."
+          }
+        ]
+      },
+      {
+        "slug": "ai-agents-automation",
+        "icon": "bot",
+        "name": "AI Agents & Automation",
+        "short": "AI agents that complete multi-step tasks across your systems, with human approval where it matters.",
+        "metaTitle": "AI Agents & Intelligent Automation Services | Seaneb.Net",
+        "metaDescription": "Custom AI agents and intelligent automation: agents that read, decide and act across your apps and APIs, with approvals, audit logs and measurable results.",
+        "intro": "AI agents go beyond chat: they read information, decide on next steps and take actions in your systems. We build agents that automate real work safely, with clear limits, approvals and audit trails.",
+        "offerings": [
+          {
+            "title": "Process discovery",
+            "text": "Identify repetitive, rules-heavy work that agents can take over."
+          },
+          {
+            "title": "Custom AI agents",
+            "text": "Agents that use your tools and APIs to complete multi-step tasks."
+          },
+          {
+            "title": "Intelligent document workflows",
+            "text": "Read, classify and route emails, forms and attachments automatically."
+          },
+          {
+            "title": "System integrations",
+            "text": "Connect agents to CRM, ERP, helpdesk, email and databases."
+          },
+          {
+            "title": "Approvals & guardrails",
+            "text": "Human-in-the-loop steps, permissions and limits on every action."
+          },
+          {
+            "title": "Monitoring & audit",
+            "text": "Logs, dashboards and alerts that show what each agent did and why."
+          }
+        ],
+        "outcomes": [
+          "Hours of manual work saved every week",
+          "Faster turnaround on routine requests",
+          "Fewer errors in repetitive tasks",
+          "Full audit trail of automated actions"
+        ],
+        "faq": [
+          {
+            "q": "What is an AI agent?",
+            "a": "An AI agent is software that uses a language model to plan steps and call tools — such as searching a database or updating a CRM record — to complete a task, not just to answer a question."
+          },
+          {
+            "q": "Is it safe to let AI take actions?",
+            "a": "We limit each agent to specific tools and permissions, require human approval for sensitive actions and log every step so you can review and roll back."
+          },
+          {
+            "q": "How is this different from traditional RPA?",
+            "a": "RPA follows fixed scripts and breaks when inputs change. AI agents can understand unstructured information such as emails and documents and handle variations, while still following your rules."
           }
         ]
       }
@@ -1060,5 +1184,197 @@
         "p": "These terms are governed by the laws of India, with courts in Gujarat having jurisdiction."
       }
     ]
+  },
+  "aiPage": {
+    "metaTitle": "AI Development Services & AI Solutions | Seaneb.Net",
+    "metaDescription": "Generative AI, AI agents, chatbots, RAG knowledge search, document AI, computer vision and predictive analytics — built securely on your data by Seaneb.Net.",
+    "eyebrow": "AI solutions",
+    "title": "AI solutions that deliver measurable business value",
+    "lead": "We help companies move from AI experiments to AI in production: practical assistants, agents and models connected to your data and systems, with privacy, evaluation and human oversight built in.",
+    "ctaPrimary": "Discuss your AI project",
+    "solutionsEyebrow": "What we build",
+    "solutionsTitle": "AI solutions for every part of your business",
+    "solutionsLead": "Start with one high-value use case and expand once results are proven.",
+    "solutions": [
+      {
+        "title": "Generative AI & LLM apps",
+        "text": "Custom applications built on large language models for writing, summarising, analysing and generating content.",
+        "points": [
+          "Content and report generation",
+          "Summaries of long documents",
+          "Copilots inside your software"
+        ]
+      },
+      {
+        "title": "AI agents & workflow automation",
+        "text": "Agents that plan and complete multi-step tasks across your tools, with approvals where a human should decide.",
+        "points": [
+          "Back-office task automation",
+          "Tool and API calling",
+          "Human-in-the-loop approvals"
+        ]
+      },
+      {
+        "title": "AI chatbots & virtual assistants",
+        "text": "Assistants for customers and staff on your website, apps, WhatsApp or internal tools.",
+        "points": [
+          "24/7 customer support",
+          "Multilingual conversations",
+          "Hand-off to human agents"
+        ]
+      },
+      {
+        "title": "Knowledge search (RAG)",
+        "text": "Ask questions in plain language and get answers from your own documents, with sources cited.",
+        "points": [
+          "Policy and product knowledge",
+          "Search across many file types",
+          "Access control per user"
+        ]
+      },
+      {
+        "title": "Document AI & OCR",
+        "text": "Read invoices, forms, contracts and IDs, extract the data and send it to the right system.",
+        "points": [
+          "Invoice and form extraction",
+          "Contract review support",
+          "Automatic validation"
+        ]
+      },
+      {
+        "title": "Computer vision",
+        "text": "Analyse images and video to inspect quality, count items, read labels or detect events.",
+        "points": [
+          "Visual quality inspection",
+          "Object and label detection",
+          "Camera-based monitoring"
+        ]
+      },
+      {
+        "title": "Predictive analytics",
+        "text": "Machine learning models that forecast demand, churn, risk and other outcomes from your data.",
+        "points": [
+          "Demand and sales forecasting",
+          "Churn and risk scoring",
+          "Anomaly detection"
+        ]
+      },
+      {
+        "title": "Speech & voice AI",
+        "text": "Transcribe, translate and analyse calls and meetings, or let users talk to your software.",
+        "points": [
+          "Call transcription and insights",
+          "Voice assistants",
+          "Meeting summaries"
+        ]
+      },
+      {
+        "title": "AI strategy & readiness",
+        "text": "Find the use cases worth doing, check your data and plan a safe, affordable roadmap.",
+        "points": [
+          "Use-case discovery workshops",
+          "Data and risk assessment",
+          "Build-versus-buy advice"
+        ]
+      }
+    ],
+    "useCasesTitle": "Where AI creates value",
+    "useCasesLead": "Examples of AI use cases we build for different teams.",
+    "useCases": [
+      {
+        "title": "Customer service",
+        "text": "Resolve common questions instantly and give agents suggested replies and case summaries."
+      },
+      {
+        "title": "Sales & marketing",
+        "text": "Qualify leads, personalise outreach and generate on-brand content faster."
+      },
+      {
+        "title": "Finance & operations",
+        "text": "Automate invoice processing, reconciliations, reporting and approvals."
+      },
+      {
+        "title": "Human resources",
+        "text": "Screen applications, answer policy questions and speed up onboarding."
+      },
+      {
+        "title": "Healthcare",
+        "text": "Summarise clinical notes, triage requests and streamline administrative work."
+      },
+      {
+        "title": "Manufacturing & logistics",
+        "text": "Inspect quality with cameras, forecast demand and predict maintenance needs."
+      }
+    ],
+    "processTitle": "From idea to AI in production",
+    "processLead": "A practical, low-risk path that proves value early.",
+    "process": [
+      {
+        "title": "Find the use case",
+        "text": "Pick a problem with clear value and measurable success criteria."
+      },
+      {
+        "title": "Check the data",
+        "text": "Assess data quality, access, privacy and compliance requirements."
+      },
+      {
+        "title": "Prototype & evaluate",
+        "text": "Build a working prototype and test it against real examples."
+      },
+      {
+        "title": "Integrate & launch",
+        "text": "Connect it to your systems with security, monitoring and fallbacks."
+      },
+      {
+        "title": "Monitor & improve",
+        "text": "Track accuracy, cost and usage, and improve continuously."
+      }
+    ],
+    "principlesTitle": "Responsible AI by design",
+    "principlesLead": "Trustworthy AI is a requirement, not an afterthought.",
+    "principles": [
+      {
+        "title": "Privacy first",
+        "text": "Your data stays in approved environments and is not used to train public models."
+      },
+      {
+        "title": "Human oversight",
+        "text": "People review and approve the decisions that matter."
+      },
+      {
+        "title": "Measured accuracy",
+        "text": "Every AI feature is tested against real examples before and after launch."
+      },
+      {
+        "title": "Transparent costs",
+        "text": "We estimate and monitor model and infrastructure costs from day one."
+      }
+    ],
+    "platformsTitle": "Models and platforms we work with",
+    "platformsLead": "We choose the model that fits your accuracy, privacy and budget needs — commercial or open source, in the cloud or on your own servers.",
+    "faq": [
+      {
+        "q": "How do we start with AI?",
+        "a": "Start with a short discovery workshop to identify one or two use cases with clear value. We then build a prototype in a few weeks and measure results before scaling."
+      },
+      {
+        "q": "Which AI models do you use?",
+        "a": "We work with leading commercial models such as OpenAI GPT, Anthropic Claude and Google Gemini, and with open-source models such as Llama and Mistral, choosing per use case for accuracy, privacy and cost."
+      },
+      {
+        "q": "Can AI run on our own servers?",
+        "a": "Yes. Where data must not leave your environment we deploy open-source models in your private cloud or on your own servers."
+      },
+      {
+        "q": "Will AI replace our staff?",
+        "a": "Our goal is to remove repetitive work so your people can focus on decisions, relationships and complex cases. Most solutions keep a human in the loop."
+      },
+      {
+        "q": "How do you prevent wrong answers from AI?",
+        "a": "We ground answers in your approved data, cite sources, restrict what the system may do, test against real examples and route uncertain cases to people."
+      }
+    ],
+    "ctaTitle": "Ready to put AI to work?",
+    "ctaLead": "Tell us about the process you want to improve. We will reply with practical AI options, risks and next steps."
   }
 }

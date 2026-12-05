@@ -13,7 +13,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services }];
 const list = { '@type': 'ItemList', itemListElement: s.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: new URL(url(lang, `services/${it.slug}/`), 'https://www.seaneb.net').href })) };
 ---
 <Layout lang={lang} route={ROUTES.services} title={s.metaTitle} description={s.metaDescription} jsonld={[breadcrumbLd(crumbs), list]}>
-  <PageIntro eyebrow={s.eyebrow} title={s.title} lead={s.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
-  <section><div class="container"><ServiceCards lang={lang} /></div></section>
+  <PageIntro eyebrow={s.eyebrow} title={s.title} lead={s.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'code', sats: ['globe', 'phone', 'brain', 'cloud', 'pen', 'building'] }} />
+  <section><div class="container"><ServiceCards lang={lang} cta /></div></section>
   <FinalCTA lang={lang} />
 </Layout>

@@ -7,28 +7,31 @@ import FinalCTA from '../components/FinalCTA.astro';
 import Icon from '../components/Icon.astro';
 import { t, url, ROUTES, serviceRoute, LOCALES, type Lang } from '../lib/i18n';
 import { breadcrumbLd, faqLd, serviceLd } from '../lib/schema';
+import { OFFER_ICONS } from '../lib/visuals';
 interface Props { lang: Lang; slug: string }
 const { lang, slug } = Astro.props;
 const d = t(lang);
 const s = d.services.items.find((x) => x.slug === slug)!;
 const route = serviceRoute(slug);
+const icons = OFFER_ICONS[slug] ?? [];
+const isAI = ['generative-ai-development', 'ai-agents-automation', 'ai-ml-development'].includes(slug);
 const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, href: url(lang, ROUTES.services) }, { name: s.name }];
 ---
 <Layout lang={lang} route={route} title={s.metaTitle} description={s.metaDescription}
   jsonld={[breadcrumbLd(crumbs), serviceLd(s.name, s.metaDescription, url(lang, route), LOCALES[lang].hreflang), faqLd(s.faq)]}>
-  <PageIntro eyebrow={d.ui.services} title={s.name} lead={s.intro} crumbs={crumbs} label={d.ui.breadcrumb}>
+  <PageIntro eyebrow={d.ui.services} title={s.name} lead={s.intro} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: s.icon, sats: icons, variant: isAI ? 'network' : 'orbit' }}>
     <div class="actions">
       <a href={url(lang, ROUTES.contact)} class="btn btn-primary">{d.ui.getQuote}<Icon name="arrow" size={18} class="flip" /></a>
-      <a href={url(lang, ROUTES.hire)} class="btn btn-secondary">{d.ui.hire}</a>
+      {isAI ? <a href={url(lang, ROUTES.ai)} class="btn btn-secondary">{d.ui.allAi}</a> : <a href={url(lang, ROUTES.hire)} class="btn btn-secondary">{d.ui.hire}</a>}
     </div>
   </PageIntro>
 
   <section aria-labelledby="offer-title">
     <div class="container">
       <div class="section-head"><h2 id="offer-title">{d.services.offeringsTitle}</h2></div>
-      <ul class="grid grid-3">
-        {s.offerings.map((o) => (
-          <li class="card"><span class="icon-tile"><Icon name={s.icon} size={24} /></span><h3>{o.title}</h3><p>{o.text}</p></li>
+      <ul class="grid grid-3 reveal-group">
+        {s.offerings.map((o, i) => (
+          <li class="card card-glow"><span class="icon-tile"><Icon name={icons[i] ?? s.icon} size={24} /></span><h3>{o.title}</h3><p>{o.text}</p></li>
         ))}
       </ul>
     </div>
@@ -37,7 +40,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, hre
   <section class="section-alt" aria-labelledby="out-title">
     <div class="container out-grid">
       <div class="section-head"><h2 id="out-title">{d.services.outcomesTitle}</h2></div>
-      <ul class="check-list outcomes">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
+      <ul class="check-list outcomes reveal-group">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
     </div>
   </section>
 
@@ -46,7 +49,7 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, hre
   <section class="section-alt" aria-labelledby="rel-title">
     <div class="container">
       <div class="section-head"><h2 id="rel-title">{d.services.relatedTitle}</h2></div>
-      <ServiceCards lang={lang} exclude={slug} limit={3} />
+      <ServiceCards lang={lang} exclude={[slug]} limit={3} />
     </div>
   </section>
   <FinalCTA lang={lang} />

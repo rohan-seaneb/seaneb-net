@@ -47,7 +47,11 @@
     "faqTitle": "Häufig gestellte Fragen",
     "notFoundTitle": "Seite nicht gefunden",
     "notFoundText": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
-    "notFoundCta": "Zurück zur Startseite"
+    "notFoundCta": "Zurück zur Startseite",
+    "ai": "KI-Lösungen",
+    "aiKicker": "KI-Lösungen",
+    "menuAiDesc": "Generative KI, KI-Agenten und Automatisierung",
+    "allAi": "KI-Lösungen entdecken"
   },
   "home": {
     "metaTitle": "Individuelle Softwareentwicklung | Seaneb.Net",
@@ -172,7 +176,17 @@
     "ctaTitle": "Sie haben eine Software-Idee? Setzen wir sie um.",
     "ctaLead": "Erzählen Sie uns, was Sie entwickeln möchten. Ein Engineer — kein Vertriebsmitarbeiter — antwortet Ihnen mit Rückfragen, Optionen und nächsten Schritten.",
     "ctaButton": "E-Mail an hello@seaneb.net",
-    "ctaSecondary": "Entwickler buchen"
+    "ctaSecondary": "Entwickler buchen",
+    "aiEyebrow": "KI-Lösungen",
+    "aiTitle": "KI gewinnbringend im ganzen Unternehmen einsetzen",
+    "aiLead": "Von Assistenten, die Kundenanfragen in Sekunden beantworten, bis zu Agenten, die Backoffice-Abläufe übernehmen: Wir konzipieren, entwickeln und integrieren KI, die sicher und messbar ist und auf Ihren eigenen Daten basiert.",
+    "aiPoints": [
+      "Generative KI-Anwendungen und Copilots",
+      "KI-Agenten, die mehrstufige Aufgaben automatisieren",
+      "Wissenssuche in Ihren Dokumenten",
+      "KI für Dokumente, Bilder und Sprache"
+    ],
+    "aiCta": "KI-Lösungen entdecken"
   },
   "services": {
     "metaTitle": "Softwareentwicklung: Unsere Leistungen | Seaneb.Net",
@@ -351,7 +365,7 @@
       },
       {
         "slug": "ai-ml-development",
-        "icon": "spark",
+        "icon": "brain",
         "name": "KI & Machine Learning",
         "short": "Generative KI-Assistenten, intelligente Automatisierung und Prognosemodelle, die echte Geschäftsprobleme lösen.",
         "metaTitle": "KI- & Machine-Learning-Entwicklung | Seaneb.Net",
@@ -676,6 +690,116 @@
           {
             "q": "Was umfasst ein Supportplan?",
             "a": "Monitoring, Fehlerbehebungen, Sicherheitsupdates und ein monatliches Kontingent an Stunden für Verbesserungen — mit vereinbarten Reaktionszeiten."
+          }
+        ]
+      },
+      {
+        "slug": "generative-ai-development",
+        "icon": "spark",
+        "name": "Generative KI-Entwicklung",
+        "short": "LLM-basierte Anwendungen, Copilots und Chatbots auf Basis Ihrer Daten — mit Datenschutz und Evaluierung von Anfang an.",
+        "metaTitle": "Generative KI-Entwicklung für Unternehmen | Seaneb.Net",
+        "metaDescription": "Generative KI-Entwicklung: LLM-Apps, Copilots, Chatbots und RAG-Wissenssuche mit OpenAI, Claude, Gemini oder Open-Source-Modellen – sicher auf Ihren Daten.",
+        "intro": "Generative KI entwirft, fasst zusammen, beantwortet und analysiert in Sekunden. Wir machen daraus zuverlässige Produkte, die Ihr Wissen nutzen, Ihre Sicherheitsvorgaben einhalten und deren Qualität messbar bleibt.",
+        "offerings": [
+          {
+            "title": "Entwicklung von LLM-Anwendungen",
+            "text": "Individuelle Anwendungen auf Basis von GPT, Claude, Gemini oder Open-Source-Modellen."
+          },
+          {
+            "title": "Copilots für Ihre Software",
+            "text": "KI-Unterstützung direkt in den Tools, die Ihre Teams bereits nutzen."
+          },
+          {
+            "title": "Chatbots & Assistenten",
+            "text": "Assistenten für Kunden und Mitarbeitende im Web, in mobilen Apps und Messaging-Diensten."
+          },
+          {
+            "title": "RAG-Wissenssuche",
+            "text": "Antworten aus Ihren eigenen Dokumenten — mit Quellenangaben und Zugriffskontrolle."
+          },
+          {
+            "title": "Prompt- & Evaluation-Engineering",
+            "text": "Testsets, Guardrails und Monitoring für gleichbleibende Qualität."
+          },
+          {
+            "title": "Private & On-Premise-LLMs",
+            "text": "Open-Source-Modelle in Ihrer eigenen Cloud für sensible Daten."
+          }
+        ],
+        "outcomes": [
+          "Schnellere Antworten für Kunden und Mitarbeitende",
+          "Wissen, das leicht zu finden ist",
+          "KI auf Basis Ihrer eigenen Daten",
+          "Volle Kontrolle über Qualität und Kosten"
+        ],
+        "faq": [
+          {
+            "q": "Welches große Sprachmodell sollten wir einsetzen?",
+            "a": "Das hängt von Ihren Anforderungen an Genauigkeit, Sprache, Datenschutz und Kosten ab. Wir testen einige geeignete Modelle an Ihren realen Beispielen und empfehlen das passendste."
+          },
+          {
+            "q": "Kann generative KI unsere internen Dokumente sicher nutzen?",
+            "a": "Ja. Mit Retrieval-Augmented Generation liest das Modell nur die Dokumente, die der jeweilige Nutzer sehen darf, und Ihre Daten werden nicht zum Training öffentlicher Modelle verwendet."
+          },
+          {
+            "q": "Wie lange dauert ein Projekt mit generativer KI?",
+            "a": "Ein fokussierter Prototyp dauert in der Regel 3 bis 6 Wochen; der Produktivbetrieb folgt, sobald Genauigkeit und Nutzen belegt sind."
+          }
+        ]
+      },
+      {
+        "slug": "ai-agents-automation",
+        "icon": "bot",
+        "name": "KI-Agenten & Automatisierung",
+        "short": "KI-Agenten, die mehrstufige Aufgaben in Ihren Systemen erledigen — mit menschlicher Freigabe, wo es darauf ankommt.",
+        "metaTitle": "KI-Agenten & intelligente Automatisierung | Seaneb.Net",
+        "metaDescription": "Individuelle KI-Agenten und intelligente Automatisierung: Agenten, die in Ihren Apps und APIs lesen, entscheiden und handeln – mit Freigaben und Audit-Logs.",
+        "intro": "KI-Agenten können mehr als chatten: Sie lesen Informationen, entscheiden über nächste Schritte und führen Aktionen in Ihren Systemen aus. Wir entwickeln Agenten, die echte Arbeit sicher automatisieren — mit klaren Grenzen, Freigaben und lückenlosen Audit-Trails.",
+        "offerings": [
+          {
+            "title": "Prozessanalyse",
+            "text": "Repetitive, regelbasierte Arbeit identifizieren, die Agenten übernehmen können."
+          },
+          {
+            "title": "Individuelle KI-Agenten",
+            "text": "Agenten, die Ihre Tools und APIs nutzen, um mehrstufige Aufgaben zu erledigen."
+          },
+          {
+            "title": "Intelligente Dokumenten-Workflows",
+            "text": "E-Mails, Formulare und Anhänge automatisch auslesen, klassifizieren und weiterleiten."
+          },
+          {
+            "title": "Systemintegrationen",
+            "text": "Agenten mit CRM, ERP, Helpdesk, E-Mail und Datenbanken verbinden."
+          },
+          {
+            "title": "Freigaben & Guardrails",
+            "text": "Human-in-the-Loop-Schritte, Berechtigungen und Grenzen für jede Aktion."
+          },
+          {
+            "title": "Monitoring & Audit",
+            "text": "Logs, Dashboards und Alerts, die zeigen, was jeder Agent getan hat und warum."
+          }
+        ],
+        "outcomes": [
+          "Jede Woche Stunden manueller Arbeit eingespart",
+          "Schnellere Bearbeitung von Routineanfragen",
+          "Weniger Fehler bei repetitiven Aufgaben",
+          "Lückenloser Audit-Trail automatisierter Aktionen"
+        ],
+        "faq": [
+          {
+            "q": "Was ist ein KI-Agent?",
+            "a": "Ein KI-Agent ist Software, die mithilfe eines Sprachmodells Schritte plant und Tools aufruft — etwa eine Datenbank durchsucht oder einen CRM-Datensatz aktualisiert —, um eine Aufgabe zu erledigen, statt nur eine Frage zu beantworten."
+          },
+          {
+            "q": "Ist es sicher, KI Aktionen ausführen zu lassen?",
+            "a": "Wir beschränken jeden Agenten auf bestimmte Tools und Berechtigungen, verlangen für sensible Aktionen eine menschliche Freigabe und protokollieren jeden Schritt, damit Sie ihn prüfen und rückgängig machen können."
+          },
+          {
+            "q": "Worin unterscheidet sich das von klassischer RPA?",
+            "a": "RPA folgt festen Skripten und scheitert, sobald sich Eingaben ändern. KI-Agenten verstehen unstrukturierte Informationen wie E-Mails und Dokumente und kommen mit Abweichungen zurecht — und halten sich dabei weiterhin an Ihre Regeln."
           }
         ]
       }
@@ -1060,5 +1184,197 @@
         "p": "Für diese Bedingungen gilt das Recht Indiens; zuständig sind die Gerichte in Gujarat."
       }
     ]
+  },
+  "aiPage": {
+    "metaTitle": "KI-Entwicklung & KI-Lösungen für Unternehmen | Seaneb.Net",
+    "metaDescription": "Generative KI, KI-Agenten, Chatbots, RAG-Wissenssuche, Dokumenten-KI, Computer Vision und Predictive Analytics – sicher auf Ihren Daten umgesetzt.",
+    "eyebrow": "KI-Lösungen",
+    "title": "KI-Lösungen mit messbarem Geschäftsnutzen",
+    "lead": "Wir begleiten Unternehmen vom KI-Experiment zur KI im Produktivbetrieb: praxisnahe Assistenten, Agenten und Modelle, verbunden mit Ihren Daten und Systemen — mit Datenschutz, Evaluierung und menschlicher Aufsicht von Anfang an.",
+    "ctaPrimary": "KI-Projekt besprechen",
+    "solutionsEyebrow": "Was wir entwickeln",
+    "solutionsTitle": "KI-Lösungen für jeden Unternehmensbereich",
+    "solutionsLead": "Starten Sie mit einem Anwendungsfall mit hohem Nutzen und bauen Sie aus, sobald die Ergebnisse überzeugen.",
+    "solutions": [
+      {
+        "title": "Generative KI & LLM-Anwendungen",
+        "text": "Individuelle Anwendungen auf Basis großer Sprachmodelle zum Schreiben, Zusammenfassen, Analysieren und Erstellen von Inhalten.",
+        "points": [
+          "Erstellung von Inhalten und Berichten",
+          "Zusammenfassungen langer Dokumente",
+          "Copilots in Ihrer Software"
+        ]
+      },
+      {
+        "title": "KI-Agenten & Prozessautomatisierung",
+        "text": "Agenten, die mehrstufige Aufgaben über Ihre Tools hinweg planen und erledigen — mit Freigaben, wo ein Mensch entscheiden sollte.",
+        "points": [
+          "Automatisierung von Backoffice-Aufgaben",
+          "Anbindung von Tools und APIs",
+          "Freigaben mit Human-in-the-Loop"
+        ]
+      },
+      {
+        "title": "KI-Chatbots & virtuelle Assistenten",
+        "text": "Assistenten für Kunden und Mitarbeitende auf Ihrer Website, in Apps, auf WhatsApp oder in internen Tools.",
+        "points": [
+          "Kundensupport rund um die Uhr",
+          "Mehrsprachige Konversationen",
+          "Übergabe an menschliche Ansprechpartner"
+        ]
+      },
+      {
+        "title": "Wissenssuche (RAG)",
+        "text": "Stellen Sie Fragen in natürlicher Sprache und erhalten Sie Antworten aus Ihren eigenen Dokumenten — mit Quellenangaben.",
+        "points": [
+          "Wissen zu Richtlinien und Produkten",
+          "Suche über viele Dateiformate",
+          "Zugriffskontrolle pro Nutzer"
+        ]
+      },
+      {
+        "title": "Dokumenten-KI & OCR",
+        "text": "Rechnungen, Formulare, Verträge und Ausweise auslesen, Daten extrahieren und an das richtige System weiterleiten.",
+        "points": [
+          "Extraktion aus Rechnungen und Formularen",
+          "Unterstützung bei der Vertragsprüfung",
+          "Automatische Validierung"
+        ]
+      },
+      {
+        "title": "Computer Vision",
+        "text": "Bilder und Videos analysieren, um Qualität zu prüfen, Objekte zu zählen, Etiketten zu lesen oder Ereignisse zu erkennen.",
+        "points": [
+          "Visuelle Qualitätsprüfung",
+          "Objekt- und Etikettenerkennung",
+          "Kamerabasierte Überwachung"
+        ]
+      },
+      {
+        "title": "Predictive Analytics",
+        "text": "Machine-Learning-Modelle, die Nachfrage, Kundenabwanderung, Risiken und weitere Kennzahlen aus Ihren Daten prognostizieren.",
+        "points": [
+          "Nachfrage- und Absatzprognosen",
+          "Abwanderungs- und Risikobewertung",
+          "Anomalieerkennung"
+        ]
+      },
+      {
+        "title": "Sprach-KI & Voice AI",
+        "text": "Anrufe und Meetings transkribieren, übersetzen und analysieren — oder Nutzer per Sprache mit Ihrer Software interagieren lassen.",
+        "points": [
+          "Transkription und Auswertung von Anrufen",
+          "Sprachassistenten",
+          "Meeting-Zusammenfassungen"
+        ]
+      },
+      {
+        "title": "KI-Strategie & KI-Readiness",
+        "text": "Die lohnenden Anwendungsfälle finden, Ihre Daten prüfen und eine sichere, bezahlbare Roadmap planen.",
+        "points": [
+          "Workshops zur Identifikation von Anwendungsfällen",
+          "Daten- und Risikobewertung",
+          "Beratung zu Eigenentwicklung oder Zukauf"
+        ]
+      }
+    ],
+    "useCasesTitle": "Wo KI Mehrwert schafft",
+    "useCasesLead": "Beispiele für KI-Anwendungsfälle, die wir für unterschiedliche Teams umsetzen.",
+    "useCases": [
+      {
+        "title": "Kundenservice",
+        "text": "Häufige Fragen sofort beantworten und Servicemitarbeitenden Antwortvorschläge und Fallzusammenfassungen liefern."
+      },
+      {
+        "title": "Vertrieb & Marketing",
+        "text": "Leads qualifizieren, Ansprache personalisieren und markenkonforme Inhalte schneller erstellen."
+      },
+      {
+        "title": "Finanzen & Betrieb",
+        "text": "Rechnungsverarbeitung, Abstimmungen, Reporting und Freigaben automatisieren."
+      },
+      {
+        "title": "Personalwesen",
+        "text": "Bewerbungen vorsortieren, Fragen zu Richtlinien beantworten und das Onboarding beschleunigen."
+      },
+      {
+        "title": "Gesundheitswesen",
+        "text": "Klinische Notizen zusammenfassen, Anfragen priorisieren und Verwaltungsarbeit vereinfachen."
+      },
+      {
+        "title": "Fertigung & Logistik",
+        "text": "Qualität per Kamera prüfen, Nachfrage prognostizieren und Wartungsbedarf vorhersagen."
+      }
+    ],
+    "processTitle": "Von der Idee zur KI im Produktivbetrieb",
+    "processLead": "Ein praxisnaher, risikoarmer Weg, der den Nutzen früh belegt.",
+    "process": [
+      {
+        "title": "Anwendungsfall finden",
+        "text": "Ein Problem mit klarem Nutzen und messbaren Erfolgskriterien auswählen."
+      },
+      {
+        "title": "Daten prüfen",
+        "text": "Datenqualität, Zugriff, Datenschutz und Compliance-Anforderungen bewerten."
+      },
+      {
+        "title": "Prototyp & Evaluierung",
+        "text": "Einen funktionsfähigen Prototyp entwickeln und an realen Beispielen testen."
+      },
+      {
+        "title": "Integration & Launch",
+        "text": "Anbindung an Ihre Systeme — mit Sicherheit, Monitoring und Fallback-Lösungen."
+      },
+      {
+        "title": "Überwachen & verbessern",
+        "text": "Genauigkeit, Kosten und Nutzung verfolgen und kontinuierlich optimieren."
+      }
+    ],
+    "principlesTitle": "Verantwortungsvolle KI by Design",
+    "principlesLead": "Vertrauenswürdige KI ist eine Grundvoraussetzung, kein Nachgedanke.",
+    "principles": [
+      {
+        "title": "Datenschutz zuerst",
+        "text": "Ihre Daten bleiben in freigegebenen Umgebungen und werden nicht zum Training öffentlicher Modelle verwendet."
+      },
+      {
+        "title": "Menschliche Aufsicht",
+        "text": "Menschen prüfen und genehmigen die Entscheidungen, auf die es ankommt."
+      },
+      {
+        "title": "Gemessene Genauigkeit",
+        "text": "Jede KI-Funktion wird vor und nach dem Launch an realen Beispielen getestet."
+      },
+      {
+        "title": "Transparente Kosten",
+        "text": "Wir schätzen und überwachen Modell- und Infrastrukturkosten vom ersten Tag an."
+      }
+    ],
+    "platformsTitle": "Modelle und Plattformen, mit denen wir arbeiten",
+    "platformsLead": "Wir wählen das Modell, das zu Ihren Anforderungen an Genauigkeit, Datenschutz und Budget passt — kommerziell oder Open Source, in der Cloud oder auf Ihren eigenen Servern.",
+    "faq": [
+      {
+        "q": "Wie starten wir mit KI?",
+        "a": "Am besten mit einem kurzen Discovery-Workshop, in dem wir ein oder zwei Anwendungsfälle mit klarem Nutzen identifizieren. Anschließend entwickeln wir innerhalb weniger Wochen einen Prototyp und messen die Ergebnisse, bevor wir skalieren."
+      },
+      {
+        "q": "Welche KI-Modelle setzen Sie ein?",
+        "a": "Wir arbeiten mit führenden kommerziellen Modellen wie OpenAI GPT, Anthropic Claude und Google Gemini sowie mit Open-Source-Modellen wie Llama und Mistral — und wählen je Anwendungsfall nach Genauigkeit, Datenschutz und Kosten aus."
+      },
+      {
+        "q": "Kann KI auf unseren eigenen Servern laufen?",
+        "a": "Ja. Wenn Daten Ihre Umgebung nicht verlassen dürfen, betreiben wir Open-Source-Modelle in Ihrer Private Cloud oder auf Ihren eigenen Servern."
+      },
+      {
+        "q": "Wird KI unsere Mitarbeitenden ersetzen?",
+        "a": "Unser Ziel ist es, repetitive Arbeit abzunehmen, damit sich Ihr Team auf Entscheidungen, Beziehungen und komplexe Fälle konzentrieren kann. Bei den meisten Lösungen bleibt ein Mensch eingebunden."
+      },
+      {
+        "q": "Wie verhindern Sie falsche Antworten der KI?",
+        "a": "Wir stützen Antworten auf Ihre freigegebenen Daten, nennen Quellen, begrenzen, was das System tun darf, testen an realen Beispielen und leiten unsichere Fälle an Menschen weiter."
+      }
+    ],
+    "ctaTitle": "Bereit, KI gewinnbringend einzusetzen?",
+    "ctaLead": "Erzählen Sie uns, welchen Prozess Sie verbessern möchten. Wir antworten mit praxisnahen KI-Optionen, Risiken und nächsten Schritten."
   }
 }

@@ -1,0 +1,130 @@
+{
+  "ui": {
+    "ai": "Soluciones de IA",
+    "aiKicker": "Soluciones de IA",
+    "menuAiDesc": "IA generativa, agentes de IA y automatización",
+    "allAi": "Descubra nuestras soluciones de IA"
+  },
+  "home": {
+    "aiEyebrow": "Soluciones de IA",
+    "aiTitle": "Ponga la IA a trabajar en toda su empresa",
+    "aiLead": "Desde asistentes que responden a sus clientes en segundos hasta agentes que gestionan procesos de back-office, diseñamos, desarrollamos e integramos IA segura, medible y basada en sus propios datos.",
+    "aiPoints": [
+      "Aplicaciones y copilotos de IA generativa",
+      "Agentes de IA que automatizan tareas de varios pasos",
+      "Búsqueda de conocimiento en sus documentos",
+      "IA para documentos, visión y voz"
+    ],
+    "aiCta": "Descubra nuestras soluciones de IA"
+  },
+  "aiPage": {
+    "metaTitle": "Desarrollo de IA y soluciones de IA | Seaneb.Net",
+    "metaDescription": "Soluciones de inteligencia artificial: IA generativa, agentes de IA, chatbots, búsqueda RAG, IA documental, visión artificial y analítica predictiva.",
+    "eyebrow": "Soluciones de IA",
+    "title": "Soluciones de IA que aportan valor de negocio medible",
+    "lead": "Ayudamos a las empresas a pasar de los experimentos con IA a la IA en producción: asistentes, agentes y modelos prácticos conectados a sus datos y sistemas, con privacidad, evaluación y supervisión humana desde el diseño.",
+    "ctaPrimary": "Hablemos de su proyecto de IA",
+    "solutionsEyebrow": "Qué desarrollamos",
+    "solutionsTitle": "Soluciones de IA para cada área de su empresa",
+    "solutionsLead": "Empiece por un caso de uso de alto valor y amplíe cuando los resultados estén demostrados.",
+    "solutions": [
+      { "title": "IA generativa y aplicaciones LLM", "text": "Aplicaciones a medida basadas en grandes modelos de lenguaje para redactar, resumir, analizar y generar contenido.", "points": ["Generación de contenidos e informes", "Resúmenes de documentos extensos", "Copilotos integrados en su software"] },
+      { "title": "Agentes de IA y automatización de procesos", "text": "Agentes que planifican y completan tareas de varios pasos en sus herramientas, con aprobaciones cuando la decisión corresponde a una persona.", "points": ["Automatización de tareas de back-office", "Llamadas a herramientas y API", "Aprobaciones con supervisión humana"] },
+      { "title": "Chatbots y asistentes virtuales con IA", "text": "Asistentes para clientes y empleados en su sitio web, sus aplicaciones, WhatsApp o sus herramientas internas.", "points": ["Atención al cliente 24/7", "Conversaciones multilingües", "Derivación a agentes humanos"] },
+      { "title": "Búsqueda de conocimiento (RAG)", "text": "Haga preguntas en lenguaje natural y obtenga respuestas a partir de sus propios documentos, con las fuentes citadas.", "points": ["Conocimiento sobre políticas y productos", "Búsqueda en múltiples tipos de archivo", "Control de acceso por usuario"] },
+      { "title": "IA documental y OCR", "text": "Lea facturas, formularios, contratos y documentos de identidad, extraiga los datos y envíelos al sistema adecuado.", "points": ["Extracción de datos de facturas y formularios", "Apoyo en la revisión de contratos", "Validación automática"] },
+      { "title": "Visión artificial", "text": "Analice imágenes y vídeo para inspeccionar la calidad, contar artículos, leer etiquetas o detectar eventos.", "points": ["Inspección visual de calidad", "Detección de objetos y etiquetas", "Monitorización mediante cámaras"] },
+      { "title": "Analítica predictiva", "text": "Modelos de aprendizaje automático que predicen la demanda, la pérdida de clientes, el riesgo y otros resultados a partir de sus datos.", "points": ["Previsión de demanda y ventas", "Puntuación de abandono y riesgo", "Detección de anomalías"] },
+      { "title": "IA de voz y habla", "text": "Transcriba, traduzca y analice llamadas y reuniones, o permita que los usuarios hablen con su software.", "points": ["Transcripción y análisis de llamadas", "Asistentes de voz", "Resúmenes de reuniones"] },
+      { "title": "Estrategia y preparación para la IA", "text": "Identifique los casos de uso que merecen la pena, evalúe sus datos y planifique una hoja de ruta segura y asequible.", "points": ["Talleres de identificación de casos de uso", "Evaluación de datos y riesgos", "Asesoría sobre desarrollar o comprar"] }
+    ],
+    "useCasesTitle": "Dónde la IA genera valor",
+    "useCasesLead": "Ejemplos de casos de uso de IA que desarrollamos para distintos equipos.",
+    "useCases": [
+      { "title": "Atención al cliente", "text": "Resuelva al instante las preguntas frecuentes y ofrezca a sus agentes respuestas sugeridas y resúmenes de cada caso." },
+      { "title": "Ventas y marketing", "text": "Califique leads, personalice la prospección y genere más rápido contenido alineado con su marca." },
+      { "title": "Finanzas y operaciones", "text": "Automatice el procesamiento de facturas, las conciliaciones, los informes y las aprobaciones." },
+      { "title": "Recursos humanos", "text": "Filtre candidaturas, responda preguntas sobre políticas internas y agilice la incorporación de personal." },
+      { "title": "Salud", "text": "Resuma notas clínicas, clasifique solicitudes y simplifique las tareas administrativas." },
+      { "title": "Fabricación y logística", "text": "Inspeccione la calidad con cámaras, prevea la demanda y anticipe las necesidades de mantenimiento." }
+    ],
+    "processTitle": "De la idea a la IA en producción",
+    "processLead": "Un camino práctico y de bajo riesgo que demuestra el valor desde el principio.",
+    "process": [
+      { "title": "Identificar el caso de uso", "text": "Elegimos un problema con un valor claro y criterios de éxito medibles." },
+      { "title": "Revisar los datos", "text": "Evaluamos la calidad de los datos, el acceso y los requisitos de privacidad y cumplimiento normativo." },
+      { "title": "Prototipar y evaluar", "text": "Construimos un prototipo funcional y lo probamos con ejemplos reales." },
+      { "title": "Integrar y lanzar", "text": "Lo conectamos con sus sistemas con seguridad, monitorización y planes de contingencia." },
+      { "title": "Supervisar y mejorar", "text": "Medimos la precisión, el coste y el uso, y mejoramos de forma continua." }
+    ],
+    "principlesTitle": "IA responsable desde el diseño",
+    "principlesLead": "Una IA fiable es un requisito, no un añadido de última hora.",
+    "principles": [
+      { "title": "Privacidad ante todo", "text": "Sus datos permanecen en entornos aprobados y no se utilizan para entrenar modelos públicos." },
+      { "title": "Supervisión humana", "text": "Las personas revisan y aprueban las decisiones importantes." },
+      { "title": "Precisión medida", "text": "Cada función de IA se prueba con ejemplos reales antes y después del lanzamiento." },
+      { "title": "Costes transparentes", "text": "Estimamos y supervisamos los costes de modelos e infraestructura desde el primer día." }
+    ],
+    "platformsTitle": "Modelos y plataformas con los que trabajamos",
+    "platformsLead": "Elegimos el modelo que mejor se ajusta a sus necesidades de precisión, privacidad y presupuesto: comercial o de código abierto, en la nube o en sus propios servidores.",
+    "faq": [
+      { "q": "¿Cómo empezamos con la IA?", "a": "Empiece con un breve taller de descubrimiento para identificar uno o dos casos de uso con un valor claro. Después desarrollamos un prototipo en pocas semanas y medimos los resultados antes de escalar." },
+      { "q": "¿Qué modelos de IA utilizan?", "a": "Trabajamos con modelos comerciales líderes como OpenAI GPT, Anthropic Claude y Google Gemini, y con modelos de código abierto como Llama y Mistral, y elegimos en cada caso de uso según la precisión, la privacidad y el coste." },
+      { "q": "¿Puede la IA ejecutarse en nuestros propios servidores?", "a": "Sí. Cuando los datos no deben salir de su entorno, desplegamos modelos de código abierto en su nube privada o en sus propios servidores." },
+      { "q": "¿La IA sustituirá a nuestro personal?", "a": "Nuestro objetivo es eliminar el trabajo repetitivo para que su equipo pueda centrarse en las decisiones, las relaciones y los casos complejos. La mayoría de las soluciones mantienen a una persona en el proceso." },
+      { "q": "¿Cómo evitan que la IA dé respuestas incorrectas?", "a": "Basamos las respuestas en sus datos aprobados, citamos las fuentes, limitamos lo que el sistema puede hacer, realizamos pruebas con ejemplos reales y derivamos los casos dudosos a personas." }
+    ],
+    "ctaTitle": "¿Listo para poner la IA a trabajar?",
+    "ctaLead": "Cuéntenos qué proceso quiere mejorar. Le responderemos con opciones prácticas de IA, riesgos y próximos pasos."
+  },
+  "services": {
+    "items+": [
+      {
+        "slug": "generative-ai-development",
+        "icon": "spark",
+        "name": "Desarrollo de IA generativa",
+        "short": "Aplicaciones basadas en LLM, copilotos y chatbots que trabajan con sus datos, con privacidad y evaluación integradas.",
+        "metaTitle": "Empresa de desarrollo de IA generativa | Seaneb.Net",
+        "metaDescription": "Desarrollo de IA generativa: aplicaciones LLM, copilotos, chatbots y búsqueda RAG con OpenAI, Claude, Gemini o modelos de código abierto, con sus datos.",
+        "intro": "La IA generativa puede redactar, resumir, responder y analizar en segundos. Nosotros convertimos esa capacidad en productos fiables que aprovechan su conocimiento, respetan sus normas de seguridad y mantienen una calidad medible.",
+        "offerings": [
+          { "title": "Desarrollo de aplicaciones LLM", "text": "Aplicaciones a medida basadas en GPT, Claude, Gemini o modelos de código abierto." },
+          { "title": "Copilotos para su software", "text": "Asistencia de IA integrada directamente en las herramientas que sus equipos ya utilizan." },
+          { "title": "Chatbots y asistentes", "text": "Asistentes para clientes y empleados en la web, en el móvil y en aplicaciones de mensajería." },
+          { "title": "Búsqueda de conocimiento RAG", "text": "Respuestas a partir de sus propios documentos, con fuentes y control de acceso." },
+          { "title": "Ingeniería de prompts y evaluación", "text": "Conjuntos de pruebas, salvaguardas y monitorización para una calidad constante." },
+          { "title": "LLM privados y on-premise", "text": "Modelos de código abierto desplegados en su propia nube para datos sensibles." }
+        ],
+        "outcomes": ["Respuestas más rápidas para clientes y empleados", "Conocimiento fácil de encontrar", "IA basada en sus propios datos", "Control claro de la calidad y el coste"],
+        "faq": [
+          { "q": "¿Qué gran modelo de lenguaje deberíamos utilizar?", "a": "Depende de sus necesidades de precisión, idioma, privacidad y coste. Comparamos varios modelos adecuados con sus ejemplos reales y le recomendamos el que mejor se ajusta." },
+          { "q": "¿Puede la IA generativa utilizar nuestros documentos internos de forma segura?", "a": "Sí. Con la generación aumentada por recuperación (RAG), el modelo solo lee los documentos que cada usuario tiene permiso para ver, y sus datos no se utilizan para entrenar modelos públicos." },
+          { "q": "¿Cuánto dura un proyecto de IA generativa?", "a": "Un prototipo bien acotado suele llevar de 3 a 6 semanas; el despliegue en producción llega una vez demostrados la precisión y el valor." }
+        ]
+      },
+      {
+        "slug": "ai-agents-automation",
+        "icon": "bot",
+        "name": "Agentes de IA y automatización",
+        "short": "Agentes de IA que completan tareas de varios pasos en sus sistemas, con aprobación humana cuando es necesaria.",
+        "metaTitle": "Agentes de IA y automatización inteligente | Seaneb.Net",
+        "metaDescription": "Agentes de IA a medida y automatización inteligente: agentes que leen, deciden y actúan en sus aplicaciones y API, con aprobaciones y auditoría.",
+        "intro": "Los agentes de IA van más allá del chat: leen información, deciden los siguientes pasos y ejecutan acciones en sus sistemas. Desarrollamos agentes que automatizan trabajo real de forma segura, con límites claros, aprobaciones y registros de auditoría.",
+        "offerings": [
+          { "title": "Análisis de procesos", "text": "Identificamos el trabajo repetitivo y basado en reglas que pueden asumir los agentes." },
+          { "title": "Agentes de IA a medida", "text": "Agentes que utilizan sus herramientas y API para completar tareas de varios pasos." },
+          { "title": "Flujos documentales inteligentes", "text": "Lea, clasifique y distribuya automáticamente correos electrónicos, formularios y archivos adjuntos." },
+          { "title": "Integración de sistemas", "text": "Conecte los agentes con su CRM, ERP, helpdesk, correo electrónico y bases de datos." },
+          { "title": "Aprobaciones y salvaguardas", "text": "Pasos con supervisión humana, permisos y límites en cada acción." },
+          { "title": "Monitorización y auditoría", "text": "Registros, paneles y alertas que muestran qué hizo cada agente y por qué." }
+        ],
+        "outcomes": ["Horas de trabajo manual ahorradas cada semana", "Respuesta más rápida a las solicitudes rutinarias", "Menos errores en tareas repetitivas", "Trazabilidad completa de las acciones automatizadas"],
+        "faq": [
+          { "q": "¿Qué es un agente de IA?", "a": "Un agente de IA es un software que utiliza un modelo de lenguaje para planificar pasos y llamar a herramientas (por ejemplo, buscar en una base de datos o actualizar un registro del CRM) con el fin de completar una tarea, no solo de responder a una pregunta." },
+          { "q": "¿Es seguro dejar que la IA ejecute acciones?", "a": "Limitamos cada agente a herramientas y permisos concretos, exigimos aprobación humana para las acciones sensibles y registramos cada paso para que pueda revisarlo y revertirlo." },
+          { "q": "¿En qué se diferencia de la RPA tradicional?", "a": "La RPA sigue guiones fijos y falla cuando cambian los datos de entrada. Los agentes de IA pueden comprender información no estructurada, como correos electrónicos y documentos, y gestionar variaciones, sin dejar de seguir sus reglas." }
+        ]
+      }
+    ]
+  }
+}

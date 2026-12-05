@@ -1,19 +1,36 @@
 ---
 import Icon from './Icon.astro';
-import { t, url, serviceRoute, type Lang } from '../lib/i18n';
-interface Props { lang: Lang; exclude?: string; limit?: number; headingLevel?: 'h2' | 'h3' }
-const { lang, exclude, limit } = Astro.props;
+import { t, url, serviceRoute, ROUTES, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; exclude?: string[]; limit?: number; cta?: boolean }
+const { lang, exclude = [], limit, cta = false } = Astro.props;
 const d = t(lang);
-let items = d.services.items.filter((s) => s.slug !== exclude);
+const AI = ['generative-ai-development', 'ai-agents-automation', 'ai-ml-development'];
+let items = d.services.items.filter((s) => !exclude.includes(s.slug));
 if (limit) items = items.slice(0, limit);
 ---
-<ul class="grid grid-3">
+<ul class="grid grid-3 reveal-group">
   {items.map((s) => (
-    <li class="card is-link">
-      <span class="icon-tile"><Icon name={s.icon} size={24} /></span>
+    <li class:list={['card is-link card-glow', { 'is-ai': AI.includes(s.slug) }]}>
+      <span class="card-top"><span class:list={['icon-tile', { 'icon-grad': AI.includes(s.slug) }]}><Icon name={s.icon} size={24} /></span>{AI.includes(s.slug) && <span class="badge-ai"><Icon name="spark" size={12} />AI</span>}</span>
       <h3><a href={url(lang, serviceRoute(s.slug))} class="stretched">{s.name}</a></h3>
       <p>{s.short}</p>
       <span class="link-arrow" aria-hidden="true">{d.ui.learnMore}<Icon name="arrow" size={16} class="flip" /></span>
     </li>
   ))}
+  {cta && (
+    <li class="card cta-card-sm on-dark">
+      <span class="icon-tile icon-grad"><Icon name="chat" size={24} /></span>
+      <h3>{d.home.ctaTitle}</h3>
+      <p>{d.home.ctaLead}</p>
+      <a href={url(lang, ROUTES.contact)} class="btn btn-light btn-sm">{d.ui.getQuote}<Icon name="arrow" size={16} class="flip" /></a>
+    </li>
+  )}
 </ul>
+<style>
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .cta-card-sm { background: var(--dark); border-color: light-dark(transparent, #ffffff1f); }
+  .cta-card-sm h3 { color: #fff; }
+  .cta-card-sm p { color: var(--on-dark-muted); }
+  .cta-card-sm .btn { align-self: flex-start; margin-top: auto; }
+  .cta-card-sm:hover { transform: none; }
+</style>

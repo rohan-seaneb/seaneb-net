@@ -10,6 +10,7 @@ const ui = d.ui;
 const services = d.services.items;
 const is = (r: string) => route === r || (r !== '' && route.startsWith(r));
 const nav = [
+  { label: ui.ai, href: url(lang, ROUTES.ai), r: ROUTES.ai },
   { label: ui.industries, href: url(lang, ROUTES.industries), r: ROUTES.industries },
   { label: ui.technologies, href: url(lang, ROUTES.technologies), r: ROUTES.technologies },
   { label: ui.hire, href: url(lang, ROUTES.hire), r: ROUTES.hire },
@@ -170,7 +171,7 @@ const nav = [
     toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
     mobile.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) set(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !mobile.hidden) { set(false); toggle.focus(); } });
-    window.matchMedia('(min-width: 1200px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+    window.matchMedia('(min-width: 1280px)').addEventListener('change', (e) => { if (e.matches) set(false); });
   }
 
   // Theme: system (default) → light → dark
@@ -252,7 +253,7 @@ const nav = [
 
   .menu-toggle, .mobile-menu, .menu-toggle .icon-close, .menu-toggle[aria-expanded='true'] .icon-open { display: none; }
   .menu-toggle[aria-expanded='true'] .icon-close { display: block; }
-  @media (max-width: 1199px) {
+  @media (max-width: 1279px) {
     .desktop-nav, .header-cta { display: none; }
     .menu-toggle { display: grid; }
     .mobile-menu:not([hidden]) { inset: var(--header-height) 0 0 0; z-index: 99; overscroll-behavior: contain; background: var(--surface); border-top: 1px solid var(--line); padding: 12px 0 40px; display: block; position: fixed; overflow-y: auto; }
@@ -265,5 +266,6 @@ const nav = [
     .mobile-cta { width: 100%; margin-top: 28px; }
     html.menu-open { overflow: hidden; }
   }
+  @media (min-width: 1280px) and (max-width: 1439px) { .nav-link { padding: 0 9px; font-size: .9rem; } .header-actions { gap: 2px; } }
   @media (max-width: 420px) { .brand .logo svg { width: 116px; } .lang-code { display: none; } .lang-btn { width: 44px; padding: 0; justify-content: center; } }
 </style>

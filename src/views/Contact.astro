@@ -4,6 +4,7 @@ import PageIntro from '../components/PageIntro.astro';
 import Icon from '../components/Icon.astro';
 import { t, url, ROUTES, EMAIL, MAP_URL, SOCIALS, type Lang } from '../lib/i18n';
 import { breadcrumbLd } from '../lib/schema';
+import { CONTACT_BRIEF_ICONS } from '../lib/visuals';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const d = t(lang);
@@ -12,12 +13,12 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.contact }];
 const contactLd = { '@type': 'ContactPage', name: p.title, url: new URL(url(lang, ROUTES.contact), 'https://www.seaneb.net').href, about: { '@id': 'https://www.seaneb.net/#organization' } };
 ---
 <Layout lang={lang} route={ROUTES.contact} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs), contactLd]}>
-  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'mail', sats: ['chat', 'pin', 'clock', 'users', 'file', 'globe'] }} />
   <section>
     <div class="container contact-grid">
       <div class="grid">
         <div class="card">
-          <span class="icon-tile"><Icon name="mail" size={24} /></span>
+          <span class="icon-tile icon-grad"><Icon name="mail" size={24} /></span>
           <h2 class="h3">{p.emailTitle}</h2>
           <p>{p.emailText}</p>
           <a href={`mailto:${EMAIL}`} class="btn btn-primary email-btn"><span dir="ltr">{EMAIL}</span><Icon name="arrow" size={18} class="flip" /></a>
@@ -40,7 +41,7 @@ const contactLd = { '@type': 'ContactPage', name: p.title, url: new URL(url(lang
       </div>
       <aside class="card brief" aria-labelledby="brief-title">
         <h2 id="brief-title" class="h3">{p.briefTitle}</h2>
-        <ul class="check-list">{p.brief.map((b) => <li><Icon name="tickCircle" size={20} />{b}</li>)}</ul>
+        <ul class="brief-list">{p.brief.map((b, i) => <li><span class="icon-tile"><Icon name={CONTACT_BRIEF_ICONS[i] ?? 'tickCircle'} size={18} /></span>{b}</li>)}</ul>
         <a href={`mailto:${EMAIL}`} class="btn btn-secondary">{d.ui.getQuote}</a>
       </aside>
     </div>
@@ -55,7 +56,11 @@ const contactLd = { '@type': 'ContactPage', name: p.title, url: new URL(url(lang
   .social-list a { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; color: var(--ink); font-weight: 600; font-size: var(--fs-sm); background: var(--surface); }
   .social-list a:hover { border-color: var(--brand); color: var(--brand); }
   .brief { position: sticky; top: calc(var(--header-height) + 24px); }
-  .brief .check-list { margin: 8px 0 12px; }
+  .brief-list { display: grid; gap: 12px; margin: 8px 0 12px; }
+  .brief-list li { display: flex; align-items: center; gap: 14px; color: var(--ink); font-weight: 500; }
+  .brief-list .icon-tile { width: 38px; height: 38px; border-radius: 11px; }
+  .brief { background: var(--surface-2); }
+  .contact-grid .card:hover { transform: none; }
   .brief .btn { align-self: flex-start; }
   @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } .brief { position: static; } }
 </style>

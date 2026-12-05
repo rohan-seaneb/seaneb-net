@@ -12,10 +12,10 @@ const p = d.industries;
 const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.industries }];
 ---
 <Layout lang={lang} route={ROUTES.industries} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
-  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'globe', sats: ['health', 'bank', 'cart', 'truck', 'factory', 'plane'] }} />
   <section>
     <div class="container">
-      <ul class="grid grid-2">
+      <ul class="grid grid-2 reveal-group">
         {p.items.map((it) => (
           <li class="card">
             <div class="row"><span class="icon-tile"><Icon name={it.icon} size={24} /></span><h2 class="h3">{it.name}</h2></div>

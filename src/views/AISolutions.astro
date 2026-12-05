@@ -1,0 +1,203 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import ServiceCards from '../components/ServiceCards.astro';
+import FAQ from '../components/FAQ.astro';
+import Icon from '../components/Icon.astro';
+import Art from '../components/Art.astro';
+import TechChip from '../components/TechChip.astro';
+import { t, url, abs, ROUTES, serviceRoute, LOCALES, EMAIL, type Lang } from '../lib/i18n';
+import { breadcrumbLd, faqLd } from '../lib/schema';
+import { AI_SOLUTION_ICONS, AI_USECASE_ICONS, AI_PROCESS_ICONS, AI_PRINCIPLE_ICONS, AI_PLATFORMS } from '../lib/visuals';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const a = d.aiPage;
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.ai }];
+const aiSlugs = ['generative-ai-development', 'ai-agents-automation', 'ai-ml-development'];
+const aiServices = aiSlugs.map((s) => d.services.items.find((x) => x.slug === s)!);
+const service = {
+  '@type': 'Service',
+  name: d.ui.ai,
+  serviceType: 'Artificial intelligence development',
+  description: a.metaDescription,
+  url: abs(url(lang, ROUTES.ai)),
+  inLanguage: LOCALES[lang].hreflang,
+  provider: { '@id': 'https://www.seaneb.net/#organization' },
+  areaServed: 'Worldwide',
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: a.solutionsTitle,
+    itemListElement: a.solutions.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.text } })),
+  },
+};
+---
+<Layout lang={lang} route={ROUTES.ai} title={a.metaTitle} description={a.metaDescription} jsonld={[breadcrumbLd(crumbs), service, faqLd(a.faq)]}>
+  <PageIntro eyebrow={a.eyebrow} title={a.title} lead={a.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'brain', variant: 'network' }}>
+    <div class="actions">
+      <a href={url(lang, ROUTES.contact)} class="btn btn-primary">{a.ctaPrimary}<Icon name="arrow" size={18} class="flip" /></a>
+      <a href="#solutions-title" class="btn btn-secondary">{a.solutionsEyebrow}</a>
+    </div>
+  </PageIntro>
+
+  <section aria-labelledby="solutions-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">{a.solutionsEyebrow}</p>
+        <h2 id="solutions-title">{a.solutionsTitle}</h2>
+        <p class="lead">{a.solutionsLead}</p>
+      </div>
+      <ul class="grid grid-3 reveal-group">
+        {a.solutions.map((s, i) => (
+          <li class="card card-glow sol">
+            <span class="icon-tile icon-grad"><Icon name={AI_SOLUTION_ICONS[i]} size={24} /></span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            <ul class="check-list mini">{s.points.map((p) => <li><Icon name="tick" size={16} />{p}</li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-dark usecases" aria-labelledby="uc-title">
+    <div class="uc-glow" aria-hidden="true"></div>
+    <div class="container uc-grid">
+      <div>
+        <div class="section-head">
+          <p class="eyebrow">{d.ui.aiKicker}</p>
+          <h2 id="uc-title">{a.useCasesTitle}</h2>
+          <p class="lead">{a.useCasesLead}</p>
+        </div>
+        <div class="uc-art"><Art icon="bot" sats={['chat', 'file', 'chart', 'scan', 'mic', 'search']} /></div>
+      </div>
+      <ul class="uc-list reveal-group">
+        {a.useCases.map((u, i) => (
+          <li class="uc">
+            <span class="icon-tile"><Icon name={AI_USECASE_ICONS[i]} size={22} /></span>
+            <div><h3>{u.title}</h3><p>{u.text}</p></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="ai-proc-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="ai-proc-title">{a.processTitle}</h2>
+        <p class="lead">{a.processLead}</p>
+      </div>
+      <ol class="timeline reveal-group">
+        {a.process.map((p, i) => (
+          <li>
+            <span class="tl-dot"><Icon name={AI_PROCESS_ICONS[i]} size={20} /></span>
+            <span class="tl-num num">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="pr-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="pr-title">{a.principlesTitle}</h2>
+        <p class="lead">{a.principlesLead}</p>
+      </div>
+      <ul class="grid grid-4 reveal-group">
+        {a.principles.map((p, i) => (
+          <li class="card"><span class="icon-tile"><Icon name={AI_PRINCIPLE_ICONS[i]} size={24} /></span><h3>{p.title}</h3><p>{p.text}</p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="pl-title">
+    <div class="container">
+      <div class="section-head center">
+        <h2 id="pl-title">{a.platformsTitle}</h2>
+        <p class="lead">{a.platformsLead}</p>
+      </div>
+      <ul class="chips platform-chips">{AI_PLATFORMS.map((n) => <TechChip name={n} />)}</ul>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="ai-svc-title">
+    <div class="container">
+      <div class="section-head"><h2 id="ai-svc-title">{d.ui.services}</h2></div>
+      <ul class="grid grid-3">
+        {aiServices.map((s) => (
+          <li class="card is-link card-glow">
+            <span class="icon-tile icon-grad"><Icon name={s.icon} size={24} /></span>
+            <h3><a href={url(lang, serviceRoute(s.slug))} class="stretched">{s.name}</a></h3>
+            <p>{s.short}</p>
+            <span class="link-arrow" aria-hidden="true">{d.ui.learnMore}<Icon name="arrow" size={16} class="flip" /></span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <FAQ items={a.faq} title={d.ui.faqTitle} />
+
+  <section class="cta" aria-labelledby="ai-cta-title">
+    <div class="container">
+      <div class="ai-cta on-dark">
+        <div class="ai-cta-art"><Art icon="spark" variant="network" /></div>
+        <div class="ai-cta-copy">
+          <h2 id="ai-cta-title">{a.ctaTitle}</h2>
+          <p class="lead">{a.ctaLead}</p>
+          <div class="ai-cta-actions">
+            <a href={url(lang, ROUTES.contact)} class="btn btn-light">{a.ctaPrimary}<Icon name="arrow" size={18} class="flip" /></a>
+            <a href={`mailto:${EMAIL}`} class="btn btn-outline-light"><Icon name="mail" size={18} /><span dir="ltr">{EMAIL}</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .sol .mini { margin-top: 6px; font-size: var(--fs-sm); gap: 8px; }
+  .usecases { position: relative; overflow: hidden; }
+  .uc-glow { background: var(--spectrum-conic); opacity: .16; filter: blur(90px); border-radius: 50%; width: 600px; height: 600px; position: absolute; bottom: -260px; inset-inline-start: -200px; }
+  .uc-grid { position: relative; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+  .uc-art { max-width: 340px; margin-top: 8px; }
+  .uc-list { display: grid; gap: 14px; }
+  .uc { display: flex; gap: 16px; align-items: flex-start; padding: 20px 22px; border-radius: var(--radius-lg); background: #ffffff08; border: 1px solid #ffffff1a; transition: var(--transition); }
+  .uc:hover { background: #ffffff10; border-color: #ffffff33; }
+  .uc h3 { font-size: 1.0625rem; margin-bottom: 4px; }
+  .uc p { color: var(--on-dark-muted); font-size: var(--fs-sm); }
+  @media (max-width: 900px) { .uc-grid { grid-template-columns: 1fr; } .uc-art { display: none; } }
+
+  .timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; position: relative; }
+  .timeline::before { content: ''; position: absolute; top: 24px; inset-inline: 24px; height: 2px; background: var(--spectrum); opacity: .5; }
+  .timeline li { position: relative; display: flex; flex-direction: column; gap: 6px; }
+  .tl-dot { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--brand); color: var(--brand); margin-bottom: 10px; position: relative; }
+  .tl-num { font-size: var(--fs-xs); font-weight: 700; color: var(--brand); letter-spacing: .08em; }
+  .timeline h3 { font-size: 1.0625rem; }
+  .timeline p { color: var(--muted); font-size: var(--fs-sm); }
+  @media (max-width: 900px) {
+    .timeline { grid-template-columns: 1fr; gap: 24px; }
+    .timeline::before { top: 24px; bottom: 24px; inset-inline-start: 23px; inset-inline-end: auto; width: 2px; height: auto; background: linear-gradient(#00b3ff, #3a2fd6, #a100e6, #ff2d6f); }
+    .timeline li { padding-inline-start: 68px; min-height: 48px; }
+    .tl-dot { position: absolute; inset-inline-start: 0; top: 0; margin: 0; }
+  }
+  .platform-chips { justify-content: center; max-width: 920px; margin-inline: auto; }
+
+  .ai-cta { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(24px, 4vw, 56px); align-items: center; border-radius: var(--radius-xl); background: var(--dark); color: var(--on-dark-muted); padding: clamp(32px, 4.5vw, 56px); border: 1px solid light-dark(transparent, #ffffff1f); }
+  .ai-cta::before { content: ''; background: var(--spectrum); height: 4px; position: absolute; inset: 0 0 auto; }
+  .ai-cta-art { max-width: 300px; }
+  .ai-cta h2 { color: #fff; }
+  .ai-cta .lead { color: var(--on-dark-muted); margin-top: 16px; }
+  .ai-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .ai-cta :global(.hub-in) { background: #0e1120; color: #fff; }
+  .ai-cta :global(.node) { fill: #0e1120; }
+  .ai-cta :global(.edge) { stroke: #ffffff40; }
+  @media (max-width: 800px) { .ai-cta { grid-template-columns: 1fr; } .ai-cta-art { display: none; } }
+  @media (max-width: 480px) { .ai-cta-actions .btn { white-space: normal; } }
+</style>

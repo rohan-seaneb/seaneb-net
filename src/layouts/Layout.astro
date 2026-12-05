@@ -43,7 +43,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [org, website, ...js
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     {noindex && <meta name="robots" content="noindex" />}
     {!noindex && AVAILABLE_LANGS.map((l) => <link rel="alternate" hreflang={LOCALES[l].hreflang} href={abs(url(l, route))} />)}
     {!noindex && <link rel="alternate" hreflang="x-default" href={abs(url(DEFAULT_LANG, route))} />}
@@ -78,6 +78,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [org, website, ...js
           var m = localStorage.getItem('seaneb-theme');
           if (m === 'light' || m === 'dark') { document.documentElement.dataset.theme = m; document.documentElement.dataset.themeMode = m; }
         } catch (e) {}
+        if ('IntersectionObserver' in window) document.documentElement.classList.add('js');
       })();
     </script>
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
@@ -89,5 +90,12 @@ const graph = { '@context': 'https://schema.org', '@graph': [org, website, ...js
       <slot />
     </main>
     <Footer lang={lang} />
+    <script>
+      // Reveal card groups as they scroll into view (styles skip this for reduced motion).
+      const groups = document.querySelectorAll<HTMLElement>('.reveal-group, .reveal');
+      groups.forEach((g) => Array.from(g.children).forEach((c, i) => (c as HTMLElement).style.setProperty('--i', String(Math.min(i, 8)))));
+      const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+      groups.forEach((g) => io.observe(g));
+    </script>
   </body>
 </html>

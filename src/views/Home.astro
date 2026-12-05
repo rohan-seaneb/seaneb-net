@@ -8,6 +8,9 @@ import { t, url, ROUTES, type Lang } from '../lib/i18n';
 import { WHY_ICONS } from '../lib/icons';
 import { HOME_TECH } from '../lib/tech';
 import { faqLd } from '../lib/schema';
+import Art from '../components/Art.astro';
+import TechChip from '../components/TechChip.astro';
+import { AI_HOME_ICONS } from '../lib/visuals';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -69,7 +72,23 @@ const h = d.home;
         </div>
         <a href={url(lang, ROUTES.services)} class="btn btn-secondary">{d.ui.allServices}<Icon name="arrow" size={18} class="flip" /></a>
       </div>
-      <ServiceCards lang={lang} />
+      <ServiceCards lang={lang} exclude={['generative-ai-development', 'ai-agents-automation']} />
+    </div>
+  </section>
+
+  <section class="section-dark ai-home" aria-labelledby="ai-title">
+    <div class="ai-glow" aria-hidden="true"></div>
+    <div class="container ai-home-grid">
+      <div class="ai-home-copy">
+        <p class="eyebrow">{h.aiEyebrow}</p>
+        <h2 id="ai-title">{h.aiTitle}</h2>
+        <p class="lead">{h.aiLead}</p>
+        <ul class="ai-points reveal-group">
+          {h.aiPoints.map((p, i) => <li><span class="icon-tile icon-grad"><Icon name={AI_HOME_ICONS[i]} size={20} /></span><span>{p}</span></li>)}
+        </ul>
+        <a href={url(lang, ROUTES.ai)} class="btn btn-light">{h.aiCta}<Icon name="arrow" size={18} class="flip" /></a>
+      </div>
+      <div class="ai-home-art"><Art icon="brain" variant="network" /></div>
     </div>
   </section>
 
@@ -80,9 +99,9 @@ const h = d.home;
         <h2 id="why-title">{h.whyTitle}</h2>
         <p class="lead">{h.whyLead}</p>
       </div>
-      <ul class="grid grid-3">
+      <ul class="grid grid-3 reveal-group">
         {h.why.map((w, i) => (
-          <li class="card"><span class="icon-tile"><Icon name={WHY_ICONS[i]} size={24} /></span><h3>{w.title}</h3><p>{w.text}</p></li>
+          <li class="card card-glow"><span class="icon-tile"><Icon name={WHY_ICONS[i]} size={24} /></span><h3>{w.title}</h3><p>{w.text}</p></li>
         ))}
       </ul>
     </div>
@@ -96,7 +115,7 @@ const h = d.home;
         <h2 id="process-title">{h.processTitle}</h2>
         <p class="lead">{h.processLead}</p>
       </div>
-      <ol class="steps">
+      <ol class="steps reveal-group">
         {h.process.map((p, i) => (
           <li class="step"><span class="step-num num">{String(i + 1).padStart(2, '0')}</span><h3>{p.title}</h3><p>{p.text}</p></li>
         ))}
@@ -114,7 +133,7 @@ const h = d.home;
         </div>
         <a href={url(lang, ROUTES.industries)} class="link-arrow">{d.ui.industries}<Icon name="arrow" size={16} class="flip" /></a>
       </div>
-      <ul class="grid grid-4">
+      <ul class="grid grid-4 reveal-group">
         {d.industries.items.map((it) => (
           <li class="card ind"><span class="icon-tile"><Icon name={it.icon} size={24} /></span><h3>{it.name}</h3><p>{it.text}</p></li>
         ))}
@@ -129,7 +148,7 @@ const h = d.home;
         <h2 id="tech-title">{h.techTitle}</h2>
         <p class="lead">{h.techLead}</p>
       </div>
-      <ul class="chips tech-chips">{HOME_TECH.map((n) => <li class="chip">{n}</li>)}</ul>
+      <ul class="chips tech-chips">{HOME_TECH.map((n) => <TechChip name={n} />)}</ul>
       <p class="center-link"><a href={url(lang, ROUTES.technologies)} class="link-arrow">{d.ui.technologies}<Icon name="arrow" size={16} class="flip" /></a></p>
     </div>
   </section>
@@ -141,7 +160,7 @@ const h = d.home;
         <h2 id="models-title">{h.modelsTitle}</h2>
         <p class="lead">{h.modelsLead}</p>
       </div>
-      <ul class="grid grid-3">
+      <ul class="grid grid-3 reveal-group">
         {d.hire.models.map((m) => (
           <li class="card model">
             <span class="badge">{m.best}</span>
@@ -213,6 +232,16 @@ const h = d.home;
   .step h3 { font-size: 1.125rem; }
   .step p { color: var(--on-dark-muted); font-size: var(--fs-sm); }
 
+  .ai-home { position: relative; overflow: hidden; }
+  .ai-glow { background: var(--spectrum-conic); opacity: .2; filter: blur(100px); border-radius: 50%; width: 700px; height: 700px; position: absolute; top: -260px; inset-inline-end: -220px; }
+  .ai-home-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+  .ai-home-copy .lead { margin-top: 16px; max-width: 58ch; }
+  .ai-points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 32px 0 36px; }
+  .ai-points li { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--radius); background: #ffffff0a; border: 1px solid #ffffff1a; color: #fff; font-weight: 600; line-height: 1.35; }
+  .ai-points .icon-tile { width: 42px; height: 42px; border-radius: 12px; }
+  .ai-home-art { max-width: 440px; width: 100%; justify-self: center; }
+  @media (max-width: 900px) { .ai-home-grid { grid-template-columns: 1fr; } .ai-home-art { max-width: 320px; order: -1; } }
+  @media (max-width: 560px) { .ai-points { grid-template-columns: 1fr; } .ai-home-art { display: none; } }
   .tech-chips { justify-content: center; max-width: 920px; margin-inline: auto; }
   .center-link { text-align: center; margin-top: 28px; }
   .model .badge { align-self: flex-start; background: var(--brand-soft); color: var(--brand-ink); }

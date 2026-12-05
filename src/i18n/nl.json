@@ -47,7 +47,11 @@
     "faqTitle": "Veelgestelde vragen",
     "notFoundTitle": "Pagina niet gevonden",
     "notFoundText": "De pagina die u zoekt bestaat niet of is verplaatst.",
-    "notFoundCta": "Terug naar home"
+    "notFoundCta": "Terug naar home",
+    "ai": "AI-oplossingen",
+    "aiKicker": "AI-oplossingen",
+    "menuAiDesc": "Generatieve AI, AI-agents en automatisering",
+    "allAi": "Bekijk AI-oplossingen"
   },
   "home": {
     "metaTitle": "Maatwerk software laten ontwikkelen | Seaneb.Net",
@@ -172,7 +176,17 @@
     "ctaTitle": "Een idee voor software? Laten we het waarmaken.",
     "ctaLead": "Vertel ons wat u wilt bouwen. Een engineer — geen verkoper — reageert met vragen, opties en vervolgstappen.",
     "ctaButton": "Mail naar hello@seaneb.net",
-    "ctaSecondary": "Developers inhuren"
+    "ctaSecondary": "Developers inhuren",
+    "aiEyebrow": "AI-oplossingen",
+    "aiTitle": "Zet AI in binnen uw hele bedrijf",
+    "aiLead": "Van assistenten die klanten binnen enkele seconden antwoord geven tot agents die backofficeprocessen uitvoeren: wij ontwerpen, bouwen en integreren AI die veilig en meetbaar is en gebaseerd op uw eigen data.",
+    "aiPoints": [
+      "Generatieve AI-apps en copilots",
+      "AI-agents die werk in meerdere stappen automatiseren",
+      "Kennis doorzoeken in al uw documenten",
+      "AI voor documenten, beeld en spraak"
+    ],
+    "aiCta": "Bekijk AI-oplossingen"
   },
   "services": {
     "metaTitle": "Diensten voor maatwerk software | Seaneb.Net",
@@ -351,7 +365,7 @@
       },
       {
         "slug": "ai-ml-development",
-        "icon": "spark",
+        "icon": "brain",
         "name": "AI & machine learning",
         "short": "Generatieve AI-assistenten, slimme automatisering en voorspellende modellen die echte bedrijfsproblemen oplossen.",
         "metaTitle": "AI-ontwikkeling & machine learning | Seaneb.Net",
@@ -676,6 +690,116 @@
           {
             "q": "Wat houdt een supportplan in?",
             "a": "Monitoring, bugfixes, beveiligingsupdates en een maandelijks tegoed aan uren voor verbeteringen, met afgesproken responstijden."
+          }
+        ]
+      },
+      {
+        "slug": "generative-ai-development",
+        "icon": "spark",
+        "name": "Generatieve AI-ontwikkeling",
+        "short": "LLM-apps, copilots en chatbots op basis van uw data, met privacy en evaluatie standaard ingebouwd.",
+        "metaTitle": "Generatieve AI laten ontwikkelen | Seaneb.Net",
+        "metaDescription": "Generatieve AI-ontwikkeling: LLM-apps, copilots, chatbots en RAG-kennisbanken op OpenAI, Claude, Gemini of open-sourcemodellen, veilig op uw data.",
+        "intro": "Generatieve AI kan in enkele seconden teksten opstellen, samenvatten, vragen beantwoorden en analyseren. Wij maken van die mogelijkheden betrouwbare producten die uw kennis gebruiken, uw beveiligingsregels respecteren en meetbare kwaliteit leveren.",
+        "offerings": [
+          {
+            "title": "Ontwikkeling van LLM-applicaties",
+            "text": "Apps op maat, gebouwd op GPT, Claude, Gemini of open-sourcemodellen."
+          },
+          {
+            "title": "Copilots voor uw software",
+            "text": "AI-ondersteuning direct in de tools die uw teams al gebruiken."
+          },
+          {
+            "title": "Chatbots & assistenten",
+            "text": "Assistenten voor klanten en medewerkers op web, mobiel en in berichtenapps."
+          },
+          {
+            "title": "RAG-kennisbank",
+            "text": "Antwoorden uit uw eigen documenten, met bronvermelding en toegangsbeheer."
+          },
+          {
+            "title": "Prompt- & evaluatie-engineering",
+            "text": "Testsets, guardrails en monitoring voor een constante kwaliteit."
+          },
+          {
+            "title": "Private & on-premise LLM's",
+            "text": "Open-sourcemodellen in uw eigen cloud voor gevoelige data."
+          }
+        ],
+        "outcomes": [
+          "Snellere antwoorden voor klanten en medewerkers",
+          "Kennis die gemakkelijk te vinden is",
+          "AI gebaseerd op uw eigen data",
+          "Duidelijke grip op kwaliteit en kosten"
+        ],
+        "faq": [
+          {
+            "q": "Welk groot taalmodel moeten we gebruiken?",
+            "a": "Dat hangt af van uw eisen voor nauwkeurigheid, taal, privacy en kosten. We testen een paar geschikte modellen op uw praktijkvoorbeelden en adviseren het model dat het best past."
+          },
+          {
+            "q": "Kan generatieve AI onze interne documenten veilig gebruiken?",
+            "a": "Ja. Met retrieval-augmented generation (RAG) leest het model alleen de documenten die een gebruiker mag inzien, en uw data wordt niet gebruikt om publieke modellen te trainen."
+          },
+          {
+            "q": "Hoe lang duurt een generatief AI-project?",
+            "a": "Een gericht prototype duurt meestal 3 tot 6 weken; de uitrol naar productie volgt zodra nauwkeurigheid en waarde zijn aangetoond."
+          }
+        ]
+      },
+      {
+        "slug": "ai-agents-automation",
+        "icon": "bot",
+        "name": "AI-agents & automatisering",
+        "short": "AI-agents die taken in meerdere stappen uitvoeren in uw systemen, met menselijke goedkeuring waar het ertoe doet.",
+        "metaTitle": "AI-agents & intelligente automatisering | Seaneb.Net",
+        "metaDescription": "AI-agents op maat en intelligente automatisering: agents die lezen, beslissen en handelen in uw apps en API's, met goedkeuring, auditlogs en meetbaar resultaat.",
+        "intro": "AI-agents gaan verder dan chatten: ze lezen informatie, bepalen de volgende stap en voeren acties uit in uw systemen. Wij bouwen agents die echt werk veilig automatiseren, met duidelijke grenzen, goedkeuringen en audittrails.",
+        "offerings": [
+          {
+            "title": "Procesanalyse",
+            "text": "Breng repetitief, regelgebonden werk in kaart dat agents kunnen overnemen."
+          },
+          {
+            "title": "AI-agents op maat",
+            "text": "Agents die uw tools en API's gebruiken om taken in meerdere stappen af te ronden."
+          },
+          {
+            "title": "Intelligente documentworkflows",
+            "text": "E-mails, formulieren en bijlagen automatisch lezen, classificeren en doorsturen."
+          },
+          {
+            "title": "Systeemintegraties",
+            "text": "Koppel agents aan CRM, ERP, helpdesk, e-mail en databases."
+          },
+          {
+            "title": "Goedkeuringen & guardrails",
+            "text": "Menselijke controlestappen, rechten en limieten op elke actie."
+          },
+          {
+            "title": "Monitoring & audit",
+            "text": "Logs, dashboards en meldingen die laten zien wat elke agent deed en waarom."
+          }
+        ],
+        "outcomes": [
+          "Elke week uren handwerk bespaard",
+          "Snellere afhandeling van routineverzoeken",
+          "Minder fouten in repetitieve taken",
+          "Volledige audittrail van geautomatiseerde acties"
+        ],
+        "faq": [
+          {
+            "q": "Wat is een AI-agent?",
+            "a": "Een AI-agent is software die een taalmodel gebruikt om stappen te plannen en tools aan te roepen — zoals een database doorzoeken of een CRM-record bijwerken — om een taak uit te voeren, en niet alleen om een vraag te beantwoorden."
+          },
+          {
+            "q": "Is het veilig om AI acties te laten uitvoeren?",
+            "a": "We beperken elke agent tot specifieke tools en rechten, vereisen menselijke goedkeuring voor gevoelige acties en loggen elke stap, zodat u alles kunt controleren en terugdraaien."
+          },
+          {
+            "q": "Wat is het verschil met traditionele RPA?",
+            "a": "RPA volgt vaste scripts en loopt vast zodra de input verandert. AI-agents begrijpen ongestructureerde informatie zoals e-mails en documenten en kunnen met variaties omgaan, terwijl ze zich nog steeds aan uw regels houden."
           }
         ]
       }
@@ -1060,5 +1184,197 @@
         "p": "Op deze voorwaarden is het Indiase recht van toepassing; de rechtbanken in Gujarat zijn bevoegd."
       }
     ]
+  },
+  "aiPage": {
+    "metaTitle": "AI-ontwikkeling & AI-oplossingen op maat | Seaneb.Net",
+    "metaDescription": "Generatieve AI, AI-agents, chatbots, RAG-kennisbanken, document-AI, computer vision en voorspellende analyses — veilig op uw data gebouwd door Seaneb.Net.",
+    "eyebrow": "AI-oplossingen",
+    "title": "AI-oplossingen die meetbare bedrijfswaarde opleveren",
+    "lead": "Wij helpen bedrijven de stap te zetten van AI-experimenten naar AI in productie: praktische assistenten, agents en modellen, gekoppeld aan uw data en systemen, met privacy, evaluatie en menselijk toezicht standaard ingebouwd.",
+    "ctaPrimary": "Bespreek uw AI-project",
+    "solutionsEyebrow": "Wat we bouwen",
+    "solutionsTitle": "AI-oplossingen voor elk onderdeel van uw bedrijf",
+    "solutionsLead": "Begin met één waardevolle toepassing en breid uit zodra de resultaten bewezen zijn.",
+    "solutions": [
+      {
+        "title": "Generatieve AI & LLM-apps",
+        "text": "Applicaties op maat, gebouwd op grote taalmodellen, voor het schrijven, samenvatten, analyseren en genereren van content.",
+        "points": [
+          "Content en rapporten genereren",
+          "Samenvattingen van lange documenten",
+          "Copilots in uw eigen software"
+        ]
+      },
+      {
+        "title": "AI-agents & workflowautomatisering",
+        "text": "Agents die taken in meerdere stappen plannen en uitvoeren in al uw tools, met goedkeuring waar een mens moet beslissen.",
+        "points": [
+          "Automatisering van backofficetaken",
+          "Aanroepen van tools en API's",
+          "Goedkeuring door een mens (human-in-the-loop)"
+        ]
+      },
+      {
+        "title": "AI-chatbots & virtuele assistenten",
+        "text": "Assistenten voor klanten en medewerkers op uw website, in uw apps, via WhatsApp of in interne tools.",
+        "points": [
+          "24/7 klantenservice",
+          "Meertalige gesprekken",
+          "Overdracht aan een medewerker"
+        ]
+      },
+      {
+        "title": "Kennis doorzoeken (RAG)",
+        "text": "Stel vragen in gewone taal en krijg antwoorden uit uw eigen documenten, met bronvermelding.",
+        "points": [
+          "Kennis over beleid en producten",
+          "Zoeken in veel bestandstypen",
+          "Toegangsbeheer per gebruiker"
+        ]
+      },
+      {
+        "title": "Document-AI & OCR",
+        "text": "Lees facturen, formulieren, contracten en identiteitsbewijzen, haal de gegevens eruit en stuur ze naar het juiste systeem.",
+        "points": [
+          "Gegevens uit facturen en formulieren halen",
+          "Ondersteuning bij contractbeoordeling",
+          "Automatische validatie"
+        ]
+      },
+      {
+        "title": "Computer vision",
+        "text": "Analyseer beelden en video om kwaliteit te controleren, items te tellen, labels te lezen of gebeurtenissen te detecteren.",
+        "points": [
+          "Visuele kwaliteitscontrole",
+          "Detectie van objecten en labels",
+          "Monitoring met camera's"
+        ]
+      },
+      {
+        "title": "Voorspellende analyses",
+        "text": "Machine-learningmodellen die op basis van uw data vraag, klantverloop, risico's en andere uitkomsten voorspellen.",
+        "points": [
+          "Voorspelling van vraag en omzet",
+          "Scores voor klantverloop en risico",
+          "Detectie van afwijkingen"
+        ]
+      },
+      {
+        "title": "Spraak- & voice-AI",
+        "text": "Transcribeer, vertaal en analyseer gesprekken en vergaderingen, of laat gebruikers met uw software praten.",
+        "points": [
+          "Transcriptie en inzichten uit gesprekken",
+          "Spraakassistenten",
+          "Samenvattingen van vergaderingen"
+        ]
+      },
+      {
+        "title": "AI-strategie & -gereedheid",
+        "text": "Vind de toepassingen die de moeite waard zijn, toets uw data en plan een veilige, betaalbare roadmap.",
+        "points": [
+          "Workshops om toepassingen te ontdekken",
+          "Beoordeling van data en risico's",
+          "Advies over zelf bouwen of kopen"
+        ]
+      }
+    ],
+    "useCasesTitle": "Waar AI waarde creëert",
+    "useCasesLead": "Voorbeelden van AI-toepassingen die we voor verschillende teams bouwen.",
+    "useCases": [
+      {
+        "title": "Klantenservice",
+        "text": "Beantwoord veelgestelde vragen direct en geef medewerkers voorgestelde antwoorden en samenvattingen van cases."
+      },
+      {
+        "title": "Sales & marketing",
+        "text": "Kwalificeer leads, personaliseer uw benadering en maak sneller content die bij uw merk past."
+      },
+      {
+        "title": "Finance & operations",
+        "text": "Automatiseer factuurverwerking, afstemmingen, rapportages en goedkeuringen."
+      },
+      {
+        "title": "HR",
+        "text": "Screen sollicitaties, beantwoord vragen over beleid en versnel de onboarding."
+      },
+      {
+        "title": "Zorg",
+        "text": "Vat klinische notities samen, triageer verzoeken en stroomlijn administratief werk."
+      },
+      {
+        "title": "Productie & logistiek",
+        "text": "Controleer kwaliteit met camera's, voorspel de vraag en anticipeer op onderhoud."
+      }
+    ],
+    "processTitle": "Van idee naar AI in productie",
+    "processLead": "Een praktische aanpak met weinig risico die snel waarde aantoont.",
+    "process": [
+      {
+        "title": "Kies de toepassing",
+        "text": "Selecteer een probleem met duidelijke waarde en meetbare succescriteria."
+      },
+      {
+        "title": "Toets de data",
+        "text": "Beoordeel datakwaliteit, toegang, privacy en compliance-eisen."
+      },
+      {
+        "title": "Prototype & evaluatie",
+        "text": "Bouw een werkend prototype en test het met praktijkvoorbeelden."
+      },
+      {
+        "title": "Integratie & lancering",
+        "text": "Koppel het aan uw systemen, met beveiliging, monitoring en terugvalopties."
+      },
+      {
+        "title": "Monitoren & verbeteren",
+        "text": "Volg nauwkeurigheid, kosten en gebruik, en verbeter continu."
+      }
+    ],
+    "principlesTitle": "Verantwoorde AI vanaf het ontwerp",
+    "principlesLead": "Betrouwbare AI is een vereiste, geen bijzaak.",
+    "principles": [
+      {
+        "title": "Privacy voorop",
+        "text": "Uw data blijft in goedgekeurde omgevingen en wordt niet gebruikt om publieke modellen te trainen."
+      },
+      {
+        "title": "Menselijk toezicht",
+        "text": "Mensen beoordelen en keuren de beslissingen goed die ertoe doen."
+      },
+      {
+        "title": "Gemeten nauwkeurigheid",
+        "text": "Elke AI-functie wordt vóór en na de lancering getest met praktijkvoorbeelden."
+      },
+      {
+        "title": "Transparante kosten",
+        "text": "We ramen en bewaken de kosten van modellen en infrastructuur vanaf de eerste dag."
+      }
+    ],
+    "platformsTitle": "Modellen en platforms waarmee we werken",
+    "platformsLead": "We kiezen het model dat past bij uw eisen voor nauwkeurigheid, privacy en budget — commercieel of open source, in de cloud of op uw eigen servers.",
+    "faq": [
+      {
+        "q": "Hoe beginnen we met AI?",
+        "a": "Begin met een korte discovery-workshop om één of twee toepassingen met duidelijke waarde te bepalen. Daarna bouwen we binnen enkele weken een prototype en meten we de resultaten voordat we opschalen."
+      },
+      {
+        "q": "Welke AI-modellen gebruiken jullie?",
+        "a": "We werken met toonaangevende commerciële modellen zoals OpenAI GPT, Anthropic Claude en Google Gemini, en met open-sourcemodellen zoals Llama en Mistral. Per toepassing kiezen we op basis van nauwkeurigheid, privacy en kosten."
+      },
+      {
+        "q": "Kan AI op onze eigen servers draaien?",
+        "a": "Ja. Als data uw omgeving niet mag verlaten, implementeren we open-sourcemodellen in uw private cloud of op uw eigen servers."
+      },
+      {
+        "q": "Gaat AI onze medewerkers vervangen?",
+        "a": "Ons doel is repetitief werk weg te nemen, zodat uw mensen zich kunnen richten op beslissingen, relaties en complexe gevallen. Bij de meeste oplossingen blijft een mens betrokken."
+      },
+      {
+        "q": "Hoe voorkomen jullie verkeerde antwoorden van AI?",
+        "a": "We baseren antwoorden op uw goedgekeurde data, vermelden bronnen, beperken wat het systeem mag doen, testen met praktijkvoorbeelden en leiden onzekere gevallen door naar mensen."
+      }
+    ],
+    "ctaTitle": "Klaar om AI aan het werk te zetten?",
+    "ctaLead": "Vertel ons welk proces u wilt verbeteren. Wij reageren met praktische AI-opties, risico's en vervolgstappen."
   }
 }

@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageIntro from '../components/PageIntro.astro';
+import TechChip from '../components/TechChip.astro';
 import FinalCTA from '../components/FinalCTA.astro';
 import Icon from '../components/Icon.astro';
 import { t, url, ROUTES, type Lang } from '../lib/i18n';
@@ -14,14 +15,14 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.technologies 
 const icons: Record<string, string> = { frontend: 'globe', backend: 'cpu', mobile: 'phone', cloud: 'cloud', data: 'spark', db: 'layers', qa: 'check', cms: 'cart' };
 ---
 <Layout lang={lang} route={ROUTES.technologies} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
-  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'layers', sats: ['monitor', 'code', 'phone', 'cloud', 'database', 'brain'] }} />
   <section>
     <div class="container">
-      <ul class="grid grid-2">
+      <ul class="grid grid-2 reveal-group">
         {p.groups.map((g) => (
           <li class="card">
             <div class="row"><span class="icon-tile"><Icon name={icons[g.key]} size={24} /></span><h2 class="h3">{g.name}</h2></div>
-            <ul class="chips">{TECH[g.key].map((n) => <li class="chip">{n}</li>)}</ul>
+            <ul class="chips">{TECH[g.key].map((n) => <TechChip name={n} />)}</ul>
           </li>
         ))}
       </ul>
@@ -30,7 +31,7 @@ const icons: Record<string, string> = { frontend: 'globe', backend: 'cpu', mobil
   <section class="section-alt" aria-labelledby="pr-title">
     <div class="container">
       <div class="section-head"><h2 id="pr-title">{p.principlesTitle}</h2></div>
-      <ul class="grid grid-3">{p.principles.map((x) => <li class="card"><h3>{x.title}</h3><p>{x.text}</p></li>)}</ul>
+      <ul class="grid grid-3 reveal-group">{p.principles.map((x) => <li class="card"><h3>{x.title}</h3><p>{x.text}</p></li>)}</ul>
     </div>
   </section>
   <FinalCTA lang={lang} />

@@ -13,13 +13,13 @@ const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.hire }];
 const roleIcons = ['globe', 'cpu', 'layers', 'phone', 'spark', 'cloud', 'check', 'pen'];
 ---
 <Layout lang={lang} route={ROUTES.hire} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
-  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb}>
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} art={{ icon: 'users', sats: ['code', 'phone', 'brain', 'cloud', 'bug', 'pen'] }}>
     <div class="actions"><a href={url(lang, ROUTES.contact)} class="btn btn-primary">{d.ui.getQuote}<Icon name="arrow" size={18} class="flip" /></a></div>
   </PageIntro>
   <section aria-labelledby="roles-title">
     <div class="container">
       <div class="section-head"><h2 id="roles-title">{p.rolesTitle}</h2></div>
-      <ul class="grid grid-4">
+      <ul class="grid grid-4 reveal-group">
         {p.roles.map((r, i) => (
           <li class="card"><span class="icon-tile"><Icon name={roleIcons[i]} size={24} /></span><h3>{r.name}</h3><p dir="ltr" class="stack">{r.stack}</p></li>
         ))}
@@ -29,7 +29,7 @@ const roleIcons = ['globe', 'cpu', 'layers', 'phone', 'spark', 'cloud', 'check',
   <section class="section-alt" aria-labelledby="models-title">
     <div class="container">
       <div class="section-head"><h2 id="models-title">{p.modelsTitle}</h2></div>
-      <ul class="grid grid-3">
+      <ul class="grid grid-3 reveal-group">
         {p.models.map((m) => (
           <li class="card model">
             <span class="badge">{m.best}</span><h3>{m.name}</h3><p>{m.text}</p>

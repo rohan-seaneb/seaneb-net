@@ -1,0 +1,76 @@
+---
+// Decorative vector illustration: a gradient hub with orbiting icon tiles over a dotted grid.
+// Pure SVG + CSS (no photos, no text), theme-aware and mirrored safely in RTL.
+import Icon from './Icon.astro';
+import { MARK_GRADIENT } from '../lib/brand';
+interface Props { icon: string; sats?: string[]; variant?: 'orbit' | 'network'; class?: string }
+const { icon, sats = [], variant = 'orbit', class: cls } = Astro.props;
+const s = sats.slice(0, 6);
+// Satellite positions on the outer ring (percent of the box), clockwise from top.
+const POS = [[50, 4], [90, 27], [90, 73], [50, 96], [10, 73], [10, 27]];
+// Neural network nodes for the "network" variant.
+const layers = [[20, 40, 60, 80], [12, 30, 50, 70, 88], [25, 50, 75]];
+const xs = [16, 50, 84];
+const nodes = layers.flatMap((ys, li) => ys.map((y) => [xs[li], y]));
+const edges: number[][] = [];
+layers.forEach((ys, li) => {
+  if (li === layers.length - 1) return;
+  ys.forEach((y1) => layers[li + 1].forEach((y2) => edges.push([xs[li], y1, xs[li + 1], y2])));
+});
+---
+<div class:list={['art', `art-${variant}`, cls]} aria-hidden="true">
+  <svg class="art-bg" viewBox="0 0 100 100" preserveAspectRatio="none">
+    <defs>
+      <pattern id="art-dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".45" /></pattern>
+      <linearGradient id="art-line" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#00b3ff" /><stop offset=".45" stop-color="#3a2fd6" /><stop offset=".75" stop-color="#d500f9" /><stop offset="1" stop-color="#ff8a00" />
+      </linearGradient>
+    </defs>
+    <rect class="dots" width="100" height="100" fill="url(#art-dots)" />
+    {variant === 'orbit' && (
+      <g class="rings" fill="none" stroke="url(#art-line)" vector-effect="non-scaling-stroke">
+        <circle cx="50" cy="50" r="46" class="ring r1" />
+        <circle cx="50" cy="50" r="31" class="ring r2" />
+        <circle cx="50" cy="50" r="17" class="ring r3" />
+      </g>
+    )}
+    {variant === 'network' && (
+      <g class="net">
+        {edges.map(([x1, y1, x2, y2], i) => <line x1={x1} y1={y1} x2={x2} y2={y2} class:list={['edge', { hot: i % 5 === 0 }]} />)}
+        {nodes.map(([x, y]) => <circle cx={x} cy={y} r="2.6" class="node" />)}
+      </g>
+    )}
+  </svg>
+  <div class="hub" style={`--mark:${MARK_GRADIENT}`}><span class="hub-in"><Icon name={icon} size={44} stroke={1.6} /></span></div>
+  {variant === 'orbit' && s.map((n, i) => (
+    <span class="sat" style={`left:${POS[i][0]}%;top:${POS[i][1]}%;--d:${i * 0.6}s`}><Icon name={n} size={22} /></span>
+  ))}
+</div>
+
+<style>
+  .art { position: relative; width: 100%; max-width: 460px; aspect-ratio: 1; margin-inline: auto; isolation: isolate; }
+  .art::before { content: ''; position: absolute; inset: 14%; border-radius: 50%; background: var(--spectrum-conic); filter: blur(60px); opacity: .22; z-index: -1; }
+  .art-bg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .dots { fill: var(--line-strong); opacity: .35; mask: radial-gradient(circle at 50% 50%, #000 30%, transparent 70%); -webkit-mask: radial-gradient(circle at 50% 50%, #000 30%, transparent 70%); }
+  .ring { stroke-width: 1.2; opacity: .55; transform-origin: 50% 50%; }
+  .r1 { stroke-dasharray: 2 4; animation: spin 60s linear infinite; }
+  .r2 { stroke-dasharray: 6 5; opacity: .4; animation: spin 40s linear infinite reverse; }
+  .r3 { opacity: .3; }
+  .edge { stroke: var(--line-strong); stroke-width: .35; opacity: .45; }
+  .edge.hot { stroke: url(#art-line); stroke-width: .7; opacity: .9; stroke-dasharray: 3 3; animation: flow 3s linear infinite; }
+  .node { fill: var(--surface); stroke: url(#art-line); stroke-width: .9; }
+  .hub { position: absolute; left: 50%; top: 50%; width: 30%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 28%; padding: 3px; background: var(--mark); box-shadow: 0 24px 60px -18px #3a2fd680; }
+  .hub-in { display: grid; place-items: center; width: 100%; height: 100%; border-radius: calc(28% - 1px); background: var(--surface); color: var(--ink); }
+  .art-network .hub { width: 22%; }
+  .art-network .hub-in :global(svg) { width: 34px; height: 34px; }
+  .sat { position: absolute; width: 13%; aspect-ratio: 1; transform: translate(-50%, -50%); display: grid; place-items: center; border-radius: 30%; background: var(--float-bg); border: 1px solid var(--line); color: var(--brand); box-shadow: var(--shadow); animation: bob 6s ease-in-out infinite; animation-delay: var(--d); backdrop-filter: blur(6px); }
+  :global(.section-dark) .hub-in, :global(.on-dark) .hub-in { background: #0e1120; color: #fff; }
+  :global(.section-dark) .sat { background: #161a2e; border-color: #ffffff1f; color: #c9cfff; }
+  :global(.section-dark) .node { fill: #0e1120; }
+  :global(.section-dark) .edge { stroke: #ffffff40; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes flow { to { stroke-dashoffset: -12; } }
+  @keyframes bob { 50% { margin-top: -8px; } }
+  @media (prefers-reduced-motion: reduce) { .ring, .edge, .sat { animation: none !important; } }
+  @media (forced-colors: active) { .art::before { display: none; } }
+</style>

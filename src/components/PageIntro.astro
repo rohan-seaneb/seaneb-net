@@ -1,9 +1,14 @@
 ---
-interface Props { eyebrow?: string; title: string; lead?: string; crumbs?: { name: string; href?: string }[]; label: string }
-const { eyebrow, title, lead, crumbs = [], label } = Astro.props;
+import Art from './Art.astro';
+interface Props {
+  eyebrow?: string; title: string; lead?: string; crumbs?: { name: string; href?: string }[]; label: string;
+  art?: { icon: string; sats?: string[]; variant?: 'orbit' | 'network' };
+}
+const { eyebrow, title, lead, crumbs = [], label, art } = Astro.props;
 ---
-<section class="page-intro" aria-labelledby="page-title">
+<section class:list={['page-intro', { 'has-art': art }]} aria-labelledby="page-title">
   <div class="orb" aria-hidden="true"></div>
+  <div class="intro-grid-bg" aria-hidden="true"></div>
   <div class="container">
     {crumbs.length > 0 && (
       <nav aria-label={label}>
@@ -12,11 +17,25 @@ const { eyebrow, title, lead, crumbs = [], label } = Astro.props;
         </ol>
       </nav>
     )}
-    <div class="section-head">
-      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-      <h1 id="page-title">{title}</h1>
-      {lead && <p class="lead">{lead}</p>}
+    <div class="intro-split">
+      <div class="intro-copy">
+        <div class="section-head">
+          {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+          <h1 id="page-title">{title}</h1>
+          {lead && <p class="lead">{lead}</p>}
+        </div>
+        <slot />
+      </div>
+      {art && <div class="intro-art"><Art icon={art.icon} sats={art.sats} variant={art.variant} /></div>}
     </div>
-    <slot />
   </div>
 </section>
+<style>
+  .intro-split { display: grid; gap: clamp(24px, 4vw, 56px); align-items: center; }
+  .has-art .intro-split { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); }
+  .intro-art { max-width: 380px; width: 100%; justify-self: end; }
+  .intro-grid-bg { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(90deg, var(--grid-line) 1px, transparent 1px), linear-gradient(var(--grid-line) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(at 85% 20%, #000 0%, transparent 60%); mask-image: radial-gradient(at 85% 20%, #000 0%, transparent 60%); }
+  [dir='rtl'] .intro-grid-bg { -webkit-mask-image: radial-gradient(at 15% 20%, #000 0%, transparent 60%); mask-image: radial-gradient(at 15% 20%, #000 0%, transparent 60%); }
+  @media (max-width: 900px) { .has-art .intro-split { grid-template-columns: 1fr; } .intro-art { max-width: 280px; justify-self: center; } }
+  @media (max-width: 560px) { .intro-art { display: none; } }
+</style>

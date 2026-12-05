@@ -54,6 +54,7 @@ export const abs = (path: string) => new URL(path, SITE).href;
 export const ROUTES = {
   home: '',
   services: 'services/',
+  ai: 'ai-solutions/',
   industries: 'industries/',
   technologies: 'technologies/',
   hire: 'hire-developers/',

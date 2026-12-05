@@ -47,7 +47,11 @@
     "faqTitle": "Najczęściej zadawane pytania",
     "notFoundTitle": "Nie znaleziono strony",
     "notFoundText": "Strona, której Państwo szukają, nie istnieje lub została przeniesiona.",
-    "notFoundCta": "Wróć na stronę główną"
+    "notFoundCta": "Wróć na stronę główną",
+    "ai": "Rozwiązania AI",
+    "aiKicker": "Rozwiązania AI",
+    "menuAiDesc": "Generatywna AI, agenci AI i automatyzacja",
+    "allAi": "Poznaj rozwiązania AI"
   },
   "home": {
     "metaTitle": "Oprogramowanie na zamówienie — software house | Seaneb.Net",
@@ -172,7 +176,17 @@
     "ctaTitle": "Mają Państwo pomysł na oprogramowanie? Zrealizujmy go.",
     "ctaLead": "Prosimy opisać, co chcą Państwo zbudować. Odpowie inżynier — nie handlowiec — z pytaniami, możliwymi rozwiązaniami i kolejnymi krokami.",
     "ctaButton": "Napisz: hello@seaneb.net",
-    "ctaSecondary": "Zatrudnij programistów"
+    "ctaSecondary": "Zatrudnij programistów",
+    "aiEyebrow": "Rozwiązania AI",
+    "aiTitle": "Niech AI pracuje w całej Państwa firmie",
+    "aiLead": "Od asystentów, którzy odpowiadają klientom w kilka sekund, po agentów obsługujących procesy back-office — projektujemy, tworzymy i integrujemy AI, która jest bezpieczna, mierzalna i oparta na Państwa własnych danych.",
+    "aiPoints": [
+      "Aplikacje i copiloty oparte na generatywnej AI",
+      "Agenci AI automatyzujący wieloetapową pracę",
+      "Wyszukiwanie wiedzy w Państwa dokumentach",
+      "AI do dokumentów, obrazu i mowy"
+    ],
+    "aiCta": "Poznaj rozwiązania AI"
   },
   "services": {
     "metaTitle": "Usługi tworzenia oprogramowania na zamówienie | Seaneb.Net",
@@ -351,7 +365,7 @@
       },
       {
         "slug": "ai-ml-development",
-        "icon": "spark",
+        "icon": "brain",
         "name": "AI i uczenie maszynowe",
         "short": "Asystenci oparci na generatywnej AI, inteligentna automatyzacja i modele predykcyjne, które rozwiązują realne problemy biznesowe.",
         "metaTitle": "Wdrożenia AI i uczenia maszynowego dla firm | Seaneb.Net",
@@ -676,6 +690,116 @@
           {
             "q": "Co obejmuje plan wsparcia?",
             "a": "Monitoring, poprawki błędów, aktualizacje bezpieczeństwa i miesięczną pulę godzin na usprawnienia, z uzgodnionymi czasami reakcji."
+          }
+        ]
+      },
+      {
+        "slug": "generative-ai-development",
+        "icon": "spark",
+        "name": "Rozwój generatywnej AI",
+        "short": "Aplikacje oparte na LLM, copiloty i chatboty korzystające z Państwa danych — z wbudowaną ochroną prywatności i ewaluacją.",
+        "metaTitle": "Generatywna AI dla firm — wdrożenia LLM | Seaneb.Net",
+        "metaDescription": "Wdrożenia generatywnej AI: aplikacje LLM, copiloty, chatboty, wyszukiwanie RAG na OpenAI, Claude, Gemini lub open source, bezpiecznie na Państwa danych.",
+        "intro": "Generatywna AI potrafi w kilka sekund napisać szkic, streścić, odpowiedzieć i przeanalizować. Przekuwamy te możliwości w niezawodne produkty, które korzystają z Państwa wiedzy, respektują zasady bezpieczeństwa i zapewniają mierzalną jakość.",
+        "offerings": [
+          {
+            "title": "Tworzenie aplikacji LLM",
+            "text": "Aplikacje na zamówienie oparte na GPT, Claude, Gemini lub modelach open source."
+          },
+          {
+            "title": "Copiloty dla Państwa oprogramowania",
+            "text": "Wsparcie AI wbudowane bezpośrednio w narzędzia, z których Państwa zespoły już korzystają."
+          },
+          {
+            "title": "Chatboty i asystenci",
+            "text": "Asystenci dla klientów i pracowników w aplikacjach webowych, mobilnych i komunikatorach."
+          },
+          {
+            "title": "Wyszukiwanie wiedzy RAG",
+            "text": "Odpowiedzi z Państwa własnych dokumentów — ze wskazaniem źródeł i kontrolą dostępu."
+          },
+          {
+            "title": "Inżynieria promptów i ewaluacji",
+            "text": "Zestawy testowe, zabezpieczenia i monitoring zapewniające stałą jakość."
+          },
+          {
+            "title": "Prywatne i lokalne modele LLM",
+            "text": "Modele open source wdrożone we własnej chmurze Państwa firmy — dla danych wrażliwych."
+          }
+        ],
+        "outcomes": [
+          "Szybsze odpowiedzi dla klientów i pracowników",
+          "Wiedza, którą łatwo znaleźć",
+          "AI oparta na Państwa własnych danych",
+          "Pełna kontrola nad jakością i kosztami"
+        ],
+        "faq": [
+          {
+            "q": "Jakiego dużego modelu językowego powinniśmy użyć?",
+            "a": "To zależy od wymagań dotyczących trafności, języka, prywatności i kosztów. Porównujemy kilka odpowiednich modeli na Państwa rzeczywistych przykładach i rekomendujemy najlepiej dopasowany."
+          },
+          {
+            "q": "Czy generatywna AI może bezpiecznie korzystać z naszych dokumentów wewnętrznych?",
+            "a": "Tak. Dzięki technice RAG (generowanie wspomagane wyszukiwaniem) model czyta tylko dokumenty, do których dany użytkownik ma dostęp, a Państwa dane nie służą do trenowania publicznych modeli."
+          },
+          {
+            "q": "Ile trwa projekt generatywnej AI?",
+            "a": "Ukierunkowany prototyp powstaje zwykle w 3–6 tygodni; wdrożenie produkcyjne następuje, gdy trafność i wartość zostaną potwierdzone."
+          }
+        ]
+      },
+      {
+        "slug": "ai-agents-automation",
+        "icon": "bot",
+        "name": "Agenci AI i automatyzacja",
+        "short": "Agenci AI realizujący wieloetapowe zadania w Państwa systemach — z akceptacją człowieka tam, gdzie to ważne.",
+        "metaTitle": "Agenci AI i inteligentna automatyzacja | Seaneb.Net",
+        "metaDescription": "Agenci AI na zamówienie i inteligentna automatyzacja: agenci, którzy czytają, decydują i działają w Państwa aplikacjach i API — z akceptacjami i logami audytu.",
+        "intro": "Agenci AI to coś więcej niż czat: odczytują informacje, decydują o kolejnych krokach i wykonują działania w Państwa systemach. Tworzymy agentów, którzy bezpiecznie automatyzują realną pracę — z jasnymi ograniczeniami, akceptacjami i ścieżką audytu.",
+        "offerings": [
+          {
+            "title": "Analiza procesów",
+            "text": "Wskazujemy powtarzalną, opartą na regułach pracę, którą mogą przejąć agenci."
+          },
+          {
+            "title": "Agenci AI na zamówienie",
+            "text": "Agenci korzystający z Państwa narzędzi i API do realizacji wieloetapowych zadań."
+          },
+          {
+            "title": "Inteligentny obieg dokumentów",
+            "text": "Automatyczny odczyt, klasyfikacja i przekazywanie e-maili, formularzy i załączników."
+          },
+          {
+            "title": "Integracje systemów",
+            "text": "Połączenie agentów z CRM, ERP, helpdeskiem, pocztą e-mail i bazami danych."
+          },
+          {
+            "title": "Akceptacje i zabezpieczenia",
+            "text": "Etapy z udziałem człowieka, uprawnienia i limity dla każdego działania."
+          },
+          {
+            "title": "Monitoring i audyt",
+            "text": "Logi, dashboardy i alerty pokazujące, co zrobił każdy agent i dlaczego."
+          }
+        ],
+        "outcomes": [
+          "Godziny ręcznej pracy zaoszczędzone co tydzień",
+          "Szybsza realizacja rutynowych zgłoszeń",
+          "Mniej błędów w powtarzalnych zadaniach",
+          "Pełna ścieżka audytu zautomatyzowanych działań"
+        ],
+        "faq": [
+          {
+            "q": "Czym jest agent AI?",
+            "a": "Agent AI to oprogramowanie, które wykorzystuje model językowy do planowania kroków i wywoływania narzędzi — np. przeszukania bazy danych czy aktualizacji rekordu w CRM — aby wykonać zadanie, a nie tylko odpowiedzieć na pytanie."
+          },
+          {
+            "q": "Czy pozwalanie AI na podejmowanie działań jest bezpieczne?",
+            "a": "Ograniczamy każdego agenta do określonych narzędzi i uprawnień, wymagamy akceptacji człowieka przy działaniach wrażliwych i rejestrujemy każdy krok, aby mogli Państwo go przejrzeć i w razie potrzeby wycofać."
+          },
+          {
+            "q": "Czym to się różni od tradycyjnego RPA?",
+            "a": "RPA działa według sztywnych skryptów i zawodzi, gdy zmieniają się dane wejściowe. Agenci AI rozumieją nieustrukturyzowane informacje, takie jak e-maile i dokumenty, i radzą sobie z odstępstwami — nadal przestrzegając Państwa reguł."
           }
         ]
       }
@@ -1060,5 +1184,197 @@
         "p": "Niniejszy regulamin podlega prawu Indii, a sądami właściwymi są sądy w stanie Gujarat."
       }
     ]
+  },
+  "aiPage": {
+    "metaTitle": "Rozwiązania AI i wdrożenia AI dla firm | Seaneb.Net",
+    "metaDescription": "Generatywna AI, agenci AI, chatboty, wyszukiwanie wiedzy RAG, AI do dokumentów, wizja komputerowa i analityka predykcyjna — bezpiecznie na Państwa danych.",
+    "eyebrow": "Rozwiązania AI",
+    "title": "Rozwiązania AI, które przynoszą mierzalną wartość biznesową",
+    "lead": "Pomagamy firmom przejść od eksperymentów z AI do AI w produkcji: praktyczni asystenci, agenci i modele połączone z Państwa danymi i systemami — z wbudowaną ochroną prywatności, ewaluacją i nadzorem człowieka.",
+    "ctaPrimary": "Porozmawiajmy o Państwa projekcie AI",
+    "solutionsEyebrow": "Co tworzymy",
+    "solutionsTitle": "Rozwiązania AI dla każdego obszaru Państwa firmy",
+    "solutionsLead": "Warto zacząć od jednego przypadku użycia o wysokiej wartości i rozwijać go, gdy wyniki się potwierdzą.",
+    "solutions": [
+      {
+        "title": "Generatywna AI i aplikacje LLM",
+        "text": "Aplikacje na zamówienie oparte na dużych modelach językowych — do pisania, streszczania, analizy i generowania treści.",
+        "points": [
+          "Generowanie treści i raportów",
+          "Streszczenia długich dokumentów",
+          "Copiloty w Państwa oprogramowaniu"
+        ]
+      },
+      {
+        "title": "Agenci AI i automatyzacja procesów",
+        "text": "Agenci, którzy planują i realizują wieloetapowe zadania w Państwa narzędziach, z akceptacją tam, gdzie decyzja powinna należeć do człowieka.",
+        "points": [
+          "Automatyzacja zadań back-office",
+          "Wywoływanie narzędzi i API",
+          "Akceptacje z udziałem człowieka"
+        ]
+      },
+      {
+        "title": "Chatboty AI i wirtualni asystenci",
+        "text": "Asystenci dla klientów i pracowników na stronie, w aplikacjach, na WhatsApp lub w narzędziach wewnętrznych.",
+        "points": [
+          "Obsługa klienta 24/7",
+          "Rozmowy w wielu językach",
+          "Przekazanie sprawy konsultantowi"
+        ]
+      },
+      {
+        "title": "Wyszukiwanie wiedzy (RAG)",
+        "text": "Pytania zadawane zwykłym językiem i odpowiedzi z Państwa własnych dokumentów — ze wskazaniem źródeł.",
+        "points": [
+          "Wiedza o procedurach i produktach",
+          "Wyszukiwanie w wielu typach plików",
+          "Kontrola dostępu dla każdego użytkownika"
+        ]
+      },
+      {
+        "title": "AI do dokumentów i OCR",
+        "text": "Odczyt faktur, formularzy, umów i dokumentów tożsamości, ekstrakcja danych i przesyłanie ich do właściwego systemu.",
+        "points": [
+          "Ekstrakcja danych z faktur i formularzy",
+          "Wsparcie w analizie umów",
+          "Automatyczna walidacja"
+        ]
+      },
+      {
+        "title": "Wizja komputerowa",
+        "text": "Analiza obrazów i wideo do kontroli jakości, liczenia obiektów, odczytu etykiet lub wykrywania zdarzeń.",
+        "points": [
+          "Wizualna kontrola jakości",
+          "Wykrywanie obiektów i etykiet",
+          "Monitoring oparty na kamerach"
+        ]
+      },
+      {
+        "title": "Analityka predykcyjna",
+        "text": "Modele uczenia maszynowego prognozujące popyt, odejścia klientów, ryzyko i inne wyniki na podstawie Państwa danych.",
+        "points": [
+          "Prognozowanie popytu i sprzedaży",
+          "Ocena ryzyka i odejść klientów",
+          "Wykrywanie anomalii"
+        ]
+      },
+      {
+        "title": "AI do mowy i głosu",
+        "text": "Transkrypcja, tłumaczenie i analiza rozmów oraz spotkań — albo głosowa obsługa Państwa oprogramowania.",
+        "points": [
+          "Transkrypcja i analiza rozmów",
+          "Asystenci głosowi",
+          "Podsumowania spotkań"
+        ]
+      },
+      {
+        "title": "Strategia AI i gotowość do wdrożenia",
+        "text": "Wskazujemy przypadki użycia warte realizacji, sprawdzamy Państwa dane i planujemy bezpieczną, przystępną kosztowo mapę drogową.",
+        "points": [
+          "Warsztaty identyfikacji przypadków użycia",
+          "Ocena danych i ryzyka",
+          "Doradztwo: budować czy kupić"
+        ]
+      }
+    ],
+    "useCasesTitle": "Gdzie AI tworzy wartość",
+    "useCasesLead": "Przykłady zastosowań AI, które tworzymy dla różnych zespołów.",
+    "useCases": [
+      {
+        "title": "Obsługa klienta",
+        "text": "Natychmiastowe odpowiedzi na typowe pytania oraz podpowiedzi odpowiedzi i podsumowania spraw dla konsultantów."
+      },
+      {
+        "title": "Sprzedaż i marketing",
+        "text": "Kwalifikacja leadów, spersonalizowany kontakt i szybsze tworzenie treści zgodnych z marką."
+      },
+      {
+        "title": "Finanse i operacje",
+        "text": "Automatyzacja obiegu faktur, uzgodnień, raportowania i akceptacji."
+      },
+      {
+        "title": "HR",
+        "text": "Selekcja aplikacji, odpowiedzi na pytania o zasady firmy i szybszy onboarding."
+      },
+      {
+        "title": "Ochrona zdrowia",
+        "text": "Streszczanie notatek klinicznych, triaż zgłoszeń i usprawnienie pracy administracyjnej."
+      },
+      {
+        "title": "Produkcja i logistyka",
+        "text": "Kontrola jakości z użyciem kamer, prognozowanie popytu i przewidywanie potrzeb serwisowych."
+      }
+    ],
+    "processTitle": "Od pomysłu do AI w produkcji",
+    "processLead": "Praktyczna ścieżka o niskim ryzyku, która szybko potwierdza wartość.",
+    "process": [
+      {
+        "title": "Wybór przypadku użycia",
+        "text": "Wybieramy problem o jasnej wartości i mierzalnych kryteriach sukcesu."
+      },
+      {
+        "title": "Weryfikacja danych",
+        "text": "Oceniamy jakość danych, dostęp do nich oraz wymogi prywatności i zgodności."
+      },
+      {
+        "title": "Prototyp i ewaluacja",
+        "text": "Budujemy działający prototyp i testujemy go na rzeczywistych przykładach."
+      },
+      {
+        "title": "Integracja i uruchomienie",
+        "text": "Łączymy rozwiązanie z Państwa systemami — z zabezpieczeniami, monitoringiem i mechanizmami awaryjnymi."
+      },
+      {
+        "title": "Monitoring i doskonalenie",
+        "text": "Śledzimy trafność, koszty i wykorzystanie oraz stale ulepszamy rozwiązanie."
+      }
+    ],
+    "principlesTitle": "Odpowiedzialna AI od samego początku",
+    "principlesLead": "Wiarygodna AI to wymóg, a nie dodatek na końcu.",
+    "principles": [
+      {
+        "title": "Prywatność na pierwszym miejscu",
+        "text": "Państwa dane pozostają w zatwierdzonych środowiskach i nie służą do trenowania publicznych modeli."
+      },
+      {
+        "title": "Nadzór człowieka",
+        "text": "Ludzie weryfikują i zatwierdzają decyzje, które mają znaczenie."
+      },
+      {
+        "title": "Mierzona trafność",
+        "text": "Każda funkcja AI jest testowana na rzeczywistych przykładach przed uruchomieniem i po nim."
+      },
+      {
+        "title": "Przejrzyste koszty",
+        "text": "Od pierwszego dnia szacujemy i monitorujemy koszty modeli i infrastruktury."
+      }
+    ],
+    "platformsTitle": "Modele i platformy, z którymi pracujemy",
+    "platformsLead": "Dobieramy model do Państwa wymagań dotyczących trafności, prywatności i budżetu — komercyjny lub open source, w chmurze lub na Państwa własnych serwerach.",
+    "faq": [
+      {
+        "q": "Jak zacząć z AI?",
+        "a": "Najlepiej od krótkich warsztatów, podczas których wskazujemy jeden lub dwa przypadki użycia o jasnej wartości. Następnie w ciągu kilku tygodni budujemy prototyp i mierzymy wyniki, zanim rozwiązanie zostanie skalowane."
+      },
+      {
+        "q": "Z jakich modeli AI Państwo korzystają?",
+        "a": "Pracujemy z wiodącymi modelami komercyjnymi, takimi jak OpenAI GPT, Anthropic Claude i Google Gemini, oraz z modelami open source, takimi jak Llama i Mistral — dobierając je do każdego przypadku użycia pod kątem trafności, prywatności i kosztów."
+      },
+      {
+        "q": "Czy AI może działać na naszych własnych serwerach?",
+        "a": "Tak. Gdy dane nie mogą opuścić Państwa środowiska, wdrażamy modele open source w Państwa prywatnej chmurze lub na Państwa własnych serwerach."
+      },
+      {
+        "q": "Czy AI zastąpi naszych pracowników?",
+        "a": "Naszym celem jest wyeliminowanie powtarzalnej pracy, aby Państwa zespół mógł skupić się na decyzjach, relacjach i złożonych sprawach. Większość rozwiązań zakłada udział człowieka w procesie."
+      },
+      {
+        "q": "Jak zapobiegają Państwo błędnym odpowiedziom AI?",
+        "a": "Opieramy odpowiedzi na Państwa zatwierdzonych danych, wskazujemy źródła, ograniczamy zakres działań systemu, testujemy go na rzeczywistych przykładach i przekazujemy niepewne przypadki ludziom."
+      }
+    ],
+    "ctaTitle": "Gotowi, by AI zaczęła dla Państwa pracować?",
+    "ctaLead": "Prosimy opowiedzieć nam o procesie, który chcą Państwo usprawnić. Odpowiemy, przedstawiając praktyczne opcje wykorzystania AI, ryzyka i kolejne kroki."
   }
 }

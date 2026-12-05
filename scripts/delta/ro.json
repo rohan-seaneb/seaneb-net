@@ -1,0 +1,130 @@
+{
+  "ui": {
+    "ai": "Soluții AI",
+    "aiKicker": "Soluții AI",
+    "menuAiDesc": "AI generativ, agenți AI și automatizare",
+    "allAi": "Descoperiți soluțiile AI"
+  },
+  "home": {
+    "aiEyebrow": "Soluții AI",
+    "aiTitle": "Puneți AI-ul la lucru în întreaga companie",
+    "aiLead": "De la asistenți care răspund clienților în câteva secunde până la agenți care gestionează fluxurile de back-office, proiectăm, dezvoltăm și integrăm soluții AI sigure, măsurabile și ancorate în propriile dumneavoastră date.",
+    "aiPoints": [
+      "Aplicații AI generativ și copiloți",
+      "Agenți AI care automatizează sarcini în mai mulți pași",
+      "Căutare inteligentă în documentele dumneavoastră",
+      "AI pentru documente, imagini și voce"
+    ],
+    "aiCta": "Descoperiți soluțiile AI"
+  },
+  "aiPage": {
+    "metaTitle": "Servicii de dezvoltare AI și soluții AI | Seaneb.Net",
+    "metaDescription": "AI generativ, agenți AI, chatboți, căutare RAG, AI pentru documente, computer vision și analiză predictivă, dezvoltate sigur pe datele dvs. de Seaneb.Net.",
+    "eyebrow": "Soluții AI",
+    "title": "Soluții AI care aduc valoare măsurabilă afacerii dumneavoastră",
+    "lead": "Ajutăm companiile să treacă de la experimente cu AI la AI în producție: asistenți, agenți și modele practice, conectate la datele și sistemele dumneavoastră, cu confidențialitate, evaluare și supraveghere umană integrate de la început.",
+    "ctaPrimary": "Discutați despre proiectul dumneavoastră AI",
+    "solutionsEyebrow": "Ce construim",
+    "solutionsTitle": "Soluții AI pentru fiecare zonă a afacerii",
+    "solutionsLead": "Începeți cu un singur caz de utilizare cu valoare ridicată și extindeți după ce rezultatele sunt dovedite.",
+    "solutions": [
+      { "title": "AI generativ și aplicații LLM", "text": "Aplicații personalizate construite pe modele lingvistice mari, pentru redactarea, rezumarea, analiza și generarea de conținut.", "points": ["Generare de conținut și rapoarte", "Rezumate ale documentelor lungi", "Copiloți integrați în software-ul dumneavoastră"] },
+      { "title": "Agenți AI și automatizarea fluxurilor", "text": "Agenți care planifică și finalizează sarcini în mai mulți pași, folosind instrumentele dumneavoastră, cu aprobări acolo unde decizia trebuie să aparțină unui om.", "points": ["Automatizarea sarcinilor de back-office", "Apelarea de instrumente și API-uri", "Aprobări cu implicare umană"] },
+      { "title": "Chatboți AI și asistenți virtuali", "text": "Asistenți pentru clienți și angajați pe site-ul web, în aplicații, pe WhatsApp sau în instrumentele interne.", "points": ["Suport pentru clienți 24/7", "Conversații în mai multe limbi", "Transfer către operatori umani"] },
+      { "title": "Căutare în baza de cunoștințe (RAG)", "text": "Puneți întrebări în limbaj natural și primiți răspunsuri din propriile documente, cu sursele citate.", "points": ["Cunoștințe despre politici și produse", "Căutare în numeroase tipuri de fișiere", "Control al accesului pentru fiecare utilizator"] },
+      { "title": "AI pentru documente și OCR", "text": "Citirea facturilor, formularelor, contractelor și actelor de identitate, extragerea datelor și transmiterea lor către sistemul potrivit.", "points": ["Extragerea datelor din facturi și formulare", "Asistență la analiza contractelor", "Validare automată"] },
+      { "title": "Computer vision", "text": "Analiza imaginilor și a materialelor video pentru controlul calității, numărarea articolelor, citirea etichetelor sau detectarea evenimentelor.", "points": ["Inspecție vizuală a calității", "Detectarea obiectelor și a etichetelor", "Monitorizare pe bază de camere"] },
+      { "title": "Analiză predictivă", "text": "Modele de machine learning care prognozează cererea, pierderea clienților, riscul și alte rezultate pe baza datelor dumneavoastră.", "points": ["Prognoza cererii și a vânzărilor", "Scoruri de risc și de pierdere a clienților", "Detectarea anomaliilor"] },
+      { "title": "AI pentru vorbire și voce", "text": "Transcrierea, traducerea și analiza apelurilor și ședințelor sau interacțiunea vocală a utilizatorilor cu software-ul dumneavoastră.", "points": ["Transcrierea și analiza apelurilor", "Asistenți vocali", "Rezumate ale ședințelor"] },
+      { "title": "Strategie AI și pregătire", "text": "Identificăm cazurile de utilizare care merită implementate, verificăm datele și planificăm o foaie de parcurs sigură și accesibilă ca buget.", "points": ["Workshopuri de identificare a cazurilor de utilizare", "Evaluarea datelor și a riscurilor", "Consultanță: dezvoltare proprie sau soluție existentă"] }
+    ],
+    "useCasesTitle": "Unde creează AI-ul valoare",
+    "useCasesLead": "Exemple de cazuri de utilizare AI pe care le construim pentru diferite echipe.",
+    "useCases": [
+      { "title": "Serviciul clienți", "text": "Rezolvați instantaneu întrebările frecvente și oferiți operatorilor sugestii de răspuns și rezumate ale cazurilor." },
+      { "title": "Vânzări și marketing", "text": "Calificați lead-urile, personalizați comunicarea și generați mai rapid conținut fidel brandului." },
+      { "title": "Financiar și operațiuni", "text": "Automatizați procesarea facturilor, reconcilierile, raportarea și aprobările." },
+      { "title": "Resurse umane", "text": "Triați candidaturile, răspundeți la întrebări despre politicile interne și accelerați integrarea noilor angajați." },
+      { "title": "Sănătate", "text": "Rezumați notele clinice, triați solicitările și simplificați activitatea administrativă." },
+      { "title": "Producție și logistică", "text": "Verificați calitatea cu ajutorul camerelor, prognozați cererea și anticipați nevoile de mentenanță." }
+    ],
+    "processTitle": "De la idee la AI în producție",
+    "processLead": "Un parcurs practic, cu risc redus, care dovedește valoarea încă de la început.",
+    "process": [
+      { "title": "Identificăm cazul de utilizare", "text": "Alegem o problemă cu valoare clară și criterii de succes măsurabile." },
+      { "title": "Verificăm datele", "text": "Evaluăm calitatea datelor, accesul, confidențialitatea și cerințele de conformitate." },
+      { "title": "Prototip și evaluare", "text": "Construim un prototip funcțional și îl testăm pe exemple reale." },
+      { "title": "Integrare și lansare", "text": "Îl conectăm la sistemele dumneavoastră, cu securitate, monitorizare și mecanisme de rezervă." },
+      { "title": "Monitorizare și îmbunătățire", "text": "Urmărim acuratețea, costurile și utilizarea și îmbunătățim soluția în mod continuu." }
+    ],
+    "principlesTitle": "AI responsabil prin design",
+    "principlesLead": "Un AI de încredere este o cerință, nu un detaliu adăugat ulterior.",
+    "principles": [
+      { "title": "Confidențialitatea pe primul loc", "text": "Datele dumneavoastră rămân în medii aprobate și nu sunt folosite pentru antrenarea modelelor publice." },
+      { "title": "Supraveghere umană", "text": "Oamenii analizează și aprobă deciziile importante." },
+      { "title": "Acuratețe măsurată", "text": "Fiecare funcție AI este testată pe exemple reale, înainte și după lansare." },
+      { "title": "Costuri transparente", "text": "Estimăm și monitorizăm costurile modelelor și ale infrastructurii încă din prima zi." }
+    ],
+    "platformsTitle": "Modele și platforme cu care lucrăm",
+    "platformsLead": "Alegem modelul potrivit cerințelor dumneavoastră de acuratețe, confidențialitate și buget — comercial sau open source, în cloud sau pe propriile servere.",
+    "faq": [
+      { "q": "Cum începem cu AI?", "a": "Începeți cu un scurt workshop de descoperire, în care identificăm unul sau două cazuri de utilizare cu valoare clară. Apoi construim un prototip în câteva săptămâni și măsurăm rezultatele înainte de extindere." },
+      { "q": "Ce modele AI folosiți?", "a": "Lucrăm cu modele comerciale de top, precum OpenAI GPT, Anthropic Claude și Google Gemini, și cu modele open source, precum Llama și Mistral, alegându-le pentru fiecare caz de utilizare în funcție de acuratețe, confidențialitate și cost." },
+      { "q": "Poate rula AI-ul pe propriile noastre servere?", "a": "Da. Atunci când datele nu trebuie să părăsească mediul dumneavoastră, implementăm modele open source în cloudul dumneavoastră privat sau pe propriile servere." },
+      { "q": "Va înlocui AI-ul angajații noștri?", "a": "Scopul nostru este să eliminăm munca repetitivă, astfel încât echipa dumneavoastră să se poată concentra pe decizii, relații și cazuri complexe. Majoritatea soluțiilor păstrează implicarea umană în proces." },
+      { "q": "Cum preveniți răspunsurile greșite ale AI-ului?", "a": "Ancorăm răspunsurile în datele dumneavoastră aprobate, cităm sursele, limităm acțiunile permise sistemului, testăm pe exemple reale și direcționăm cazurile incerte către oameni." }
+    ],
+    "ctaTitle": "Sunteți pregătiți să puneți AI-ul la lucru?",
+    "ctaLead": "Spuneți-ne ce proces doriți să îmbunătățiți. Vă vom răspunde cu opțiuni AI practice, riscuri și pașii următori."
+  },
+  "services": {
+    "items+": [
+      {
+        "slug": "generative-ai-development",
+        "icon": "spark",
+        "name": "Dezvoltare AI generativ",
+        "short": "Aplicații bazate pe LLM, copiloți și chatboți ancorați în datele dumneavoastră, cu confidențialitate și evaluare integrate.",
+        "metaTitle": "Companie de dezvoltare AI generativ | Seaneb.Net",
+        "metaDescription": "Dezvoltare AI generativ: aplicații LLM, copiloți, chatboți și căutare RAG pe OpenAI, Claude, Gemini sau modele open source, în siguranță, pe datele dvs.",
+        "intro": "AI-ul generativ poate redacta, rezuma, răspunde și analiza în câteva secunde. Transformăm această capacitate în produse fiabile, care folosesc cunoștințele companiei dumneavoastră, respectă regulile de securitate și mențin calitatea măsurabilă.",
+        "offerings": [
+          { "title": "Dezvoltare de aplicații LLM", "text": "Aplicații personalizate construite pe GPT, Claude, Gemini sau modele open source." },
+          { "title": "Copiloți pentru software-ul dumneavoastră", "text": "Asistență AI integrată direct în instrumentele pe care echipele dumneavoastră le folosesc deja." },
+          { "title": "Chatboți și asistenți", "text": "Asistenți pentru clienți și angajați pe web, mobil și în aplicațiile de mesagerie." },
+          { "title": "Căutare RAG în baza de cunoștințe", "text": "Răspunsuri din propriile documente, cu surse și control al accesului." },
+          { "title": "Inginerie de prompturi și evaluare", "text": "Seturi de testare, mecanisme de protecție și monitorizare pentru o calitate constantă." },
+          { "title": "LLM-uri private și on-premise", "text": "Modele open source implementate în propriul cloud, pentru date sensibile." }
+        ],
+        "outcomes": ["Răspunsuri mai rapide pentru clienți și angajați", "Informații ușor de găsit", "AI ancorat în propriile dumneavoastră date", "Control clar asupra calității și costurilor"],
+        "faq": [
+          { "q": "Ce model lingvistic mare ar trebui să folosim?", "a": "Depinde de cerințele de acuratețe, limbă, confidențialitate și cost. Testăm comparativ câteva modele potrivite pe exemplele dumneavoastră reale și îl recomandăm pe cel mai adecvat." },
+          { "q": "Poate AI-ul generativ să folosească în siguranță documentele noastre interne?", "a": "Da. Prin generarea augmentată prin regăsire (RAG), modelul citește doar documentele pe care utilizatorul are dreptul să le vadă, iar datele dumneavoastră nu sunt folosite pentru antrenarea modelelor publice." },
+          { "q": "Cât durează un proiect de AI generativ?", "a": "Un prototip bine delimitat durează de obicei între 3 și 6 săptămâni; implementarea în producție urmează după ce acuratețea și valoarea sunt dovedite." }
+        ]
+      },
+      {
+        "slug": "ai-agents-automation",
+        "icon": "bot",
+        "name": "Agenți AI și automatizare",
+        "short": "Agenți AI care finalizează sarcini în mai mulți pași în sistemele dumneavoastră, cu aprobare umană acolo unde contează.",
+        "metaTitle": "Agenți AI și automatizare inteligentă | Seaneb.Net",
+        "metaDescription": "Agenți AI personalizați și automatizare inteligentă: agenți care citesc, decid și acționează în aplicațiile și API-urile dvs., cu aprobări și jurnale de audit.",
+        "intro": "Agenții AI depășesc simpla conversație: citesc informații, decid pașii următori și execută acțiuni în sistemele dumneavoastră. Construim agenți care automatizează munca reală în siguranță, cu limite clare, aprobări și trasabilitate completă.",
+        "offerings": [
+          { "title": "Analiza proceselor", "text": "Identificăm activitățile repetitive, bazate pe reguli, pe care agenții le pot prelua." },
+          { "title": "Agenți AI personalizați", "text": "Agenți care folosesc instrumentele și API-urile dumneavoastră pentru a finaliza sarcini în mai mulți pași." },
+          { "title": "Fluxuri inteligente pentru documente", "text": "Citirea, clasificarea și direcționarea automată a e-mailurilor, formularelor și atașamentelor." },
+          { "title": "Integrări de sisteme", "text": "Conectăm agenții la CRM, ERP, helpdesk, e-mail și baze de date." },
+          { "title": "Aprobări și mecanisme de protecție", "text": "Pași cu implicare umană, permisiuni și limite pentru fiecare acțiune." },
+          { "title": "Monitorizare și audit", "text": "Jurnale, dashboarduri și alerte care arată ce a făcut fiecare agent și de ce." }
+        ],
+        "outcomes": ["Ore de muncă manuală economisite în fiecare săptămână", "Timp de răspuns mai scurt pentru solicitările de rutină", "Mai puține erori în sarcinile repetitive", "Trasabilitate completă a acțiunilor automatizate"],
+        "faq": [
+          { "q": "Ce este un agent AI?", "a": "Un agent AI este un software care folosește un model lingvistic pentru a planifica pașii și a apela instrumente — de exemplu, căutarea într-o bază de date sau actualizarea unei înregistrări din CRM — pentru a finaliza o sarcină, nu doar pentru a răspunde la o întrebare." },
+          { "q": "Este sigur să lăsăm AI-ul să execute acțiuni?", "a": "Limităm fiecare agent la instrumente și permisiuni specifice, solicităm aprobare umană pentru acțiunile sensibile și înregistrăm fiecare pas, astfel încât să puteți verifica și anula acțiunile." },
+          { "q": "Prin ce diferă de RPA-ul tradițional?", "a": "RPA urmează scripturi fixe și nu mai funcționează atunci când datele de intrare se schimbă. Agenții AI pot înțelege informații nestructurate, precum e-mailurile și documentele, și pot gestiona variațiile, respectând în continuare regulile dumneavoastră." }
+        ]
+      }
+    ]
+  }
+}
