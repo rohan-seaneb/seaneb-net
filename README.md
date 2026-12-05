@@ -33,3 +33,7 @@ One-time setup:
 1. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
 2. At your DNS provider, add `CNAME  www  →  <github-user-or-org>.github.io`. For the bare domain, add `A` records for `seaneb.net` pointing to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153.
 3. Back in **Settings → Pages**, enter `www.seaneb.net` as the custom domain and tick **Enforce HTTPS** once the certificate has been issued.
+
+Current status (all done): DNS at GoDaddy points to GitHub Pages, the certificate is issued and **Enforce HTTPS** is on.
+`http://` and the bare `seaneb.net` both redirect with 301 to `https://www.seaneb.net/`. Pages also send
+`upgrade-insecure-requests`, and `/.well-known/security.txt` lists the security contact (renew its `Expires` date yearly).
