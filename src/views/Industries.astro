@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import Icon from '../components/Icon.astro';
+import { t, url, ROUTES, type Lang } from '../lib/i18n';
+import { breadcrumbLd } from '../lib/schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const p = d.industries;
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.industries }];
+---
+<Layout lang={lang} route={ROUTES.industries} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <section>
+    <div class="container">
+      <ul class="grid grid-2">
+        {p.items.map((it) => (
+          <li class="card">
+            <div class="row"><span class="icon-tile"><Icon name={it.icon} size={24} /></span><h2 class="h3">{it.name}</h2></div>
+            <p>{it.text}</p>
+            <p class="ex-title">{p.examples}</p>
+            <ul class="check-list">{it.examples.map((e) => <li><Icon name="tick" size={18} />{e}</li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <FinalCTA lang={lang} />
+</Layout>
+<style>
+  .row { display: flex; align-items: center; gap: 16px; }
+  .h3 { font-size: var(--fs-h3); line-height: 1.3; letter-spacing: -.02em; }
+  .ex-title { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--subtle) !important; margin-top: 8px; }
+  :lang(ar) .ex-title { letter-spacing: 0; }
+  .check-list { font-size: var(--fs-sm); color: var(--ink); }
+</style>

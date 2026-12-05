@@ -1,0 +1,60 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import Icon from '../components/Icon.astro';
+import { t, url, ROUTES, type Lang } from '../lib/i18n';
+import { breadcrumbLd } from '../lib/schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const p = d.hire;
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.hire }];
+const roleIcons = ['globe', 'cpu', 'layers', 'phone', 'spark', 'cloud', 'check', 'pen'];
+---
+<Layout lang={lang} route={ROUTES.hire} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb}>
+    <div class="actions"><a href={url(lang, ROUTES.contact)} class="btn btn-primary">{d.ui.getQuote}<Icon name="arrow" size={18} class="flip" /></a></div>
+  </PageIntro>
+  <section aria-labelledby="roles-title">
+    <div class="container">
+      <div class="section-head"><h2 id="roles-title">{p.rolesTitle}</h2></div>
+      <ul class="grid grid-4">
+        {p.roles.map((r, i) => (
+          <li class="card"><span class="icon-tile"><Icon name={roleIcons[i]} size={24} /></span><h3>{r.name}</h3><p dir="ltr" class="stack">{r.stack}</p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="section-alt" aria-labelledby="models-title">
+    <div class="container">
+      <div class="section-head"><h2 id="models-title">{p.modelsTitle}</h2></div>
+      <ul class="grid grid-3">
+        {p.models.map((m) => (
+          <li class="card model">
+            <span class="badge">{m.best}</span><h3>{m.name}</h3><p>{m.text}</p>
+            <ul class="check-list">{m.points.map((x) => <li><Icon name="tick" size={18} />{x}</li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section aria-labelledby="steps-title">
+    <div class="container">
+      <div class="section-head"><h2 id="steps-title">{p.stepsTitle}</h2></div>
+      <ol class="grid grid-4">
+        {p.steps.map((s, i) => (
+          <li class="card"><span class="step-num num">{String(i + 1).padStart(2, '0')}</span><h3>{s.title}</h3><p>{s.text}</p></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+  <FinalCTA lang={lang} />
+</Layout>
+<style>
+  .stack { font-size: var(--fs-sm); }
+  :lang(ar) .stack { text-align: end; }
+  .model .badge { align-self: flex-start; background: var(--brand-soft); color: var(--brand-ink); }
+  .model .check-list { margin-top: 8px; font-size: var(--fs-sm); }
+  .step-num { font-size: 2rem; font-weight: 800; line-height: 1; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; align-self: flex-start; }
+</style>

@@ -1,0 +1,55 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import Icon from '../components/Icon.astro';
+import { t, url, ROUTES, PARENT_URL, DPIIT_URL, type Lang } from '../lib/i18n';
+import { VALUE_ICONS } from '../lib/icons';
+import { breadcrumbLd } from '../lib/schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const p = d.about;
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.about }];
+const aboutLd = { '@type': 'AboutPage', name: p.title, url: new URL(url(lang, ROUTES.about), 'https://www.seaneb.net').href, about: { '@id': 'https://www.seaneb.net/#organization' } };
+---
+<Layout lang={lang} route={ROUTES.about} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs), aboutLd]}>
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <section aria-labelledby="story-title">
+    <div class="container story">
+      <div>
+        <h2 id="story-title">{p.storyTitle}</h2>
+        <div class="story-text">{p.story.map((s) => <p>{s}</p>)}</div>
+        <p><a href={PARENT_URL} class="link-arrow">{d.ui.footerParent}<Icon name="external" size={16} /></a></p>
+      </div>
+      <aside class="card facts" aria-labelledby="facts-title">
+        <h2 id="facts-title" class="h3">{p.factsTitle}</h2>
+        <dl>
+          {p.facts.map((f, i) => (
+            <div><dt>{f.label}</dt><dd>{i === 3 ? <a href={DPIIT_URL} target="_blank" rel="noopener noreferrer">{f.value}<span class="sr-only"> ({d.ui.opensNewTab})</span></a> : f.value}</dd></div>
+          ))}
+        </dl>
+      </aside>
+    </div>
+  </section>
+  <section class="section-alt" aria-labelledby="values-title">
+    <div class="container">
+      <div class="section-head"><h2 id="values-title">{p.valuesTitle}</h2></div>
+      <ul class="grid grid-4">
+        {p.values.map((v, i) => <li class="card"><span class="icon-tile"><Icon name={VALUE_ICONS[i]} size={24} /></span><h3>{v.title}</h3><p>{v.text}</p></li>)}
+      </ul>
+    </div>
+  </section>
+  <FinalCTA lang={lang} />
+</Layout>
+<style>
+  .story { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+  .story-text { display: grid; gap: 16px; margin: 20px 0 24px; font-size: var(--fs-lg); }
+  .h3 { font-size: var(--fs-h3); }
+  .facts dl { display: grid; gap: 16px; margin: 8px 0 0; }
+  .facts dt { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--subtle); }
+  :lang(ar) .facts dt { letter-spacing: 0; }
+  .facts dd { margin: 2px 0 0; color: var(--ink); font-weight: 600; }
+  .facts dd a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+  @media (max-width: 860px) { .story { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+import { t, url, serviceRoute, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; exclude?: string; limit?: number; headingLevel?: 'h2' | 'h3' }
+const { lang, exclude, limit } = Astro.props;
+const d = t(lang);
+let items = d.services.items.filter((s) => s.slug !== exclude);
+if (limit) items = items.slice(0, limit);
+---
+<ul class="grid grid-3">
+  {items.map((s) => (
+    <li class="card is-link">
+      <span class="icon-tile"><Icon name={s.icon} size={24} /></span>
+      <h3><a href={url(lang, serviceRoute(s.slug))} class="stretched">{s.name}</a></h3>
+      <p>{s.short}</p>
+      <span class="link-arrow" aria-hidden="true">{d.ui.learnMore}<Icon name="arrow" size={16} class="flip" /></span>
+    </li>
+  ))}
+</ul>

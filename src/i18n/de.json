@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Seaneb.Net",
+    "defaultTitle": "Seaneb.Net — Individuelle Softwareentwicklung",
+    "defaultDescription": "Seaneb.Net entwickelt Individualsoftware, Web- und Mobile-Apps, KI-Lösungen und Cloud-Plattformen für Unternehmen weltweit. Ein Bereich der Seaneb Technologies Pvt Ltd, Indien."
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "home": "Startseite",
+    "services": "Leistungen",
+    "allServices": "Alle Leistungen",
+    "industries": "Branchen",
+    "technologies": "Technologien",
+    "hire": "Entwickler buchen",
+    "company": "Unternehmen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "legal": "Rechtliches",
+    "getQuote": "Projekt besprechen",
+    "learnMore": "Mehr erfahren",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "theme": "Farbschema",
+    "themeSystem": "System",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "breadcrumb": "Brotkrumennavigation",
+    "followUs": "Seaneb.Net folgen",
+    "opensNewTab": "öffnet in einem neuen Tab",
+    "servicesKicker": "Was wir entwickeln",
+    "servicesMenuFoot": "Sie wissen nicht, wo Sie anfangen sollen?",
+    "companyKicker": "Seaneb.Net",
+    "menuAboutDesc": "Wer wir sind und wie wir arbeiten",
+    "menuIndustriesDesc": "Branchen, für die wir Software entwickeln",
+    "menuTechDesc": "Sprachen, Frameworks und Cloud",
+    "menuHireDesc": "Dedizierte Entwickler und Teams",
+    "menuContactDesc": "Schreiben Sie uns oder besuchen Sie unser Büro in Anand",
+    "partOf": "Teil der Seaneb Technologies Pvt Ltd",
+    "footerTag": "Seaneb.Net ist der Bereich für individuelle Softwareentwicklung der Seaneb Technologies Pvt Ltd. Wir konzipieren, entwickeln und betreiben Software, die zu den Abläufen Ihres Unternehmens passt.",
+    "footerRights": "© {year} Seaneb Technologies Pvt Ltd. Alle Rechte vorbehalten.",
+    "footerDpiit": "Seaneb Technologies ist vom DPIIT der indischen Regierung anerkannt —",
+    "footerDpiitLink": "Zertifikat Nr. DIPP30161",
+    "footerParent": "Zu Seaneb Technologies",
+    "faqTitle": "Häufig gestellte Fragen",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundText": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "notFoundCta": "Zurück zur Startseite"
+  },
+  "home": {
+    "metaTitle": "Individuelle Softwareentwicklung | Seaneb.Net",
+    "metaDescription": "Individualsoftware, Webanwendungen, App-Entwicklung, KI und Cloud: Seaneb.Net begleitet Ihr Projekt mit Engineers aus Indien von der Idee bis zum Launch.",
+    "pill": "Individuelle Softwareentwicklung",
+    "titleA": "Software, die sich nach",
+    "titleB": "Ihrem Unternehmen richtet.",
+    "lead": "Seaneb.Net konzipiert, entwickelt und betreut Individualsoftware — Webplattformen, mobile Apps, KI-Funktionen und Cloud-Systeme — für Unternehmen, denen Standardlösungen nicht mehr genügen.",
+    "ctaPrimary": "Projekt besprechen",
+    "ctaServices": "Leistungen entdecken",
+    "proof1": "Der Quellcode gehört zu 100 % Ihnen",
+    "proof2": "Festpreis oder dediziertes Team",
+    "proof3": "Teil der Seaneb Technologies Pvt Ltd",
+    "visualLabel": "Illustration eines Code-Editors und eines Deployment-Dashboards für ein individuelles Softwareprojekt.",
+    "float1": "Web-Apps",
+    "float1Sub": "Schnell, barrierefrei, SEO-optimiert",
+    "float2": "Mobile",
+    "float2Sub": "iOS & Android",
+    "float3": "KI",
+    "float3Sub": "Assistenten & Automatisierung",
+    "float4": "Cloud",
+    "float4Sub": "Sicher & skalierbar",
+    "deployLabel": "Produktiv-Deployment",
+    "deployStatus": "Alle Prüfungen bestanden",
+    "servicesEyebrow": "Leistungen",
+    "servicesTitle": "Individuelle Softwareentwicklung aus einer Hand",
+    "servicesLead": "Vom ersten Workshop bis zum jahrelangen Support verantwortet ein Team den gesamten Lebenszyklus Ihres Produkts.",
+    "whyEyebrow": "Warum Seaneb.Net",
+    "whyTitle": "Technologiepartner statt Auftragsabwickler",
+    "whyLead": "Wir arbeiten wie eine Erweiterung Ihres Teams: Wir stellen früh die unbequemen Fragen, zeigen jede Woche Fortschritte und schreiben Software, die Sie auch lange nach dem Launch noch warten können.",
+    "why": [
+      {
+        "title": "Business first",
+        "text": "Jede Funktion wird an ein messbares Ziel geknüpft — Umsatz, eingesparte Stunden oder weniger Fehler —, bevor die erste Zeile Code entsteht."
+      },
+      {
+        "title": "Alles gehört Ihnen",
+        "text": "Quellcode, Designs, Dokumentation und Cloud-Konten sind Ihr Eigentum. Kein Lock-in, keine versteckten Lizenzen."
+      },
+      {
+        "title": "Security by Design",
+        "text": "Minimale Zugriffsrechte, verschlüsselte Daten, Code-Reviews und Abhängigkeitsscans sind fester Bestandteil jedes Projekts — kein Zusatzpaket."
+      },
+      {
+        "title": "Transparente Umsetzung",
+        "text": "Kurze Sprints, eine Live-Demo-Umgebung und ein gemeinsames Board: So wissen Sie jederzeit, was erledigt ist und was als Nächstes kommt."
+      },
+      {
+        "title": "Für die Zukunft gebaut",
+        "text": "Saubere Architektur, automatisierte Tests und CI/CD-Pipelines sorgen dafür, dass Ihre Software leicht anpassbar und günstig im Betrieb bleibt."
+      },
+      {
+        "title": "Zeitzonenübergreifend erreichbar",
+        "text": "Unser Team in Indien plant gemeinsame Arbeitszeiten mit Kunden in Europa, am Golf und darüber hinaus — für Zusammenarbeit in Echtzeit."
+      }
+    ],
+    "processEyebrow": "So arbeiten wir",
+    "processTitle": "Ein klarer Weg von der Idee bis zum Livebetrieb",
+    "processLead": "Ein bewährter Prozess in sechs Schritten senkt Risiken und macht Umfang, Budget und Zeitplan vom ersten Tag an transparent.",
+    "process": [
+      {
+        "title": "Verstehen",
+        "text": "Workshops, um Nutzer, Ziele, Rahmenbedingungen und Erfolgskennzahlen zu verstehen."
+      },
+      {
+        "title": "Planen",
+        "text": "Umfang, Architektur, Aufwandsschätzung und eine Release-Roadmap, die Sie freigeben können."
+      },
+      {
+        "title": "Gestalten",
+        "text": "Wireframes, Prototypen und ein UI-System, getestet mit echten Nutzern."
+      },
+      {
+        "title": "Entwickeln",
+        "text": "Agile Sprints mit wöchentlichen Demos, Code-Reviews und automatisierten Tests."
+      },
+      {
+        "title": "Launchen",
+        "text": "Sicherheitsprüfungen, Performance-Optimierung und ein Release ohne Ausfallzeit."
+      },
+      {
+        "title": "Weiterentwickeln",
+        "text": "Monitoring, Support und kontinuierliche Verbesserung nach dem Go-live."
+      }
+    ],
+    "industriesEyebrow": "Branchen",
+    "industriesTitle": "Branchenwissen, das die Umsetzung beschleunigt",
+    "industriesLead": "Wir entwickeln Software für regulierte, datenintensive und kundennahe Unternehmen in vielen Branchen.",
+    "techEyebrow": "Technologien",
+    "techTitle": "Moderne, bewährte Technologie-Stacks",
+    "techLead": "Wir wählen Werkzeuge nach langfristiger Wartbarkeit, Verfügbarkeit von Fachkräften und Gesamtkosten — nicht nach Hype.",
+    "modelsEyebrow": "Zusammenarbeitsmodelle",
+    "modelsTitle": "Arbeiten Sie mit uns so, wie es zu Ihnen passt",
+    "modelsLead": "Starten Sie klein mit einer Discovery-Phase zum Festpreis, skalieren Sie mit einem dedizierten Team oder bleiben Sie flexibel mit Abrechnung nach Aufwand.",
+    "faqEyebrow": "FAQ",
+    "faq": [
+      {
+        "q": "Was ist individuelle Softwareentwicklung?",
+        "a": "Individuelle Softwareentwicklung bezeichnet die Konzeption, Entwicklung und Wartung von Software, die auf die konkreten Nutzer, Abläufe und Ziele einer Organisation zugeschnitten ist — statt ein generisches Standardprodukt anzupassen."
+      },
+      {
+        "q": "Was kostet Individualsoftware?",
+        "a": "Die Kosten hängen von Umfang, Komplexität, Schnittstellen und Teamgröße ab. Nach einer kurzen Discovery-Phase erhalten Sie ein Festpreisangebot für klar definierte Arbeiten oder einen Monatssatz für ein dediziertes Team. Wir beginnen immer mit dem kleinsten Release, das echten Mehrwert liefert."
+      },
+      {
+        "q": "Wie lange dauert die Entwicklung einer Anwendung?",
+        "a": "Ein fokussiertes Minimum Viable Product (MVP) dauert in der Regel 8 bis 16 Wochen. Größere Plattformen liefern wir in Phasen aus — mit nutzbaren Releases alle paar Wochen statt eines einzigen großen Launches."
+      },
+      {
+        "q": "Wem gehört der Quellcode?",
+        "a": "Ihnen. Nach vollständiger Bezahlung gehen sämtliches geistiges Eigentum, Quellcode, Designs und Dokumentation auf Sie über, und der Code liegt in Repositories, die Sie kontrollieren."
+      },
+      {
+        "q": "Unterzeichnen Sie eine Geheimhaltungsvereinbarung?",
+        "a": "Ja. Wir unterzeichnen gern eine Geheimhaltungsvereinbarung (NDA), bevor Sie vertrauliche Details zu Ihrer Idee oder Ihrem Unternehmen mit uns teilen."
+      },
+      {
+        "q": "Können Sie mit unserem bestehenden Team oder System arbeiten?",
+        "a": "Ja. Wir verstärken regelmäßig interne Teams, übernehmen bestehende Codebasen und modernisieren oder integrieren Altsysteme, ohne Ihren Geschäftsbetrieb zu unterbrechen."
+      }
+    ],
+    "ctaTitle": "Sie haben eine Software-Idee? Setzen wir sie um.",
+    "ctaLead": "Erzählen Sie uns, was Sie entwickeln möchten. Ein Engineer — kein Vertriebsmitarbeiter — antwortet Ihnen mit Rückfragen, Optionen und nächsten Schritten.",
+    "ctaButton": "E-Mail an hello@seaneb.net",
+    "ctaSecondary": "Entwickler buchen"
+  },
+  "services": {
+    "metaTitle": "Softwareentwicklung: Unsere Leistungen | Seaneb.Net",
+    "metaDescription": "Leistungen von Seaneb.Net: Individualsoftware, Web- und App-Entwicklung, KI, Cloud und DevOps, UI/UX-Design, Unternehmenssoftware, QA und Modernisierung.",
+    "eyebrow": "Leistungen",
+    "title": "Leistungen für individuelle Softwareentwicklung",
+    "lead": "Wählen Sie eine einzelne Leistung — oder lassen Sie ein Team Strategie, Design, Entwicklung, Tests und Support für Ihr gesamtes Produkt übernehmen.",
+    "offeringsTitle": "Was wir liefern",
+    "outcomesTitle": "Was Sie bekommen",
+    "relatedTitle": "Verwandte Leistungen",
+    "items": [
+      {
+        "slug": "custom-software-development",
+        "icon": "code",
+        "name": "Individuelle Softwareentwicklung",
+        "short": "Maßgeschneiderte Business-Anwendungen, die Abläufe automatisieren und zur tatsächlichen Arbeitsweise Ihrer Teams passen.",
+        "metaTitle": "Individualsoftware entwickeln lassen | Seaneb.Net",
+        "metaDescription": "Individualsoftware für Start-ups und Unternehmen: Anforderungen, Architektur, Entwicklung, Tests und Support. Der Code gehört Ihnen. Kostenlose Erstberatung.",
+        "intro": "Standardsoftware zwingt Ihr Unternehmen, sich ihr anzupassen. Wir entwickeln Software, die sich Ihrem Unternehmen anpasst — von internen Tools und Kundenportalen bis hin zu kompletten SaaS-Produkten.",
+        "offerings": [
+          {
+            "title": "Product Discovery",
+            "text": "Nutzerforschung, Anforderungen und eine priorisierte Roadmap, bevor die Entwicklung beginnt."
+          },
+          {
+            "title": "Softwarearchitektur",
+            "text": "Skalierbare, sichere Architekturen mit Microservices oder einem gut strukturierten Monolithen — je nachdem, was passt."
+          },
+          {
+            "title": "SaaS-Produktentwicklung",
+            "text": "Mandantenfähige Plattformen mit Abonnements, Rollen, Abrechnung und Analysen."
+          },
+          {
+            "title": "Interne Tools & Portale",
+            "text": "Dashboards, Backoffice-Systeme sowie Kunden- und Partnerportale."
+          },
+          {
+            "title": "Workflow-Automatisierung",
+            "text": "Ersetzen Sie Tabellen und manuelle Schritte durch zuverlässige, nachvollziehbare Prozesse."
+          },
+          {
+            "title": "Integration von Drittanbietern",
+            "text": "Anbindung von Zahlungsanbietern, ERP- und CRM-Systemen, Karten, Messaging und Behörden-APIs."
+          }
+        ],
+        "outcomes": [
+          "Software, die exakt zu Ihren Prozessen passt",
+          "Geringere Betriebskosten durch Automatisierung",
+          "Volle Eigentumsrechte an Code und Daten",
+          "Eine Roadmap, die mit Ihrem Unternehmen wächst"
+        ],
+        "faq": [
+          {
+            "q": "Wann sollte ich Individualsoftware einem Standardprodukt vorziehen?",
+            "a": "Individualsoftware lohnt sich, wenn Ihre Prozesse ein Wettbewerbsvorteil sind, wenn die Lizenzkosten mit jedem Nutzer steigen oder wenn Sie Schnittstellen und eine Datenhoheit benötigen, die Standardlösungen nicht bieten."
+          },
+          {
+            "q": "Entwickeln Sie MVPs für Start-ups?",
+            "a": "Ja. Wir helfen Gründern, das kleinste wertvolle Produkt zu definieren, es schnell umzusetzen und so zu konzipieren, dass es nach dem Product-Market-Fit skalieren kann."
+          },
+          {
+            "q": "Welche Technologien setzen Sie ein?",
+            "a": "Typischerweise TypeScript, React, Node.js, Python, .NET oder Java auf AWS, Azure oder Google Cloud — ausgewählt passend zu Ihrem Team, Budget und der langfristigen Wartung."
+          }
+        ]
+      },
+      {
+        "slug": "web-application-development",
+        "icon": "globe",
+        "name": "Entwicklung von Webanwendungen",
+        "short": "Schnelle, sichere und SEO-freundliche Web-Apps, Portale und Progressive Web Apps, die mit der Nachfrage skalieren.",
+        "metaTitle": "Webanwendungen entwickeln lassen | Seaneb.Net",
+        "metaDescription": "Individuelle Webentwicklung mit React, Next.js, Astro, Node.js und Python: schnelle, barrierefreie, sichere und SEO-freundliche Web-Apps und Portale.",
+        "intro": "Ihre Webanwendung ist oft der erste und häufigste Berührungspunkt Ihrer Kunden mit Ihrer Marke. Wir entwickeln Web-Apps, die schnell laden, gut ranken und auch unter echtem Traffic zuverlässig bleiben.",
+        "offerings": [
+          {
+            "title": "Webportale & Dashboards",
+            "text": "Rollenbasierte Portale für Kunden, Partner und Mitarbeitende mit Echtzeitdaten."
+          },
+          {
+            "title": "Progressive Web Apps",
+            "text": "Installierbare, offlinefähige Apps, die aus einer Codebasis auf jedem Gerät funktionieren."
+          },
+          {
+            "title": "Unternehmens- & Marketingwebsites",
+            "text": "Mehrsprachige, leistungsstarke Websites mit strukturierten Daten und Core Web Vitals im grünen Bereich."
+          },
+          {
+            "title": "E-Commerce-Plattformen",
+            "text": "Individuelle Onlineshops, Marktplätze und Headless Commerce mit sicherem Checkout."
+          },
+          {
+            "title": "API- & Backend-Entwicklung",
+            "text": "Robuste REST- und GraphQL-APIs, Authentifizierung und Hintergrundverarbeitung."
+          },
+          {
+            "title": "Barrierefreiheit & Performance",
+            "text": "An WCAG ausgerichtete Oberflächen und Performance-Budgets als fester Teil des Prozesses."
+          }
+        ],
+        "outcomes": [
+          "Schnelle Seiten, die konvertieren und ranken",
+          "Barrierefreie Erlebnisse für alle Nutzer",
+          "Sichere, gut dokumentierte APIs",
+          "Infrastruktur, die mit dem Traffic skaliert"
+        ],
+        "faq": [
+          {
+            "q": "Mit welchen Web-Frameworks arbeiten Sie?",
+            "a": "Im Frontend mit React, Next.js, Astro, Vue und Angular, im Backend mit Node.js, Python (Django, FastAPI), .NET, Java (Spring) und PHP (Laravel)."
+          },
+          {
+            "q": "Ist meine Web-App SEO-freundlich?",
+            "a": "Ja. Wir setzen auf Server- oder statisches Rendering, semantisches HTML, strukturierte Daten, saubere URLs, Sitemaps und kurze Ladezeiten, damit Suchmaschinen Ihre Inhalte gut indexieren können."
+          },
+          {
+            "q": "Können Sie eine bestehende Website neu gestalten oder neu aufbauen?",
+            "a": "Ja. Wir analysieren die aktuelle Website, sichern Ihre Rankings mit sauberen Weiterleitungen und migrieren die Inhalte auf eine schnellere, leichter zu pflegende Plattform."
+          }
+        ]
+      },
+      {
+        "slug": "mobile-app-development",
+        "icon": "phone",
+        "name": "App-Entwicklung",
+        "short": "Native und plattformübergreifende iOS- und Android-Apps mit ausgefeilter UX und zuverlässigem Backend.",
+        "metaTitle": "App-Entwicklung für iOS & Android | Seaneb.Net",
+        "metaDescription": "App-Entwicklung für iOS, Android und Cross-Platform mit Flutter, React Native, Swift und Kotlin – vom UX-Design bis zum Launch im App Store und bei Google Play.",
+        "intro": "Wir konzipieren und entwickeln mobile Apps, die Menschen gern auf dem Smartphone behalten — schnell, intuitiv und verlässlich — und kümmern uns um alles von den Backend-APIs bis zur Freigabe im Store.",
+        "offerings": [
+          {
+            "title": "Plattformübergreifende Apps",
+            "text": "Flutter- und React-Native-Apps mit einer gemeinsamen Codebasis für iOS und Android."
+          },
+          {
+            "title": "Native iOS- & Android-Apps",
+            "text": "Apps in Swift und Kotlin, wenn Sie maximale Performance oder tiefen Zugriff auf Gerätefunktionen benötigen."
+          },
+          {
+            "title": "Mobile UX- & UI-Design",
+            "text": "Plattformgerechtes Design, Prototypen und Usability-Tests."
+          },
+          {
+            "title": "Backend & APIs",
+            "text": "Sichere APIs, Push-Benachrichtigungen, Zahlungen, Karten und Echtzeit-Synchronisierung."
+          },
+          {
+            "title": "Launch im App Store",
+            "text": "Store-Einträge, Compliance-Prüfungen, Release-Management und schrittweise Rollouts."
+          },
+          {
+            "title": "Wartung & OS-Updates",
+            "text": "Crash-Monitoring, Analysen und Updates für neue iOS- und Android-Versionen."
+          }
+        ],
+        "outcomes": [
+          "Ein Team für App, Backend und Design",
+          "Schnellere Markteinführung dank gemeinsamer Codebasis",
+          "Reibungslose Store-Freigaben und Releases",
+          "Apps, die mit neuen OS-Versionen kompatibel bleiben"
+        ],
+        "faq": [
+          {
+            "q": "Sollte ich eine native oder eine plattformübergreifende App entwickeln lassen?",
+            "a": "Plattformübergreifende Entwicklung (Flutter oder React Native) eignet sich für die meisten Business-Apps und senkt die Kosten. Native Entwicklung ist die bessere Wahl für grafikintensive Apps oder tiefen Hardwarezugriff. Unsere Empfehlung richtet sich nach Ihren Funktionen und Ihrem Budget."
+          },
+          {
+            "q": "Veröffentlichen Sie Apps im App Store und bei Google Play?",
+            "a": "Ja. Wir erstellen die Store-Einträge und übernehmen Einreichung, Review-Feedback und Veröffentlichung über Ihre eigenen Entwicklerkonten."
+          },
+          {
+            "q": "Können Sie eine bestehende App um Funktionen erweitern?",
+            "a": "Ja. Wir prüfen den vorhandenen Code, stabilisieren ihn bei Bedarf und entwickeln dann weiter."
+          }
+        ]
+      },
+      {
+        "slug": "ai-ml-development",
+        "icon": "spark",
+        "name": "KI & Machine Learning",
+        "short": "Generative KI-Assistenten, intelligente Automatisierung und Prognosemodelle, die echte Geschäftsprobleme lösen.",
+        "metaTitle": "KI- & Machine-Learning-Entwicklung | Seaneb.Net",
+        "metaDescription": "KI-Entwicklung nach Maß: generative KI-Assistenten, RAG, Dokumentenverarbeitung, Computer Vision und Predictive Analytics – sicher umgesetzt.",
+        "intro": "KI ist dann nützlich, wenn sie mit Ihren Daten und Abläufen verbunden ist. Wir entwickeln praxisnahe KI-Funktionen — mit klarer Evaluierung, Datenschutzkontrollen und menschlicher Aufsicht —, die messbare Ergebnisse liefern.",
+        "offerings": [
+          {
+            "title": "Generative KI-Assistenten",
+            "text": "Chat- und Copilot-Anwendungen, die auf Ihren eigenen Dokumenten und Systemen basieren."
+          },
+          {
+            "title": "Retrieval-Augmented Generation",
+            "text": "Suche und Fragebeantwortung in Ihrer Wissensdatenbank mit Quellenangaben."
+          },
+          {
+            "title": "Intelligente Dokumentenverarbeitung",
+            "text": "Daten aus Rechnungen, Formularen und Verträgen extrahieren und automatisch weiterleiten."
+          },
+          {
+            "title": "Predictive Analytics",
+            "text": "Nachfrage, Kundenabwanderung oder Risiken mit Machine-Learning-Modellen vorhersagen."
+          },
+          {
+            "title": "Computer Vision",
+            "text": "Bild- und Videoanalyse für Inspektion, Zählung und Erkennung."
+          },
+          {
+            "title": "KI-Integration & MLOps",
+            "text": "Modelle sicher in Ihre bestehenden Produkte integrieren, überwachen und evaluieren."
+          }
+        ],
+        "outcomes": [
+          "Stunden manueller Arbeit automatisiert",
+          "Antworten auf Basis Ihrer eigenen Daten",
+          "Datenschutz und Zugriffskontrollen by Design",
+          "Gemessene Genauigkeit vor und nach dem Launch"
+        ],
+        "faq": [
+          {
+            "q": "Sind meine Daten beim Einsatz von KI sicher?",
+            "a": "Wir konzipieren KI-Funktionen so, dass sensible Daten bei freigegebenen Anbietern oder in Ihrer eigenen Cloud bleiben — mit Zugriffskontrollen, Protokollierung und Vereinbarungen, die verhindern, dass Ihre Daten zum Training öffentlicher Modelle verwendet werden."
+          },
+          {
+            "q": "Wie messen Sie, ob eine KI-Funktion funktioniert?",
+            "a": "Vor der Entwicklung erstellen wir ein Evaluierungsset aus realen Beispielen und messen daran während des gesamten Projekts Genauigkeit, Kosten und Antwortzeit."
+          },
+          {
+            "q": "Lässt sich KI in unsere bestehende Software integrieren?",
+            "a": "Ja. Ein Großteil unserer KI-Projekte ergänzt Anwendungen, die unsere Kunden bereits nutzen, um Assistenten, Automatisierung oder Prognosen."
+          }
+        ]
+      },
+      {
+        "slug": "cloud-devops",
+        "icon": "cloud",
+        "name": "Cloud & DevOps",
+        "short": "Cloud-Architektur, Migration, CI/CD und Infrastructure as Code für zuverlässige, kosteneffiziente Systeme.",
+        "metaTitle": "Cloud & DevOps – AWS, Azure, Google Cloud | Seaneb.Net",
+        "metaDescription": "Cloud-Beratung, Migration und DevOps: AWS, Azure und Google Cloud, Kubernetes, CI/CD-Pipelines, Infrastructure as Code, Monitoring und Kostenoptimierung.",
+        "intro": "Gute Infrastruktur fällt nicht auf: Releases sind Routine, Ausfälle selten und die Rechnung nachvollziehbar. Wir konzipieren, migrieren und betreiben Cloud-Umgebungen, die genau so funktionieren.",
+        "offerings": [
+          {
+            "title": "Cloud-Architektur",
+            "text": "Sichere, durchdachte Architekturen auf AWS, Microsoft Azure und Google Cloud."
+          },
+          {
+            "title": "Cloud-Migration",
+            "text": "Anwendungen und Daten mit minimaler Ausfallzeit aus dem eigenen Rechenzentrum oder anderen Clouds umziehen."
+          },
+          {
+            "title": "CI/CD-Pipelines",
+            "text": "Automatisierte Builds, Tests und Deployments, damit jede Änderung sicher live gehen kann."
+          },
+          {
+            "title": "Container & Kubernetes",
+            "text": "Docker- und Kubernetes-Setups, passend dimensioniert für Ihre Workloads."
+          },
+          {
+            "title": "Infrastructure as Code",
+            "text": "Terraform und ähnliche Tools für reproduzierbare, überprüfbare Umgebungen."
+          },
+          {
+            "title": "Monitoring & Kostenkontrolle",
+            "text": "Observability, Alerting und regelmäßige Kostenanalysen, um unnötige Ausgaben zu beseitigen."
+          }
+        ],
+        "outcomes": [
+          "Schnellere, sicherere Releases",
+          "Höhere Verfügbarkeit und schnellere Wiederherstellung",
+          "Planbare, optimierte Cloud-Kosten",
+          "Dokumentierte Infrastruktur, die Ihr Team selbst verantworten kann"
+        ],
+        "faq": [
+          {
+            "q": "Welche Cloud-Anbieter unterstützen Sie?",
+            "a": "Wir arbeiten mit Amazon Web Services, Microsoft Azure und Google Cloud sowie mit einfacheren Plattformen, wenn diese besser passen."
+          },
+          {
+            "q": "Können Sie unsere Cloud-Kosten senken?",
+            "a": "Oft ja. Wir analysieren die Nutzung, dimensionieren Ressourcen passend, ergänzen Autoscaling und nutzen, wo sinnvoll, reservierte oder Spot-Kapazitäten."
+          },
+          {
+            "q": "Bieten Sie laufenden DevOps-Support an?",
+            "a": "Ja. Im Rahmen eines monatlichen Supportplans können wir Umgebungen, Deployments und Monitoring für Sie betreuen."
+          }
+        ]
+      },
+      {
+        "slug": "ui-ux-design",
+        "icon": "pen",
+        "name": "UI/UX-Design",
+        "short": "Forschungsbasiertes Produktdesign, Prototypen und Designsysteme, die komplexe Software einfach bedienbar machen.",
+        "metaTitle": "UI/UX-Design für Web- und Mobile-Apps | Seaneb.Net",
+        "metaDescription": "Nutzerforschung, UX-Strategie, Wireframes, Prototypen, UI-Design und Designsysteme für Web- und Mobile-Software. Barrierefrei und auf Conversion ausgerichtet.",
+        "intro": "Die Usability entscheidet, ob Menschen Ihre Software annehmen. Unsere Designer arbeiten eng mit den Entwicklern zusammen und gestalten Oberflächen, die klar, barrierefrei und realistisch umsetzbar sind.",
+        "offerings": [
+          {
+            "title": "Nutzerforschung",
+            "text": "Interviews, Analyse von Nutzungsdaten und Journey Mapping, um echte Probleme zu finden."
+          },
+          {
+            "title": "Informationsarchitektur",
+            "text": "Navigation und Inhaltsstrukturen, mit denen Nutzer finden, was sie suchen."
+          },
+          {
+            "title": "Wireframes & Prototypen",
+            "text": "Klickbare Prototypen, um Ideen vor der Entwicklung zu validieren."
+          },
+          {
+            "title": "Visuelles UI-Design",
+            "text": "Moderne Oberflächen im Look Ihrer Marke für Web, Mobile und Dashboards."
+          },
+          {
+            "title": "Designsysteme",
+            "text": "Wiederverwendbare Komponenten und Design Tokens, die Designer und Entwickler gemeinsam nutzen."
+          },
+          {
+            "title": "Barrierefreiheitsprüfungen",
+            "text": "Prüfung von Kontrast, Tastaturbedienung und Screenreader-Unterstützung anhand der WCAG-Richtlinien."
+          }
+        ],
+        "outcomes": [
+          "Höhere Akzeptanz und Conversion",
+          "Weniger Supportanfragen",
+          "Einheitliches Design über alle Produkte",
+          "Schnellere Entwicklung dank fertiger Komponenten"
+        ],
+        "faq": [
+          {
+            "q": "Gestalten Sie nur, oder entwickeln Sie auch?",
+            "a": "Beides. Sie können uns auch nur für das Design beauftragen — am reibungslosesten laufen Projekte aber, wenn dasselbe Team gestaltet und entwickelt."
+          },
+          {
+            "q": "Welche Design-Tools verwenden Sie?",
+            "a": "Hauptsächlich Figma für Design und Prototyping; Design Tokens exportieren wir zur direkten Verwendung im Code."
+          },
+          {
+            "q": "Können Sie die UX eines bestehenden Produkts verbessern?",
+            "a": "Ja. Wir beginnen mit einem UX-Audit, priorisieren die größten Hürden und gestalten sie Schritt für Schritt neu."
+          }
+        ]
+      },
+      {
+        "slug": "enterprise-software",
+        "icon": "building",
+        "name": "Unternehmenssoftware, ERP & CRM",
+        "short": "ERP, CRM und Geschäftsprozessautomatisierung, zugeschnitten auf Ihre Abläufe und integriert mit Ihren Daten.",
+        "metaTitle": "Unternehmenssoftware, ERP & CRM nach Maß | Seaneb.Net",
+        "metaDescription": "Individuelle ERP-, CRM- und Unternehmensanwendungen: Lager, Vertrieb, Personal, Finanzen und Workflow-Automatisierung, integriert in Ihre bestehenden Systeme.",
+        "intro": "Die Anpassung generischer ERP- und CRM-Suiten kostet oft mehr, als genau das zu entwickeln, was Sie brauchen. Wir bauen Unternehmenssoftware rund um Ihre Abläufe und verbinden sie mit den Tools, auf die Sie sich bereits verlassen.",
+        "offerings": [
+          {
+            "title": "ERP nach Maß",
+            "text": "Lager, Beschaffung, Produktion, Finanzen und Reporting in einem System."
+          },
+          {
+            "title": "CRM nach Maß",
+            "text": "Lead-Management, Vertriebspipeline, Kundenservice und Marketing-Automatisierung."
+          },
+          {
+            "title": "HR- & Personal-Tools",
+            "text": "Workflows für Zeiterfassung, Lohnabrechnungsdaten, Außendienst und Recruiting."
+          },
+          {
+            "title": "Geschäftsprozessautomatisierung",
+            "text": "Freigabeprozesse, Benachrichtigungen und Dokumentenerstellung."
+          },
+          {
+            "title": "Reporting & BI",
+            "text": "Dashboards und Berichte, die operative Daten in Entscheidungen verwandeln."
+          },
+          {
+            "title": "Systemintegration",
+            "text": "Anbindung von Buchhaltung, E-Commerce, Logistik und Altdatenbanken."
+          }
+        ],
+        "outcomes": [
+          "Eine zentrale Datenbasis für Ihren Betrieb",
+          "Keine bösen Überraschungen bei Lizenzkosten pro Nutzer",
+          "Prozesse, die zu Ihrer Arbeitsweise passen",
+          "Echtzeit-Transparenz für das Management"
+        ],
+        "faq": [
+          {
+            "q": "Ist ein individuelles ERP besser als SAP, Odoo oder Dynamics?",
+            "a": "Nicht immer. Standard-ERP-Systeme eignen sich hervorragend für Standardprozesse. Ein individuelles ERP zahlt sich aus, wenn Ihre Abläufe einzigartig sind oder Lizenz- und Anpassungskosten immer weiter steigen. Wir sagen Ihnen ehrlich, was besser passt."
+          },
+          {
+            "q": "Können Sie unsere Buchhaltungssoftware anbinden?",
+            "a": "Ja. Wir integrieren gängige Buchhaltungs-, Zahlungs- und Steuersysteme über deren APIs oder einen sicheren Datenaustausch."
+          },
+          {
+            "q": "Wie migrieren Sie Daten aus Altsystemen?",
+            "a": "Wir mappen, bereinigen und migrieren Daten in vorher geprobten Etappen und prüfen Summen und Datensätze, bevor umgestellt wird."
+          }
+        ]
+      },
+      {
+        "slug": "qa-testing",
+        "icon": "check",
+        "name": "Softwaretests & QA",
+        "short": "Manuelle und automatisierte Tests für Funktionalität, Performance, Sicherheit und Barrierefreiheit.",
+        "metaTitle": "Softwaretests & Qualitätssicherung | Seaneb.Net",
+        "metaDescription": "Qualitätssicherung und Softwaretests: manuell und automatisiert – End-to-End-, API-, Performance-, Sicherheits- und Barrierefreiheitstests für Web und Mobile.",
+        "intro": "Fehler, die Nutzer finden, sind die teuersten. Unsere QA-Engineers verankern Qualität in jedem Sprint, damit Releases planbar bleiben und Ihre Kunden Ihrem Produkt vertrauen.",
+        "offerings": [
+          {
+            "title": "Teststrategie",
+            "text": "Risikobasierte Testpläne, die den Aufwand dort bündeln, wo Fehler am meisten schaden."
+          },
+          {
+            "title": "Testautomatisierung",
+            "text": "End-to-End-, API- und Unit-Tests, die in Ihrer CI-Pipeline laufen."
+          },
+          {
+            "title": "Manuelle & explorative Tests",
+            "text": "Tests durch Menschen über Browser, Geräte und realistische Szenarien hinweg."
+          },
+          {
+            "title": "Performancetests",
+            "text": "Last- und Stresstests, die Engpässe vor dem Launch aufdecken."
+          },
+          {
+            "title": "Sicherheitstests",
+            "text": "Schwachstellenscans und Prüfungen anhand der OWASP Top 10."
+          },
+          {
+            "title": "Barrierefreiheitstests",
+            "text": "Audits zu Tastaturbedienung, Screenreadern und Farbkontrast."
+          }
+        ],
+        "outcomes": [
+          "Weniger Störungen im Produktivbetrieb",
+          "Schnellere Releases mit gutem Gewissen",
+          "Messbare Testabdeckung",
+          "Ein besseres Erlebnis für alle Nutzer"
+        ],
+        "faq": [
+          {
+            "q": "Können Sie Software testen, die ein anderes Team entwickelt hat?",
+            "a": "Ja. Wir bieten unabhängige QA für Anwendungen, die intern oder von anderen Dienstleistern entwickelt wurden."
+          },
+          {
+            "q": "Welche Automatisierungstools verwenden Sie?",
+            "a": "Je nach Plattform Playwright, Cypress, Selenium, Appium, Postman und k6."
+          },
+          {
+            "q": "Erhalten wir Testberichte?",
+            "a": "Ja. Jeder Testzyklus liefert übersichtliche Berichte mit Fehlern, Schweregrad, Schritten zur Reproduktion und Testabdeckung."
+          }
+        ]
+      },
+      {
+        "slug": "software-modernization",
+        "icon": "refresh",
+        "name": "Modernisierung & Support",
+        "short": "Altsysteme modernisieren, bestehende Codebasen übernehmen und geschäftskritische Software zuverlässig am Laufen halten.",
+        "metaTitle": "Legacy-Modernisierung & Softwarewartung | Seaneb.Net",
+        "metaDescription": "Modernisierung von Legacy-Anwendungen, Code-Übernahme, Refactoring, Cloud-Re-Platforming sowie Softwarewartung und Support mit klaren Service-Levels.",
+        "intro": "Viele Unternehmen laufen noch auf alter Software, doch jede Änderung wird schwieriger und riskanter. Wir modernisieren Schritt für Schritt und betreuen Live-Systeme, damit dabei nichts kaputtgeht.",
+        "offerings": [
+          {
+            "title": "Code-Audit & Übernahme",
+            "text": "Codequalität, Sicherheit und Risiken bewerten und die Verantwortung dann sicher übernehmen."
+          },
+          {
+            "title": "Refactoring",
+            "text": "Struktur und Testabdeckung verbessern, ohne das Verhalten zu verändern."
+          },
+          {
+            "title": "Re-Platforming",
+            "text": "Umstieg von veralteten Frameworks oder Servern auf moderne, unterstützte Technologie-Stacks."
+          },
+          {
+            "title": "Datenbankmodernisierung",
+            "text": "Datenbanken aktualisieren, optimieren und ohne Datenverlust migrieren."
+          },
+          {
+            "title": "Wartung & Support",
+            "text": "Fehlerbehebungen, Sicherheitspatches, Abhängigkeitsupdates und kleinere Erweiterungen."
+          },
+          {
+            "title": "Performance-Optimierung",
+            "text": "Langsame Seiten, Abfragen und Prozesse aufspüren und beschleunigen."
+          }
+        ],
+        "outcomes": [
+          "Geringeres technisches Risiko",
+          "Niedrigere Wartungskosten",
+          "Systeme auf unterstützter Technologie",
+          "Ein Partner, der da ist, wenn es darauf ankommt"
+        ],
+        "faq": [
+          {
+            "q": "Können Sie an Software arbeiten, die jemand anderes geschrieben hat?",
+            "a": "Ja. Wir beginnen mit einem Code-Audit, dokumentieren unsere Ergebnisse und stabilisieren das System, bevor wir neue Funktionen ergänzen."
+          },
+          {
+            "q": "Müssen wir alles neu schreiben?",
+            "a": "Selten. In der Regel modernisieren wir schrittweise und ersetzen zuerst die riskantesten Teile, während das System weiterläuft."
+          },
+          {
+            "q": "Was umfasst ein Supportplan?",
+            "a": "Monitoring, Fehlerbehebungen, Sicherheitsupdates und ein monatliches Kontingent an Stunden für Verbesserungen — mit vereinbarten Reaktionszeiten."
+          }
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "metaTitle": "Branchen – Individualsoftware nach Sektor | Seaneb.Net",
+    "metaDescription": "Individualsoftware für Gesundheitswesen, Fintech, Handel, E-Commerce, Bildung, Logistik, Fertigung, Immobilien und Reisen – branchenkundig von Seaneb.Net.",
+    "eyebrow": "Branchen",
+    "title": "Individualsoftware für Ihre Branche",
+    "lead": "Jede Branche hat eigene Regeln, Nutzer und Daten. Wir bringen bewährte Lösungsmuster mit und passen sie an Ihr Unternehmen an.",
+    "examples": "Typische Lösungen",
+    "items": [
+      {
+        "icon": "health",
+        "name": "Gesundheitswesen",
+        "text": "Sichere, datenschutzorientierte Software für Praxen, Labore und Health-Start-ups.",
+        "examples": [
+          "Patientenportale & Telemedizin",
+          "Termin- & Praxisverwaltung",
+          "Labor- und Diagnostik-Workflows"
+        ]
+      },
+      {
+        "icon": "bank",
+        "name": "Fintech & Finanzdienstleistungen",
+        "text": "Zuverlässige, revisionssichere Systeme für Kreditgeber, Versicherer und Zahlungsdienstleister.",
+        "examples": [
+          "Kreditvergabe & KYC",
+          "Zahlungs- & Wallet-Integrationen",
+          "Risiko- und Compliance-Dashboards"
+        ]
+      },
+      {
+        "icon": "cart",
+        "name": "Handel & E-Commerce",
+        "text": "Commerce-Plattformen, die Online- und Filialverkauf miteinander verbinden.",
+        "examples": [
+          "Individuelle Onlineshops & Marktplätze",
+          "Bestands- & Auftragsverwaltung",
+          "Kundenbindung und Personalisierung"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "Bildung & E-Learning",
+        "text": "Lernplattformen für Schulen, Hochschulen und Weiterbildungsanbieter.",
+        "examples": [
+          "Lernmanagementsysteme",
+          "Online-Prüfungen",
+          "Studierenden- & Gebührenverwaltung"
+        ]
+      },
+      {
+        "icon": "truck",
+        "name": "Logistik & Supply Chain",
+        "text": "Transparenz und Automatisierung vom Lager bis an die Haustür.",
+        "examples": [
+          "Flotten- & Sendungsverfolgung",
+          "Lagerverwaltung",
+          "Tourenplanung"
+        ]
+      },
+      {
+        "icon": "factory",
+        "name": "Fertigung",
+        "text": "Digitale Werkzeuge, die die Fertigungshalle mit dem Management verbinden.",
+        "examples": [
+          "Produktionsplanung",
+          "Apps für die Qualitätsprüfung",
+          "IoT- & Maschinen-Dashboards"
+        ]
+      },
+      {
+        "icon": "home",
+        "name": "Immobilien & Bauwesen",
+        "text": "Software für Bauträger, Makler und Projektteams.",
+        "examples": [
+          "Immobilienportale & CRM",
+          "Projekt- & Baustellenmanagement",
+          "Apps für Mieter und Facility Management"
+        ]
+      },
+      {
+        "icon": "plane",
+        "name": "Reisen & Gastgewerbe",
+        "text": "Buchungs- und Gästeerlebnisse, die kanalübergreifend funktionieren.",
+        "examples": [
+          "Buchungsmaschinen",
+          "Hotel- & Restaurantmanagement",
+          "Mobile Apps für Gäste"
+        ]
+      }
+    ]
+  },
+  "technologies": {
+    "metaTitle": "Technologien & Tech-Stack | Seaneb.Net",
+    "metaDescription": "Unser Stack: React, Next.js, Astro, Node.js, Python, .NET, Java, Flutter, Swift, Kotlin, AWS, Azure, Google Cloud, Kubernetes, PostgreSQL und moderne KI-Tools.",
+    "eyebrow": "Technologien",
+    "title": "Unser Technologie-Stack",
+    "lead": "Wir sind technologieoffen, haben aber eine klare Meinung: Wir empfehlen ausgereifte, gut unterstützte Tools, für die Ihr künftiges Team leicht Fachkräfte findet.",
+    "groups": [
+      {
+        "key": "frontend",
+        "name": "Frontend"
+      },
+      {
+        "key": "backend",
+        "name": "Backend"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobile"
+      },
+      {
+        "key": "cloud",
+        "name": "Cloud & DevOps"
+      },
+      {
+        "key": "data",
+        "name": "Daten & KI"
+      },
+      {
+        "key": "db",
+        "name": "Datenbanken"
+      },
+      {
+        "key": "qa",
+        "name": "Testing"
+      },
+      {
+        "key": "cms",
+        "name": "CMS & Commerce"
+      }
+    ],
+    "principlesTitle": "Wie wir Technologien auswählen",
+    "principles": [
+      {
+        "title": "Zweckmäßig",
+        "text": "Der einfachste Stack, der Ihre Anforderungen an Performance, Sicherheit und Skalierung erfüllt."
+      },
+      {
+        "title": "Langfristiger Support",
+        "text": "Ausgereifte, aktiv gepflegte Open-Source- und Cloud-Dienste."
+      },
+      {
+        "title": "Leicht zu besetzen",
+        "text": "Verbreitete Technologien, damit Sie nie von einem einzigen Anbieter abhängig sind."
+      }
+    ]
+  },
+  "hire": {
+    "metaTitle": "Dedizierte Softwareentwickler aus Indien | Seaneb.Net",
+    "metaDescription": "Dedizierte Entwickler und Teams: Experten für React, Node.js, Python, .NET, Java, Flutter, DevOps, QA und UI/UX. Flexible Modelle mit vollen Rechten am Code.",
+    "eyebrow": "Entwickler buchen",
+    "title": "Dedizierte Entwickler und Teams buchen",
+    "lead": "Verstärken Sie Ihr Team mit erfahrenen Engineers, die in Ihren Tools, Ihren Sprints und zu überlappenden Arbeitszeiten arbeiten — gesteuert von Seaneb.Net.",
+    "rolesTitle": "Entwickler, die Sie buchen können",
+    "roles": [
+      {
+        "name": "Frontend-Entwickler",
+        "stack": "React, Next.js, Vue, Angular, Astro"
+      },
+      {
+        "name": "Backend-Entwickler",
+        "stack": "Node.js, Python, .NET, Java, PHP"
+      },
+      {
+        "name": "Full-Stack-Entwickler",
+        "stack": "TypeScript, React und Node.js"
+      },
+      {
+        "name": "Mobile-Entwickler",
+        "stack": "Flutter, React Native, Swift, Kotlin"
+      },
+      {
+        "name": "KI- & Data-Engineers",
+        "stack": "Python, LLM-APIs, RAG, ML-Pipelines"
+      },
+      {
+        "name": "DevOps-Engineers",
+        "stack": "AWS, Azure, GCP, Docker, Kubernetes, Terraform"
+      },
+      {
+        "name": "QA-Engineers",
+        "stack": "Playwright, Cypress, Appium, k6"
+      },
+      {
+        "name": "UI/UX-Designer",
+        "stack": "Figma, Prototyping, Designsysteme"
+      }
+    ],
+    "modelsTitle": "Zusammenarbeitsmodelle",
+    "models": [
+      {
+        "name": "Festpreis",
+        "best": "Ideal bei klar definiertem Umfang",
+        "text": "Vereinbarter Umfang, Zeitplan und Preis. Ideal für MVPs, Discovery-Phasen und klar spezifizierte Projekte.",
+        "points": [
+          "Planbares Budget",
+          "Zahlungen nach Meilensteinen",
+          "Transparente Abwicklung von Änderungswünschen"
+        ]
+      },
+      {
+        "name": "Dediziertes Team",
+        "best": "Ideal für langfristige Produkte",
+        "text": "Ein Vollzeit-Team, das ausschließlich an Ihrem Produkt arbeitet und mit Ihrer Roadmap wächst.",
+        "points": [
+          "Monatssatz pro Engineer",
+          "Direkte Kommunikation mit dem Team",
+          "Mit Vorlauf vergrößern oder verkleinern"
+        ]
+      },
+      {
+        "name": "Nach Aufwand",
+        "best": "Ideal bei sich ändernden Anforderungen",
+        "text": "Sie zahlen die tatsächlich geleisteten Stunden und können Prioritäten jederzeit flexibel ändern.",
+        "points": [
+          "Detaillierte Stundennachweise",
+          "Schneller Start",
+          "Ideal für Support und iterative Weiterentwicklung"
+        ]
+      }
+    ],
+    "stepsTitle": "So funktioniert die Zusammenarbeit",
+    "steps": [
+      {
+        "title": "Bedarf schildern",
+        "text": "Nennen Sie uns die benötigten Skills, das Senioritätslevel und die Dauer."
+      },
+      {
+        "title": "Engineers kennenlernen",
+        "text": "Führen Sie Gespräche mit vorausgewählten Entwicklern und prüfen Sie, ob sie passen."
+      },
+      {
+        "title": "Mit einem Test-Sprint starten",
+        "text": "Beginnen Sie mit einer kurzen Testphase, um sicherzustellen, dass die Zusammenarbeit funktioniert."
+      },
+      {
+        "title": "Mit Zuversicht skalieren",
+        "text": "Ergänzen Sie Personen oder Skills, während Ihre Roadmap wächst."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Über Seaneb.Net – ein Unternehmen von Seaneb Technologies",
+    "metaDescription": "Seaneb.Net ist der Bereich für individuelle Softwareentwicklung der Seaneb Technologies Pvt Ltd aus Anand, Gujarat, Indien – Software für Kunden weltweit.",
+    "eyebrow": "Über uns",
+    "title": "Individualsoftware vom Team hinter Seaneb",
+    "lead": "Seaneb.Net ist der Bereich für individuelle Softwareentwicklung der Seaneb Technologies Pvt Ltd, eines Technologieunternehmens mit Sitz in Anand, Gujarat, Indien.",
+    "storyTitle": "Wer wir sind",
+    "story": [
+      "Seaneb Technologies entwickelt digitale Produkte, die von lokalen Unternehmen und Gemeinschaften genutzt werden. Seaneb.Net bringt dasselbe Engineering-Team, dieselben Prozesse und dieselben Standards in Kundenprojekte ein.",
+      "Wir helfen Start-ups, kleinen und mittleren Unternehmen sowie Konzernen, Ideen und manuelle Prozesse in zuverlässige Software zu verwandeln — und betreuen sie auch nach dem Launch weiter.",
+      "Von Indien aus arbeiten wir mit Kunden in Europa, im Nahen Osten und darüber hinaus. Dabei verbinden wir starkes Engineering mit den überlappenden Arbeitszeiten und der Kommunikation, die eine enge Zusammenarbeit erfordert."
+    ],
+    "valuesTitle": "Wofür wir stehen",
+    "values": [
+      {
+        "title": "Ehrlichkeit statt Hype",
+        "text": "Wir sagen Ihnen, was funktioniert, was nicht und was es wirklich kostet."
+      },
+      {
+        "title": "Verantwortung",
+        "text": "Wir übernehmen Verantwortung für Ergebnisse, nicht nur für Aufgaben."
+      },
+      {
+        "title": "Handwerk",
+        "text": "Sauberer Code, gute Tests und klare Dokumentation gehören selbstverständlich dazu."
+      },
+      {
+        "title": "Datenschutz und Sicherheit",
+        "text": "Wir behandeln Ihre Daten und die Ihrer Nutzer, als wären es unsere eigenen."
+      }
+    ],
+    "factsTitle": "Unternehmensdaten",
+    "facts": [
+      {
+        "label": "Rechtsträger",
+        "value": "Seaneb Technologies Pvt Ltd"
+      },
+      {
+        "label": "Geschäftsbereich",
+        "value": "Seaneb.Net — individuelle Softwareentwicklung"
+      },
+      {
+        "label": "Hauptsitz",
+        "value": "Anand, Gujarat, Indien"
+      },
+      {
+        "label": "Anerkennung",
+        "value": "Vom DPIIT anerkanntes Start-up (DIPP30161)"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Kontakt – Starten Sie Ihr Softwareprojekt | Seaneb.Net",
+    "metaDescription": "Kontaktieren Sie Seaneb.Net zu Individualsoftware, Web- oder App-Entwicklung. Schreiben Sie an hello@seaneb.net oder besuchen Sie uns in Anand, Gujarat, Indien.",
+    "eyebrow": "Kontakt",
+    "title": "Sprechen wir über Ihr Projekt",
+    "lead": "Schicken Sie uns eine kurze Beschreibung dessen, was Sie entwickeln möchten. Wir lesen jede Nachricht und antworten persönlich.",
+    "emailTitle": "E-Mail",
+    "emailText": "Der schnellste Weg zu unserem Team.",
+    "addressTitle": "Büro",
+    "addressLines": [
+      "F8 Madhav Arcade",
+      "Jol, Anand",
+      "Gujarat, Indien"
+    ],
+    "mapLink": "In Google Maps öffnen",
+    "socialTitle": "Social Media",
+    "briefTitle": "Was Ihre E-Mail enthalten sollte",
+    "brief": [
+      "Ein paar Zeilen zu Ihrem Unternehmen und Ihren Nutzern",
+      "Das Problem, das Sie lösen, oder die Idee, die Sie umsetzen möchten",
+      "Vorhandene Systeme, Designs oder Unterlagen",
+      "Ihr gewünschter Zeitrahmen und Budgetrahmen",
+      "Ob Sie vor dem Austausch von Details eine Geheimhaltungsvereinbarung (NDA) benötigen"
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Datenschutzerklärung | Seaneb.Net",
+    "metaDescription": "Wie Seaneb.Net und Seaneb Technologies Pvt Ltd personenbezogene Daten auf dieser Website verarbeiten.",
+    "title": "Datenschutzerklärung",
+    "updated": "Stand: 5. Dezember 2026",
+    "sections": [
+      {
+        "h": "Wer wir sind",
+        "p": "Diese Website wird von der Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, Indien, für ihren Bereich für individuelle Softwareentwicklung Seaneb.Net betrieben."
+      },
+      {
+        "h": "Welche Daten wir erheben",
+        "p": "Diese Website verwendet keine Formulare, Benutzerkonten, Werbung oder Analyse-Cookies. Wenn Sie uns eine E-Mail senden, erhalten wir Ihre E-Mail-Adresse und alle Informationen, die Sie uns in Ihrer Nachricht mitteilen."
+      },
+      {
+        "h": "Wie wir Ihre Daten verwenden",
+        "p": "Wir verwenden die von Ihnen übermittelten Informationen ausschließlich, um Ihnen zu antworten und die angefragten Leistungen zu besprechen oder zu erbringen. Wir verkaufen Ihre personenbezogenen Daten nicht."
+      },
+      {
+        "h": "Hosting",
+        "p": "Die Website ist eine statische Website, die auf GitHub Pages gehostet wird. Der Hosting-Anbieter kann zur Gewährleistung von Sicherheit und Zuverlässigkeit technische Daten wie IP-Adressen in Serverprotokollen verarbeiten."
+      },
+      {
+        "h": "Ihre Rechte",
+        "p": "Sie können im Rahmen der geltenden Gesetze, etwa des indischen Digital Personal Data Protection Act und der EU-DSGVO, Auskunft über die bei uns gespeicherten personenbezogenen Daten sowie deren Berichtigung oder Löschung verlangen. Schreiben Sie dazu an hello@seaneb.net."
+      },
+      {
+        "h": "Änderungen",
+        "p": "Wir können diese Datenschutzerklärung aktualisieren. Das Datum oben zeigt, wann sie zuletzt geändert wurde."
+      }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Nutzungsbedingungen | Seaneb.Net",
+    "metaDescription": "Nutzungsbedingungen der Website Seaneb.Net, betrieben von Seaneb Technologies Pvt Ltd, Anand, Indien: zulässige Nutzung, geistiges Eigentum und Haftung.",
+    "title": "Nutzungsbedingungen",
+    "updated": "Stand: 5. Dezember 2026",
+    "sections": [
+      {
+        "h": "Nutzung dieser Website",
+        "p": "Diese Website bietet allgemeine Informationen über die Leistungen von Seaneb.Net, einem Geschäftsbereich der Seaneb Technologies Pvt Ltd. Sie dürfen sie ausschließlich für rechtmäßige Zwecke nutzen."
+      },
+      {
+        "h": "Kein Angebot und kein Vertrag",
+        "p": "Die Inhalte dieser Website dienen ausschließlich der Information und stellen weder ein Angebot noch einen Vertrag dar. Leistungen werden nur auf Grundlage einer gesonderten schriftlichen Vereinbarung erbracht."
+      },
+      {
+        "h": "Geistiges Eigentum",
+        "p": "Der Name Seaneb, die Logos und die Inhalte dieser Website gehören der Seaneb Technologies Pvt Ltd, sofern nicht anders angegeben. Namen und Marken Dritter gehören ihren jeweiligen Inhabern."
+      },
+      {
+        "h": "Externe Links",
+        "p": "Links zu anderen Websites werden der Einfachheit halber bereitgestellt. Für deren Inhalte und Datenschutzpraktiken sind wir nicht verantwortlich."
+      },
+      {
+        "h": "Haftung",
+        "p": "Wir bemühen uns, diese Website korrekt und verfügbar zu halten, übernehmen dafür jedoch keine Gewährleistung. Soweit gesetzlich zulässig, haften wir nicht für Schäden, die aus ihrer Nutzung entstehen."
+      },
+      {
+        "h": "Anwendbares Recht",
+        "p": "Für diese Bedingungen gilt das Recht Indiens; zuständig sind die Gerichte in Gujarat."
+      }
+    ]
+  }
+}

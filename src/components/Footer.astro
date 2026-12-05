@@ -1,0 +1,83 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { t, url, ROUTES, serviceRoute, SOCIALS, EMAIL, DPIIT_URL, PARENT_URL, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const ui = d.ui;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer on-dark">
+  <div class="spectrum-rule" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href={url(lang)} class="brand-link" aria-label={`Seaneb.Net — ${ui.home}`}><Logo /></a>
+        <p class="footer-tag">{ui.footerTag}</p>
+        <p class="footer-contact">
+          <a href={`mailto:${EMAIL}`}><Icon name="mail" size={16} />{EMAIL}</a>
+          <span><Icon name="pin" size={16} /><span dir="ltr">F8 Madhav Arcade, Jol, Anand, Gujarat, India</span></span>
+        </p>
+        <ul class="socials" aria-label={ui.followUs}>
+          {SOCIALS.map((s) => (
+            <li><a href={s.url} target="_blank" rel="noopener noreferrer me" class="social"><Icon name={s.key} size={20} /><span class="sr-only">{s.label} ({ui.opensNewTab})</span></a></li>
+          ))}
+        </ul>
+      </div>
+      <nav class="footer-col" aria-label={ui.services}>
+        <h2 class="footer-title">{ui.services}</h2>
+        <ul>
+          {d.services.items.map((s) => <li><a href={url(lang, serviceRoute(s.slug))}>{s.name}</a></li>)}
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label={ui.company}>
+        <h2 class="footer-title">{ui.company}</h2>
+        <ul>
+          <li><a href={url(lang, ROUTES.about)}>{ui.about}</a></li>
+          <li><a href={url(lang, ROUTES.industries)}>{ui.industries}</a></li>
+          <li><a href={url(lang, ROUTES.technologies)}>{ui.technologies}</a></li>
+          <li><a href={url(lang, ROUTES.hire)}>{ui.hire}</a></li>
+          <li><a href={url(lang, ROUTES.contact)}>{ui.contact}</a></li>
+          <li><a href={PARENT_URL} rel="noopener">{ui.footerParent}</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label={ui.legal}>
+        <h2 class="footer-title">{ui.legal}</h2>
+        <ul>
+          <li><a href={url(lang, ROUTES.privacy)}>{ui.privacy}</a></li>
+          <li><a href={url(lang, ROUTES.terms)}>{ui.terms}</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>{ui.footerRights.replace('{year}', String(year))} <span class="nowrap">CIN: U72200GJ2018PTC103976</span></p>
+      <p>{ui.footerDpiit} <a href={DPIIT_URL} target="_blank" rel="noopener noreferrer">{ui.footerDpiitLink}<span class="sr-only"> ({ui.opensNewTab})</span></a></p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--dark); color: var(--on-dark-muted); }
+  .footer-top { grid-template-columns: 1.6fr 1.2fr 1fr 1fr; gap: 48px; padding: clamp(44px, 5vw, 64px) 0 40px; display: grid; }
+  .brand-link { border-radius: 8px; align-items: center; min-height: 44px; display: inline-flex; }
+  .footer-tag { max-width: 40ch; font-size: var(--fs-sm); margin-top: 16px; }
+  .footer-contact { display: grid; gap: 8px; margin-top: 18px; font-size: var(--fs-sm); }
+  .footer-contact a, .footer-contact > span { display: inline-flex; align-items: center; gap: 8px; }
+  .footer-contact a { color: #fff; font-weight: 600; }
+  .footer-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .socials { flex-wrap: wrap; gap: 8px; margin-top: 24px; display: flex; }
+  .social { color: #fff; border: 1px solid #ffffff2e; border-radius: 999px; place-items: center; width: 44px; height: 44px; display: grid; }
+  .social:hover { background: #ffffff1a; border-color: #ffffff80; }
+  .footer-title { font-size: var(--fs-xs); letter-spacing: .12em; text-transform: uppercase; color: #fff; margin-bottom: 16px; font-weight: 700; }
+  :lang(ar) .footer-title { letter-spacing: 0; }
+  .footer-col ul { gap: 2px; display: grid; }
+  .footer-col a { min-height: 36px; font-size: var(--fs-sm); color: var(--on-dark-muted); align-items: center; display: inline-flex; }
+  .footer-col a:hover { color: #fff; text-underline-offset: 4px; text-decoration: underline; }
+  .footer-bottom { font-size: var(--fs-xs); border-top: 1px solid #ffffff1f; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 24px 0 32px; display: flex; }
+  .footer-bottom a { color: inherit; text-underline-offset: 3px; text-decoration: underline; }
+  .footer-bottom a:hover { color: #fff; }
+  .nowrap { white-space: nowrap; }
+  @media (max-width: 960px) { .footer-top { grid-template-columns: repeat(3, 1fr); } .footer-brand { grid-column: 1 / -1; } }
+  @media (max-width: 600px) { .footer-top { grid-template-columns: 1fr 1fr; gap: 36px 24px; } .footer-col:first-of-type { grid-column: 1 / -1; } }
+</style>

@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import { t, url, ROUTES, type Lang } from '../lib/i18n';
+import { breadcrumbLd } from '../lib/schema';
+interface Props { lang: Lang; kind: 'privacy' | 'terms' }
+const { lang, kind } = Astro.props;
+const d = t(lang);
+const p = d[kind];
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: p.title }];
+---
+<Layout lang={lang} route={ROUTES[kind]} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
+  <PageIntro title={p.title} lead={p.updated} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <section>
+    <div class="container prose">
+      {p.sections.map((s) => <><h2>{s.h}</h2><p>{s.p}</p></>)}
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,22 @@
+---
+// Seaneb wordmark (from seaneb.org) + ".net" suffix, drawn in currentColor so it
+// adapts to light, dark and the dark footer.
+import paths from '../lib/logo-paths.json';
+interface Props { width?: number }
+const { width = 150 } = Astro.props;
+const h = Math.round((width / 200) * 40);
+---
+<span class="logo" dir="ltr">
+  <svg width={width} height={h} viewBox="0 0 200 40" role="img" aria-label="Seaneb" fill="currentColor">
+    <path d={paths[0]} />
+    <path d={paths[1]} fill-rule="evenodd" clip-rule="evenodd" />
+  </svg>
+  <span class="logo-net" aria-label=".Net">.net</span>
+</span>
+<style>
+  .logo { display: inline-flex; align-items: baseline; gap: 1px; line-height: 1; color: light-dark(#808080, #e8eaf2); }
+  .logo svg { align-self: center; height: auto; }
+  .logo-net { font-weight: 800; font-size: 1.32rem; letter-spacing: -.02em; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; transform: translateY(1px); font-family: 'Noto Sans Variable', system-ui, sans-serif; }
+  :global(.on-dark) .logo { color: #fff; }
+  @media (forced-colors: active) { .logo-net { color: CanvasText; background: none; } }
+</style>

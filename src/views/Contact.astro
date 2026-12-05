@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import Icon from '../components/Icon.astro';
+import { t, url, ROUTES, EMAIL, MAP_URL, SOCIALS, type Lang } from '../lib/i18n';
+import { breadcrumbLd } from '../lib/schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const p = d.contact;
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.contact }];
+const contactLd = { '@type': 'ContactPage', name: p.title, url: new URL(url(lang, ROUTES.contact), 'https://www.seaneb.net').href, about: { '@id': 'https://www.seaneb.net/#organization' } };
+---
+<Layout lang={lang} route={ROUTES.contact} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs), contactLd]}>
+  <PageIntro eyebrow={p.eyebrow} title={p.title} lead={p.lead} crumbs={crumbs} label={d.ui.breadcrumb} />
+  <section>
+    <div class="container contact-grid">
+      <div class="grid">
+        <div class="card">
+          <span class="icon-tile"><Icon name="mail" size={24} /></span>
+          <h2 class="h3">{p.emailTitle}</h2>
+          <p>{p.emailText}</p>
+          <a href={`mailto:${EMAIL}`} class="btn btn-primary email-btn"><span dir="ltr">{EMAIL}</span><Icon name="arrow" size={18} class="flip" /></a>
+        </div>
+        <div class="card">
+          <span class="icon-tile"><Icon name="pin" size={24} /></span>
+          <h2 class="h3">{p.addressTitle}</h2>
+          <address>
+            <strong>Seaneb Technologies Pvt Ltd</strong><br />
+            {p.addressLines.map((l, i) => <>{l}{i < p.addressLines.length - 1 && <br />}</>)}
+          </address>
+          <a href={MAP_URL} target="_blank" rel="noopener noreferrer" class="link-arrow">{p.mapLink}<Icon name="external" size={16} /><span class="sr-only"> ({d.ui.opensNewTab})</span></a>
+        </div>
+        <div class="card">
+          <h2 class="h3">{p.socialTitle}</h2>
+          <ul class="social-list">
+            {SOCIALS.map((s) => <li><a href={s.url} target="_blank" rel="noopener noreferrer me"><Icon name={s.key} size={20} />{s.label}<span class="sr-only"> ({d.ui.opensNewTab})</span></a></li>)}
+          </ul>
+        </div>
+      </div>
+      <aside class="card brief" aria-labelledby="brief-title">
+        <h2 id="brief-title" class="h3">{p.briefTitle}</h2>
+        <ul class="check-list">{p.brief.map((b) => <li><Icon name="tickCircle" size={20} />{b}</li>)}</ul>
+        <a href={`mailto:${EMAIL}`} class="btn btn-secondary">{d.ui.getQuote}</a>
+      </aside>
+    </div>
+  </section>
+</Layout>
+<style>
+  .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 2.4vw, 28px); align-items: start; }
+  .h3 { font-size: var(--fs-h3); }
+  address { font-style: normal; color: var(--ink); line-height: 1.7; }
+  .email-btn { align-self: flex-start; margin-top: 4px; }
+  .social-list { display: flex; flex-wrap: wrap; gap: 10px; }
+  .social-list a { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; color: var(--ink); font-weight: 600; font-size: var(--fs-sm); background: var(--surface); }
+  .social-list a:hover { border-color: var(--brand); color: var(--brand); }
+  .brief { position: sticky; top: calc(var(--header-height) + 24px); }
+  .brief .check-list { margin: 8px 0 12px; }
+  .brief .btn { align-self: flex-start; }
+  @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } .brief { position: static; } }
+</style>

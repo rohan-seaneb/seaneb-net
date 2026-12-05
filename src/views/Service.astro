@@ -1,0 +1,60 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import ServiceCards from '../components/ServiceCards.astro';
+import FAQ from '../components/FAQ.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import Icon from '../components/Icon.astro';
+import { t, url, ROUTES, serviceRoute, LOCALES, type Lang } from '../lib/i18n';
+import { breadcrumbLd, faqLd, serviceLd } from '../lib/schema';
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+const d = t(lang);
+const s = d.services.items.find((x) => x.slug === slug)!;
+const route = serviceRoute(slug);
+const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: d.ui.services, href: url(lang, ROUTES.services) }, { name: s.name }];
+---
+<Layout lang={lang} route={route} title={s.metaTitle} description={s.metaDescription}
+  jsonld={[breadcrumbLd(crumbs), serviceLd(s.name, s.metaDescription, url(lang, route), LOCALES[lang].hreflang), faqLd(s.faq)]}>
+  <PageIntro eyebrow={d.ui.services} title={s.name} lead={s.intro} crumbs={crumbs} label={d.ui.breadcrumb}>
+    <div class="actions">
+      <a href={url(lang, ROUTES.contact)} class="btn btn-primary">{d.ui.getQuote}<Icon name="arrow" size={18} class="flip" /></a>
+      <a href={url(lang, ROUTES.hire)} class="btn btn-secondary">{d.ui.hire}</a>
+    </div>
+  </PageIntro>
+
+  <section aria-labelledby="offer-title">
+    <div class="container">
+      <div class="section-head"><h2 id="offer-title">{d.services.offeringsTitle}</h2></div>
+      <ul class="grid grid-3">
+        {s.offerings.map((o) => (
+          <li class="card"><span class="icon-tile"><Icon name={s.icon} size={24} /></span><h3>{o.title}</h3><p>{o.text}</p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="out-title">
+    <div class="container out-grid">
+      <div class="section-head"><h2 id="out-title">{d.services.outcomesTitle}</h2></div>
+      <ul class="check-list outcomes">{s.outcomes.map((o) => <li><Icon name="tickCircle" size={22} />{o}</li>)}</ul>
+    </div>
+  </section>
+
+  <FAQ items={s.faq} title={d.ui.faqTitle} />
+
+  <section class="section-alt" aria-labelledby="rel-title">
+    <div class="container">
+      <div class="section-head"><h2 id="rel-title">{d.services.relatedTitle}</h2></div>
+      <ServiceCards lang={lang} exclude={slug} limit={3} />
+    </div>
+  </section>
+  <FinalCTA lang={lang} />
+</Layout>
+<style>
+  .out-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+  .out-grid .section-head { margin-bottom: 0; }
+  .outcomes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+  .outcomes li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; font-weight: 600; color: var(--ink); }
+  @media (max-width: 860px) { .out-grid { grid-template-columns: 1fr; } }
+</style>

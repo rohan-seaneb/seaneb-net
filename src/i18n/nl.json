@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Seaneb.Net",
+    "defaultTitle": "Seaneb.Net — Softwareontwikkeling op maat",
+    "defaultDescription": "Maatwerk software, web- en mobiele apps, AI en cloudplatforms voor bedrijven wereldwijd. Seaneb.Net is een divisie van Seaneb Technologies Pvt Ltd, India."
+  },
+  "ui": {
+    "skip": "Naar de inhoud",
+    "home": "Home",
+    "services": "Diensten",
+    "allServices": "Alle diensten",
+    "industries": "Sectoren",
+    "technologies": "Technologieën",
+    "hire": "Developers inhuren",
+    "company": "Bedrijf",
+    "about": "Over ons",
+    "contact": "Contact",
+    "privacy": "Privacybeleid",
+    "terms": "Gebruiksvoorwaarden",
+    "legal": "Juridisch",
+    "getQuote": "Bespreek uw project",
+    "learnMore": "Meer informatie",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "language": "Taal",
+    "theme": "Kleurthema",
+    "themeSystem": "Systeem",
+    "themeLight": "Licht",
+    "themeDark": "Donker",
+    "breadcrumb": "Kruimelpad",
+    "followUs": "Volg Seaneb.Net",
+    "opensNewTab": "opent in een nieuw tabblad",
+    "servicesKicker": "Wat we bouwen",
+    "servicesMenuFoot": "Weet u niet waar u moet beginnen?",
+    "companyKicker": "Seaneb.Net",
+    "menuAboutDesc": "Wie we zijn en hoe we werken",
+    "menuIndustriesDesc": "Sectoren waarvoor we software bouwen",
+    "menuTechDesc": "Talen, frameworks en cloud",
+    "menuHireDesc": "Toegewijde engineers en teams",
+    "menuContactDesc": "Mail ons of bezoek ons kantoor in Anand",
+    "partOf": "Onderdeel van Seaneb Technologies Pvt Ltd",
+    "footerTag": "Seaneb.Net is de divisie voor softwareontwikkeling op maat van Seaneb Technologies Pvt Ltd. Wij ontwerpen, bouwen en beheren software die past bij de manier waarop uw bedrijf werkt.",
+    "footerRights": "© {year} Seaneb Technologies Pvt Ltd. Alle rechten voorbehouden.",
+    "footerDpiit": "Seaneb Technologies is erkend door DPIIT, de overheid van India —",
+    "footerDpiitLink": "Certificaatnr. DIPP30161",
+    "footerParent": "Bezoek Seaneb Technologies",
+    "faqTitle": "Veelgestelde vragen",
+    "notFoundTitle": "Pagina niet gevonden",
+    "notFoundText": "De pagina die u zoekt bestaat niet of is verplaatst.",
+    "notFoundCta": "Terug naar home"
+  },
+  "home": {
+    "metaTitle": "Maatwerk software laten ontwikkelen | Seaneb.Net",
+    "metaDescription": "Seaneb.Net bouwt maatwerk software, webapplicaties, mobiele apps, AI- en cloudoplossingen. Engineers in India die uw project dragen, van idee tot lancering.",
+    "pill": "Softwareontwikkeling op maat",
+    "titleA": "Software gebouwd rond",
+    "titleB": "uw bedrijf.",
+    "lead": "Seaneb.Net ontwerpt, bouwt en onderhoudt maatwerk software — webplatforms, mobiele apps, AI-functies en cloudsystemen — voor bedrijven die standaardpakketten zijn ontgroeid.",
+    "ctaPrimary": "Bespreek uw project",
+    "ctaServices": "Bekijk onze diensten",
+    "proof1": "De broncode is 100% van u",
+    "proof2": "Vaste prijs of een toegewijd team",
+    "proof3": "Onderdeel van Seaneb Technologies Pvt Ltd",
+    "visualLabel": "Illustratie van een code-editor en een deploymentdashboard voor een maatwerk softwareproject.",
+    "float1": "Webapps",
+    "float1Sub": "Snel, toegankelijk, SEO-klaar",
+    "float2": "Mobiel",
+    "float2Sub": "iOS & Android",
+    "float3": "AI",
+    "float3Sub": "Assistenten & automatisering",
+    "float4": "Cloud",
+    "float4Sub": "Veilig & schaalbaar",
+    "deployLabel": "Productie-deploy",
+    "deployStatus": "Alle checks geslaagd",
+    "servicesEyebrow": "Diensten",
+    "servicesTitle": "Softwareontwikkeling op maat, van begin tot eind",
+    "servicesLead": "Van de eerste workshop tot jarenlange ondersteuning: één team is verantwoordelijk voor de volledige levenscyclus van uw product.",
+    "whyEyebrow": "Waarom Seaneb.Net",
+    "whyTitle": "Technische partners, geen orderuitvoerders",
+    "whyLead": "We werken als een verlengstuk van uw team: we stellen vroeg de lastige vragen, laten elke week voortgang zien en schrijven software die u nog lang na de lancering kunt onderhouden.",
+    "why": [
+      {
+        "title": "Business voorop",
+        "text": "Elke functie wordt gekoppeld aan een meetbaar doel — omzet, bespaarde uren of minder fouten — voordat er een regel code wordt geschreven."
+      },
+      {
+        "title": "Alles is van u",
+        "text": "Broncode, ontwerpen, documentatie en cloudaccounts zijn uw eigendom. Geen lock-in, geen verborgen licenties."
+      },
+      {
+        "title": "Security by design",
+        "text": "Toegang op basis van minimale rechten, versleutelde data, code reviews en scans van dependencies horen bij elk project, niet als extraatje."
+      },
+      {
+        "title": "Transparante oplevering",
+        "text": "Korte sprints, een live demo-omgeving en een gedeeld bord: u weet altijd wat klaar is en wat de volgende stap is."
+      },
+      {
+        "title": "Gebouwd voor de lange termijn",
+        "text": "Een heldere architectuur, geautomatiseerde tests en CI/CD-pipelines houden uw software snel aan te passen en goedkoop in gebruik."
+      },
+      {
+        "title": "Overlap in tijdzones",
+        "text": "Ons team in India plant overlappende werkuren met klanten in Europa, de Golfregio en daarbuiten voor realtime samenwerking."
+      }
+    ],
+    "processEyebrow": "Onze werkwijze",
+    "processTitle": "Een helder pad van idee naar productie",
+    "processLead": "Een beproefd proces in zes stappen beperkt risico's en houdt scope, budget en planning vanaf dag één inzichtelijk.",
+    "process": [
+      {
+        "title": "Verkennen",
+        "text": "Workshops om gebruikers, doelen, randvoorwaarden en succescriteria te begrijpen."
+      },
+      {
+        "title": "Plannen",
+        "text": "Scope, architectuur, schattingen en een releaseroadmap die u kunt goedkeuren."
+      },
+      {
+        "title": "Ontwerpen",
+        "text": "Wireframes, prototypes en een UI-systeem, getest met echte gebruikers."
+      },
+      {
+        "title": "Bouwen",
+        "text": "Agile sprints met wekelijkse demo's, code reviews en geautomatiseerde tests."
+      },
+      {
+        "title": "Lanceren",
+        "text": "Securitychecks, performance-tuning en een release zonder downtime."
+      },
+      {
+        "title": "Doorontwikkelen",
+        "text": "Monitoring, support en continue verbetering na de livegang."
+      }
+    ],
+    "industriesEyebrow": "Sectoren",
+    "industriesTitle": "Branchekennis die de oplevering versnelt",
+    "industriesLead": "We bouwen software voor gereguleerde, data-intensieve en klantgerichte bedrijven in uiteenlopende sectoren.",
+    "techEyebrow": "Technologieën",
+    "techTitle": "Moderne, beproefde technologiestacks",
+    "techLead": "We kiezen tools op onderhoudbaarheid op lange termijn, beschikbaarheid van ontwikkelaars en totale kosten — niet op hypes.",
+    "modelsEyebrow": "Samenwerkingsmodellen",
+    "modelsTitle": "Werk met ons samen op de manier die bij u past",
+    "modelsLead": "Begin klein met een discovery tegen vaste prijs, schaal op met een toegewijd team of werk flexibel op basis van nacalculatie.",
+    "faqEyebrow": "FAQ",
+    "faq": [
+      {
+        "q": "Wat is softwareontwikkeling op maat?",
+        "a": "Softwareontwikkeling op maat is het ontwerpen, bouwen en onderhouden van software die is gemaakt voor de specifieke gebruikers, werkprocessen en doelen van één organisatie, in plaats van een generiek standaardpakket aan te passen."
+      },
+      {
+        "q": "Wat kost maatwerk software?",
+        "a": "De kosten hangen af van scope, complexiteit, integraties en teamomvang. Na een korte discovery geven we een vaste prijs voor duidelijk afgebakend werk, of een maandtarief voor een toegewijd team. We beginnen altijd met de kleinste release die waarde oplevert."
+      },
+      {
+        "q": "Hoe lang duurt het om een applicatie te laten bouwen?",
+        "a": "Een gericht minimum viable product duurt doorgaans 8 tot 16 weken. Grotere platforms leveren we in fasen op, met bruikbare releases om de paar weken in plaats van één grote lancering."
+      },
+      {
+        "q": "Van wie is de broncode?",
+        "a": "Van u. Na volledige betaling worden alle intellectuele eigendomsrechten, broncode, ontwerpen en documentatie aan u overgedragen, en staat de code in repositories die u beheert."
+      },
+      {
+        "q": "Tekenen jullie een NDA?",
+        "a": "Ja. We tekenen graag een geheimhoudingsovereenkomst voordat u vertrouwelijke details over uw idee of bedrijf deelt."
+      },
+      {
+        "q": "Kunnen jullie samenwerken met ons bestaande team of systeem?",
+        "a": "Ja. We versterken regelmatig interne teams, nemen bestaande codebases over en moderniseren of integreren legacysystemen zonder dat uw bedrijf stil komt te liggen."
+      }
+    ],
+    "ctaTitle": "Een idee voor software? Laten we het waarmaken.",
+    "ctaLead": "Vertel ons wat u wilt bouwen. Een engineer — geen verkoper — reageert met vragen, opties en vervolgstappen.",
+    "ctaButton": "Mail naar hello@seaneb.net",
+    "ctaSecondary": "Developers inhuren"
+  },
+  "services": {
+    "metaTitle": "Diensten voor maatwerk software | Seaneb.Net",
+    "metaDescription": "Seaneb.Net: maatwerk software, web- en app-ontwikkeling, AI en machine learning, cloud en DevOps, UI/UX-design, bedrijfssoftware, QA en modernisering.",
+    "eyebrow": "Diensten",
+    "title": "Diensten voor softwareontwikkeling op maat",
+    "lead": "Kies één dienst of laat één team strategie, design, engineering, testen en support voor uw hele product verzorgen.",
+    "offeringsTitle": "Wat we leveren",
+    "outcomesTitle": "Wat het u oplevert",
+    "relatedTitle": "Gerelateerde diensten",
+    "items": [
+      {
+        "slug": "custom-software-development",
+        "icon": "code",
+        "name": "Softwareontwikkeling op maat",
+        "short": "Bedrijfsapplicaties op maat die werkprocessen automatiseren en aansluiten op hoe uw teams echt werken.",
+        "metaTitle": "Softwareontwikkeling op maat | Seaneb.Net",
+        "metaDescription": "Maatwerk software voor startups en enterprises: requirements, architectuur, ontwikkeling, testen en support. De code is van u. Vraag gratis advies aan.",
+        "intro": "Standaardsoftware dwingt uw bedrijf zich aan te passen. Wij bouwen software die zich aanpast aan uw bedrijf — van interne tools en klantportalen tot complete SaaS-producten.",
+        "offerings": [
+          {
+            "title": "Productdiscovery",
+            "text": "Gebruikersonderzoek, requirements en een geprioriteerde roadmap voordat de ontwikkeling start."
+          },
+          {
+            "title": "Softwarearchitectuur",
+            "text": "Schaalbare, veilige architecturen met microservices of een goed gestructureerde monoliet — wat het beste past."
+          },
+          {
+            "title": "SaaS-productontwikkeling",
+            "text": "Multi-tenant platforms met abonnementen, rollen, facturatie en analytics."
+          },
+          {
+            "title": "Interne tools & portalen",
+            "text": "Dashboards, backofficesystemen en klant- of partnerportalen."
+          },
+          {
+            "title": "Workflowautomatisering",
+            "text": "Vervang spreadsheets en handmatige stappen door betrouwbare, controleerbare processen."
+          },
+          {
+            "title": "Koppelingen met derden",
+            "text": "Koppel betaalproviders, ERP's, CRM's, kaarten, messaging en overheids-API's."
+          }
+        ],
+        "outcomes": [
+          "Software die precies aansluit op uw proces",
+          "Lagere operationele kosten door automatisering",
+          "Volledig eigendom van code en data",
+          "Een roadmap die meegroeit met uw bedrijf"
+        ],
+        "faq": [
+          {
+            "q": "Wanneer kies ik voor maatwerk software in plaats van een standaardpakket?",
+            "a": "Kies voor maatwerk wanneer uw proces een concurrentievoordeel is, wanneer licentiekosten met elke gebruiker stijgen, of wanneer u koppelingen en controle over data nodig hebt die standaardtools niet bieden."
+          },
+          {
+            "q": "Bouwen jullie MVP's voor startups?",
+            "a": "Ja. We helpen founders het kleinste waardevolle product te definiëren, bouwen het snel en ontwerpen het zo dat het na product-market fit kan opschalen."
+          },
+          {
+            "q": "Welke technologieën gebruiken jullie?",
+            "a": "Meestal TypeScript, React, Node.js, Python, .NET of Java op AWS, Azure of Google Cloud — gekozen op basis van uw team, budget en onderhoud op lange termijn."
+          }
+        ]
+      },
+      {
+        "slug": "web-application-development",
+        "icon": "globe",
+        "name": "Ontwikkeling van webapplicaties",
+        "short": "Snelle, veilige en SEO-vriendelijke webapps, portalen en progressive web apps die meeschalen met de vraag.",
+        "metaTitle": "Webapplicatie laten ontwikkelen | Seaneb.Net",
+        "metaDescription": "Webapplicaties op maat met React, Next.js, Astro, Node.js en Python. Snelle, toegankelijke, veilige en SEO-vriendelijke webapps en portalen.",
+        "intro": "Uw webapplicatie is vaak het eerste en meest gebruikte contactpunt tussen klanten en uw merk. Wij bouwen webapps die snel laden, goed scoren in zoekmachines en betrouwbaar blijven onder echt verkeer.",
+        "offerings": [
+          {
+            "title": "Webportalen & dashboards",
+            "text": "Rolgebaseerde portalen voor klanten, partners en medewerkers met realtime data."
+          },
+          {
+            "title": "Progressive web apps",
+            "text": "Installeerbare apps die ook offline werken, op elk apparaat, vanuit één codebase."
+          },
+          {
+            "title": "Bedrijfs- & marketingwebsites",
+            "text": "Meertalige, snelle websites met gestructureerde data en Core Web Vitals in het groen."
+          },
+          {
+            "title": "E-commerceplatforms",
+            "text": "Webwinkels op maat, marktplaatsen en headless commerce met een veilige checkout."
+          },
+          {
+            "title": "API- & backendontwikkeling",
+            "text": "Robuuste REST- en GraphQL-API's, authenticatie en achtergrondverwerking."
+          },
+          {
+            "title": "Toegankelijkheid & performance",
+            "text": "Interfaces volgens WCAG en performancebudgetten, ingebouwd in het proces."
+          }
+        ],
+        "outcomes": [
+          "Snelle pagina's die converteren en goed ranken",
+          "Toegankelijke ervaringen voor iedere gebruiker",
+          "Veilige, goed gedocumenteerde API's",
+          "Infrastructuur die meeschaalt met het verkeer"
+        ],
+        "faq": [
+          {
+            "q": "Met welke webframeworks werken jullie?",
+            "a": "React, Next.js, Astro, Vue en Angular aan de frontend, en Node.js, Python (Django, FastAPI), .NET, Java (Spring) en PHP (Laravel) aan de backend."
+          },
+          {
+            "q": "Wordt mijn webapp SEO-vriendelijk?",
+            "a": "Ja. We gebruiken server- of statische rendering, semantische HTML, gestructureerde data, nette URL's, sitemaps en snelle laadtijden zodat zoekmachines uw content goed kunnen indexeren."
+          },
+          {
+            "q": "Kunnen jullie een bestaande website herontwerpen of opnieuw bouwen?",
+            "a": "Ja. We analyseren de huidige site, behouden uw posities in zoekmachines met correcte redirects en migreren de content naar een sneller platform dat eenvoudiger te beheren is."
+          }
+        ]
+      },
+      {
+        "slug": "mobile-app-development",
+        "icon": "phone",
+        "name": "Ontwikkeling van mobiele apps",
+        "short": "Native en cross-platform apps voor iOS en Android met een verfijnde UX en betrouwbare backends.",
+        "metaTitle": "App laten maken voor iOS & Android | Seaneb.Net",
+        "metaDescription": "App laten ontwikkelen voor iOS, Android of cross-platform met Flutter, React Native, Swift en Kotlin. Van UX-design tot lancering in App Store en Google Play.",
+        "intro": "Wij ontwerpen en bouwen mobiele apps die mensen op hun telefoon houden — snel, intuïtief en betrouwbaar — en regelen alles van backend-API's tot goedkeuring in de stores.",
+        "offerings": [
+          {
+            "title": "Cross-platform apps",
+            "text": "Flutter- en React Native-apps met één gedeelde codebase voor iOS en Android."
+          },
+          {
+            "title": "Native iOS & Android",
+            "text": "Apps in Swift en Kotlin wanneer u maximale performance of diepe toegang tot apparaatfuncties nodig hebt."
+          },
+          {
+            "title": "Mobiel UX- & UI-design",
+            "text": "Ontwerp dat past bij elk platform, prototypes en usabilitytests."
+          },
+          {
+            "title": "Backend & API's",
+            "text": "Veilige API's, pushnotificaties, betalingen, kaarten en realtime synchronisatie."
+          },
+          {
+            "title": "Lancering in de app stores",
+            "text": "Store-vermeldingen, compliance-reviews, releasebeheer en gefaseerde uitrol."
+          },
+          {
+            "title": "Onderhoud & OS-updates",
+            "text": "Crashmonitoring, analytics en updates voor nieuwe versies van iOS en Android."
+          }
+        ],
+        "outcomes": [
+          "Eén team voor app, backend en design",
+          "Sneller op de markt dankzij gedeelde code",
+          "Soepele goedkeuring en releases in de stores",
+          "Apps die compatibel blijven met nieuwe OS-versies"
+        ],
+        "faq": [
+          {
+            "q": "Moet ik een native of een cross-platform app laten bouwen?",
+            "a": "Cross-platform (Flutter of React Native) past bij de meeste zakelijke apps en verlaagt de kosten. Native ontwikkeling is beter voor grafisch zware apps of diepe hardwaretoegang. We adviseren op basis van uw functies en budget."
+          },
+          {
+            "q": "Publiceren jullie apps in de App Store en Google Play?",
+            "a": "Ja. We stellen de store-vermeldingen op en verzorgen de indiening, de afhandeling van reviewfeedback en de release onder uw eigen ontwikkelaarsaccounts."
+          },
+          {
+            "q": "Kunnen jullie functies toevoegen aan een bestaande app?",
+            "a": "Ja. We beoordelen de bestaande code, stabiliseren die waar nodig en ontwikkelen daarna verder."
+          }
+        ]
+      },
+      {
+        "slug": "ai-ml-development",
+        "icon": "spark",
+        "name": "AI & machine learning",
+        "short": "Generatieve AI-assistenten, slimme automatisering en voorspellende modellen die echte bedrijfsproblemen oplossen.",
+        "metaTitle": "AI-ontwikkeling & machine learning | Seaneb.Net",
+        "metaDescription": "AI op maat: generatieve AI-assistenten, retrieval-augmented generation (RAG), documentverwerking, computer vision en voorspellende analyses, veilig gebouwd.",
+        "intro": "AI is pas nuttig als het gekoppeld is aan uw data en uw werkprocessen. Wij bouwen praktische AI-functies — met heldere evaluatie, privacymaatregelen en menselijk toezicht — die meetbare resultaten opleveren.",
+        "offerings": [
+          {
+            "title": "Generatieve AI-assistenten",
+            "text": "Chat- en copilot-toepassingen gebaseerd op uw eigen documenten en systemen."
+          },
+          {
+            "title": "Retrieval-augmented generation",
+            "text": "Zoeken en vragen beantwoorden in uw kennisbank, met bronvermelding."
+          },
+          {
+            "title": "Documentintelligentie",
+            "text": "Haal data uit facturen, formulieren en contracten en verwerk die automatisch."
+          },
+          {
+            "title": "Voorspellende analyses",
+            "text": "Voorspel vraag, klantverloop of risico met machine learning-modellen."
+          },
+          {
+            "title": "Computer vision",
+            "text": "Beeld- en videoanalyse voor inspectie, tellen en herkenning."
+          },
+          {
+            "title": "AI-integratie & MLOps",
+            "text": "Modellen veilig uitrollen, monitoren en evalueren binnen uw bestaande producten."
+          }
+        ],
+        "outcomes": [
+          "Uren handmatig werk geautomatiseerd",
+          "Antwoorden gebaseerd op uw eigen data",
+          "Privacy- en toegangsbeheer by design",
+          "Gemeten nauwkeurigheid voor en na de lancering"
+        ],
+        "faq": [
+          {
+            "q": "Is mijn data veilig bij het gebruik van AI?",
+            "a": "We ontwerpen AI-functies zo dat gevoelige data binnen goedgekeurde providers of uw eigen cloud blijft, met toegangsbeheer, logging en afspraken die voorkomen dat uw data wordt gebruikt om publieke modellen te trainen."
+          },
+          {
+            "q": "Hoe meten jullie of een AI-functie werkt?",
+            "a": "Vóór de ontwikkeling stellen we een evaluatieset samen uit echte voorbeelden en daaraan toetsen we gedurende het hele project nauwkeurigheid, kosten en responstijd."
+          },
+          {
+            "q": "Kan AI worden toegevoegd aan onze bestaande software?",
+            "a": "Ja. Het meeste AI-werk dat we doen, voegt assistenten, automatisering of voorspellingen toe aan applicaties die onze klanten al gebruiken."
+          }
+        ]
+      },
+      {
+        "slug": "cloud-devops",
+        "icon": "cloud",
+        "name": "Cloud & DevOps",
+        "short": "Cloudarchitectuur, migratie, CI/CD en infrastructure as code voor betrouwbare, kostenefficiënte systemen.",
+        "metaTitle": "Cloud & DevOps — AWS, Azure, Google Cloud | Seaneb.Net",
+        "metaDescription": "Cloudadvies, migratie en DevOps: AWS, Azure en Google Cloud, Kubernetes, CI/CD-pipelines, infrastructure as code, monitoring en kostenoptimalisatie.",
+        "intro": "Goede infrastructuur merkt u niet: releases zijn routine, storingen zeldzaam en de rekening is te verklaren. Wij ontwerpen, migreren en beheren cloudomgevingen die zo werken.",
+        "offerings": [
+          {
+            "title": "Cloudarchitectuur",
+            "text": "Veilige, doordachte ontwerpen op AWS, Microsoft Azure en Google Cloud."
+          },
+          {
+            "title": "Cloudmigratie",
+            "text": "Verplaats applicaties en data van on-premise of andere clouds met minimale downtime."
+          },
+          {
+            "title": "CI/CD-pipelines",
+            "text": "Geautomatiseerd bouwen, testen en uitrollen, zodat elke wijziging veilig live kan."
+          },
+          {
+            "title": "Containers & Kubernetes",
+            "text": "Docker- en Kubernetes-omgevingen die precies passen bij uw workload."
+          },
+          {
+            "title": "Infrastructure as code",
+            "text": "Terraform en vergelijkbare tools voor reproduceerbare, controleerbare omgevingen."
+          },
+          {
+            "title": "Monitoring & kostenbeheersing",
+            "text": "Observability, alerting en regelmatige kostenreviews om verspilling te schrappen."
+          }
+        ],
+        "outcomes": [
+          "Snellere, veiligere releases",
+          "Hogere uptime en sneller herstel",
+          "Voorspelbare, geoptimaliseerde cloudkosten",
+          "Gedocumenteerde infrastructuur die uw team zelf kan beheren"
+        ],
+        "faq": [
+          {
+            "q": "Welke cloudproviders ondersteunen jullie?",
+            "a": "We werken met Amazon Web Services, Microsoft Azure en Google Cloud, en met eenvoudigere platforms wanneer die beter passen."
+          },
+          {
+            "q": "Kunnen jullie onze cloudrekening verlagen?",
+            "a": "Vaak wel. We analyseren het gebruik, dimensioneren resources op de juiste maat, voegen autoscaling toe en zetten waar zinvol reserved of spot capacity in."
+          },
+          {
+            "q": "Bieden jullie doorlopende DevOps-ondersteuning?",
+            "a": "Ja. We kunnen omgevingen, deployments en monitoring beheren via een maandelijks supportplan."
+          }
+        ]
+      },
+      {
+        "slug": "ui-ux-design",
+        "icon": "pen",
+        "name": "UI/UX-design",
+        "short": "Productdesign op basis van onderzoek, prototypes en design systems die complexe software eenvoudig maken.",
+        "metaTitle": "UI/UX-design voor web- en mobiele apps | Seaneb.Net",
+        "metaDescription": "Gebruikersonderzoek, UX-strategie, wireframes, interactieve prototypes, UI-design en design systems voor web en mobiel. Toegankelijk en conversiegericht.",
+        "intro": "Gebruiksgemak bepaalt of mensen uw software omarmen. Onze designers werken samen met engineers aan interfaces die helder, toegankelijk en realistisch te bouwen zijn.",
+        "offerings": [
+          {
+            "title": "Gebruikersonderzoek",
+            "text": "Interviews, analyse van gebruiksdata en customer journey mapping om de echte problemen te vinden."
+          },
+          {
+            "title": "Informatiearchitectuur",
+            "text": "Navigatie- en contentstructuren waarmee gebruikers vinden wat ze zoeken."
+          },
+          {
+            "title": "Wireframes & prototypes",
+            "text": "Klikbare prototypes om ideeën te valideren vóór de ontwikkeling."
+          },
+          {
+            "title": "Visueel UI-design",
+            "text": "Moderne interfaces in uw huisstijl voor web, mobiel en dashboards."
+          },
+          {
+            "title": "Design systems",
+            "text": "Herbruikbare componenten en tokens, gedeeld door designers en developers."
+          },
+          {
+            "title": "Toegankelijkheidsreviews",
+            "text": "Controles op contrast, toetsenbordbediening en schermlezers volgens de WCAG-richtlijnen."
+          }
+        ],
+        "outcomes": [
+          "Meer gebruik en hogere conversie",
+          "Minder supportvragen",
+          "Consistent design over al uw producten",
+          "Snellere ontwikkeling dankzij kant-en-klare componenten"
+        ],
+        "faq": [
+          {
+            "q": "Doen jullie alleen design, of bouwen jullie ook?",
+            "a": "Allebei. U kunt ons alleen voor design inschakelen, maar projecten verlopen het soepelst wanneer hetzelfde team ontwerpt en bouwt."
+          },
+          {
+            "q": "Welke designtools gebruiken jullie?",
+            "a": "Voornamelijk Figma voor design en prototyping, met design tokens die worden geëxporteerd voor gebruik in de code."
+          },
+          {
+            "q": "Kunnen jullie de UX van een bestaand product verbeteren?",
+            "a": "Ja. We beginnen met een UX-audit, prioriteren de grootste knelpunten en herontwerpen die stap voor stap."
+          }
+        ]
+      },
+      {
+        "slug": "enterprise-software",
+        "icon": "building",
+        "name": "Bedrijfssoftware, ERP & CRM",
+        "short": "ERP, CRM en automatisering van bedrijfsprocessen, afgestemd op uw organisatie en gekoppeld aan uw data.",
+        "metaTitle": "ERP & CRM op maat, bedrijfssoftware | Seaneb.Net",
+        "metaDescription": "ERP, CRM en bedrijfsapplicaties op maat: voorraad, verkoop, HR, financiën en workflowautomatisering, gekoppeld aan uw bestaande systemen.",
+        "intro": "Het aanpassen van generieke ERP- en CRM-pakketten kost vaak meer dan bouwen wat u echt nodig hebt. Wij bouwen bedrijfssoftware rond uw processen en koppelen die aan de tools waarop u al vertrouwt.",
+        "offerings": [
+          {
+            "title": "ERP op maat",
+            "text": "Voorraad, inkoop, productie, financiën en rapportage in één systeem."
+          },
+          {
+            "title": "CRM op maat",
+            "text": "Leads, salespipeline, klantenservice en marketingautomatisering."
+          },
+          {
+            "title": "HR- & personeelstools",
+            "text": "Workflows voor aanwezigheid, salarisinput, buitendienstmedewerkers en werving."
+          },
+          {
+            "title": "Automatisering van bedrijfsprocessen",
+            "text": "Goedkeuringsflows, notificaties en het genereren van documenten."
+          },
+          {
+            "title": "Rapportage & BI",
+            "text": "Dashboards en rapportages die operationele data omzetten in beslissingen."
+          },
+          {
+            "title": "Systeemintegratie",
+            "text": "Koppel boekhouding, e-commerce, logistiek en legacy-databases."
+          }
+        ],
+        "outcomes": [
+          "Eén bron van waarheid voor uw operatie",
+          "Geen verrassingen met licenties per gebruiker",
+          "Processen die passen bij hoe u werkt",
+          "Realtime inzicht voor het management"
+        ],
+        "faq": [
+          {
+            "q": "Is een ERP op maat beter dan SAP, Odoo of Dynamics?",
+            "a": "Niet altijd. Standaard-ERP's zijn uitstekend voor standaardprocessen. Een ERP op maat loont wanneer uw werkprocessen uniek zijn of wanneer licentie- en aanpassingskosten blijven stijgen. We zeggen u eerlijk wat het beste past."
+          },
+          {
+            "q": "Kunnen jullie koppelen met ons boekhoudpakket?",
+            "a": "Ja. We koppelen met gangbare boekhoud-, betaal- en belastingsystemen via hun API's of via veilige gegevensuitwisseling."
+          },
+          {
+            "q": "Hoe migreren jullie data uit oude systemen?",
+            "a": "We brengen data in kaart, schonen die op en migreren in vooraf geteste fasen, waarbij we totalen en records valideren voordat we overstappen."
+          }
+        ]
+      },
+      {
+        "slug": "qa-testing",
+        "icon": "check",
+        "name": "Softwaretesten & QA",
+        "short": "Handmatig en geautomatiseerd testen van functionaliteit, performance, security en toegankelijkheid.",
+        "metaTitle": "Softwaretesten & QA-diensten | Seaneb.Net",
+        "metaDescription": "Softwaretesten en QA: handmatige en geautomatiseerde tests, end-to-end-, API-, performance-, security- en toegankelijkheidstests voor web en mobiel.",
+        "intro": "Bugs die gebruikers vinden, zijn de duurste. Onze QA-engineers bouwen kwaliteit in elke sprint in, zodat releases voorspelbaar zijn en uw klanten uw product vertrouwen.",
+        "offerings": [
+          {
+            "title": "Teststrategie",
+            "text": "Risicogebaseerde testplannen die de inspanning richten op waar fouten het zwaarst wegen."
+          },
+          {
+            "title": "Testautomatisering",
+            "text": "End-to-end-, API- en unittests die in uw CI-pipeline draaien."
+          },
+          {
+            "title": "Handmatig & exploratief testen",
+            "text": "Testen door mensen op verschillende browsers, apparaten en praktijkscenario's."
+          },
+          {
+            "title": "Performancetesten",
+            "text": "Load- en stresstests die knelpunten vóór de lancering blootleggen."
+          },
+          {
+            "title": "Securitytesten",
+            "text": "Kwetsbaarheidsscans en controles op de OWASP Top 10."
+          },
+          {
+            "title": "Toegankelijkheidstesten",
+            "text": "Audits op toetsenbordgebruik, schermlezers en kleurcontrast."
+          }
+        ],
+        "outcomes": [
+          "Minder incidenten in productie",
+          "Snellere releases met vertrouwen",
+          "Meetbare testdekking",
+          "Een betere ervaring voor iedere gebruiker"
+        ],
+        "faq": [
+          {
+            "q": "Kunnen jullie software testen die door een ander team is gebouwd?",
+            "a": "Ja. We bieden onafhankelijke QA voor applicaties die intern of door andere leveranciers zijn gebouwd."
+          },
+          {
+            "q": "Welke automatiseringstools gebruiken jullie?",
+            "a": "Playwright, Cypress, Selenium, Appium, Postman en k6, afhankelijk van het platform."
+          },
+          {
+            "q": "Leveren jullie testrapporten?",
+            "a": "Ja. Elke testcyclus levert heldere rapporten op met defecten, ernst, reproductiestappen en dekking."
+          }
+        ]
+      },
+      {
+        "slug": "software-modernization",
+        "icon": "refresh",
+        "name": "Modernisering & support",
+        "short": "Moderniseer legacysystemen, laat bestaande codebases overnemen en houd kritieke software soepel draaiend.",
+        "metaTitle": "Legacy software moderniseren & onderhoud | Seaneb.Net",
+        "metaDescription": "Modernisering van legacy-applicaties, overname van code, refactoring, replatforming naar de cloud en langdurig softwareonderhoud en support met heldere SLA's.",
+        "intro": "Veel bedrijven draaien nog op oude software, maar die wordt steeds lastiger en riskanter om aan te passen. Wij moderniseren stap voor stap en ondersteunen live systemen, zodat er onderweg niets misgaat.",
+        "offerings": [
+          {
+            "title": "Code-audit & overname",
+            "text": "Beoordeel codekwaliteit, security en risico's en neem daarna veilig het beheer over."
+          },
+          {
+            "title": "Refactoring",
+            "text": "Verbeter structuur en testdekking zonder het gedrag te veranderen."
+          },
+          {
+            "title": "Replatforming",
+            "text": "Stap over van verouderde frameworks of servers naar moderne, ondersteunde stacks."
+          },
+          {
+            "title": "Databasemodernisering",
+            "text": "Upgrade, optimaliseer en migreer databases zonder dataverlies."
+          },
+          {
+            "title": "Onderhoud & support",
+            "text": "Bugfixes, securitypatches, updates van dependencies en kleine verbeteringen."
+          },
+          {
+            "title": "Performance-optimalisatie",
+            "text": "Spoor trage pagina's, queries en processen op en los ze op."
+          }
+        ],
+        "outcomes": [
+          "Minder technisch risico",
+          "Lagere onderhoudskosten",
+          "Systemen op ondersteunde technologie",
+          "Een partner die klaarstaat wanneer het ertoe doet"
+        ],
+        "faq": [
+          {
+            "q": "Kunnen jullie werken aan software die door anderen is geschreven?",
+            "a": "Ja. We beginnen met een code-audit, documenteren onze bevindingen en stabiliseren het systeem voordat we nieuwe functies toevoegen."
+          },
+          {
+            "q": "Moeten we alles opnieuw schrijven?",
+            "a": "Zelden. Meestal moderniseren we stapsgewijs en vervangen we eerst de meest risicovolle onderdelen, terwijl het systeem blijft draaien."
+          },
+          {
+            "q": "Wat houdt een supportplan in?",
+            "a": "Monitoring, bugfixes, beveiligingsupdates en een maandelijks tegoed aan uren voor verbeteringen, met afgesproken responstijden."
+          }
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "metaTitle": "Sectoren — maatwerk software per branche | Seaneb.Net",
+    "metaDescription": "Maatwerk software voor zorg, fintech, retail en e-commerce, onderwijs, logistiek, productie, vastgoed en reizen. Met branchekennis ontwikkeld door Seaneb.Net.",
+    "eyebrow": "Sectoren",
+    "title": "Maatwerk software voor uw sector",
+    "lead": "Elke sector heeft eigen regels, gebruikers en data. Wij brengen werkende oplossingspatronen mee en stemmen die af op uw bedrijf.",
+    "examples": "Typische oplossingen",
+    "items": [
+      {
+        "icon": "health",
+        "name": "Zorg",
+        "text": "Veilige software met privacy voorop voor klinieken, laboratoria en healthstartups.",
+        "examples": [
+          "Patiëntportalen & telezorg",
+          "Afspraak- & praktijkbeheer",
+          "Workflows voor labs en diagnostiek"
+        ]
+      },
+      {
+        "icon": "bank",
+        "name": "Fintech & financiële dienstverlening",
+        "text": "Betrouwbare, controleerbare systemen voor kredietverstrekkers, verzekeraars en betaalbedrijven.",
+        "examples": [
+          "Kredietaanvragen & KYC",
+          "Koppelingen voor betalingen & wallets",
+          "Dashboards voor risico en compliance"
+        ]
+      },
+      {
+        "icon": "cart",
+        "name": "Retail & e-commerce",
+        "text": "Commerceplatforms die online en fysieke verkoop verbinden.",
+        "examples": [
+          "Webwinkels & marktplaatsen op maat",
+          "Voorraad- & orderbeheer",
+          "Loyaliteit en personalisatie"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "Onderwijs & e-learning",
+        "text": "Leerplatforms voor scholen, universiteiten en opleidingsinstituten.",
+        "examples": [
+          "Leermanagementsystemen",
+          "Online toetsen",
+          "Studenten- & lesgeldbeheer"
+        ]
+      },
+      {
+        "icon": "truck",
+        "name": "Logistiek & supply chain",
+        "text": "Inzicht en automatisering van magazijn tot voordeur.",
+        "examples": [
+          "Track & trace voor vloot en leveringen",
+          "Magazijnbeheer",
+          "Routeplanning"
+        ]
+      },
+      {
+        "icon": "factory",
+        "name": "Productie & maakindustrie",
+        "text": "Digitale tools die de werkvloer met het management verbinden.",
+        "examples": [
+          "Productieplanning",
+          "Apps voor kwaliteitsinspectie",
+          "IoT- & machinedashboards"
+        ]
+      },
+      {
+        "icon": "home",
+        "name": "Vastgoed & bouw",
+        "text": "Software voor projectontwikkelaars, makelaars en projectteams.",
+        "examples": [
+          "Vastgoedportalen & CRM",
+          "Project- & bouwplaatsbeheer",
+          "Apps voor huurders en facilitair beheer"
+        ]
+      },
+      {
+        "icon": "plane",
+        "name": "Reizen & hospitality",
+        "text": "Boekingen en gastbeleving die via alle kanalen werken.",
+        "examples": [
+          "Boekingssystemen",
+          "Hotel- & restaurantbeheer",
+          "Mobiele apps voor gasten"
+        ]
+      }
+    ]
+  },
+  "technologies": {
+    "metaTitle": "Technologieën — onze softwarestack | Seaneb.Net",
+    "metaDescription": "Wij werken met React, Next.js, Astro, Node.js, Python, .NET, Java, Flutter, Swift, Kotlin, AWS, Azure, Google Cloud, Kubernetes, PostgreSQL en AI-tools.",
+    "eyebrow": "Technologieën",
+    "title": "Onze technologiestack",
+    "lead": "We zijn technologie-onafhankelijk, maar hebben wel een uitgesproken mening: we adviseren volwassen, goed ondersteunde tools waarvoor uw toekomstige team makkelijk mensen kan vinden.",
+    "groups": [
+      {
+        "key": "frontend",
+        "name": "Frontend"
+      },
+      {
+        "key": "backend",
+        "name": "Backend"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobiel"
+      },
+      {
+        "key": "cloud",
+        "name": "Cloud & DevOps"
+      },
+      {
+        "key": "data",
+        "name": "Data & AI"
+      },
+      {
+        "key": "db",
+        "name": "Databases"
+      },
+      {
+        "key": "qa",
+        "name": "Testen"
+      },
+      {
+        "key": "cms",
+        "name": "CMS & commerce"
+      }
+    ],
+    "principlesTitle": "Hoe we technologie kiezen",
+    "principles": [
+      {
+        "title": "Geschikt voor het doel",
+        "text": "De eenvoudigste stack die voldoet aan uw eisen voor performance, security en schaal."
+      },
+      {
+        "title": "Ondersteuning op lange termijn",
+        "text": "Volwassen, actief onderhouden open-source- en clouddiensten."
+      },
+      {
+        "title": "Makkelijk personeel te vinden",
+        "text": "Populaire technologieën, zodat u nooit afhankelijk bent van één leverancier."
+      }
+    ]
+  },
+  "hire": {
+    "metaTitle": "Developers inhuren uit India | Seaneb.Net",
+    "metaDescription": "Huur developers en teams in: React, Node.js, Python, .NET, Java, Flutter, DevOps, QA en UI/UX. Flexibele samenwerkingsmodellen, de code is volledig van u.",
+    "eyebrow": "Developers inhuren",
+    "title": "Huur toegewijde developers en teams in",
+    "lead": "Versterk uw team met ervaren engineers die werken in uw tools, uw sprints en overlappende tijdzones — aangestuurd door Seaneb.Net.",
+    "rolesTitle": "Developers die u kunt inhuren",
+    "roles": [
+      {
+        "name": "Frontend developers",
+        "stack": "React, Next.js, Vue, Angular, Astro"
+      },
+      {
+        "name": "Backend developers",
+        "stack": "Node.js, Python, .NET, Java, PHP"
+      },
+      {
+        "name": "Full-stack developers",
+        "stack": "TypeScript, React en Node.js"
+      },
+      {
+        "name": "Mobiele developers",
+        "stack": "Flutter, React Native, Swift, Kotlin"
+      },
+      {
+        "name": "AI- & data-engineers",
+        "stack": "Python, LLM-API's, RAG, ML-pipelines"
+      },
+      {
+        "name": "DevOps-engineers",
+        "stack": "AWS, Azure, GCP, Docker, Kubernetes, Terraform"
+      },
+      {
+        "name": "QA-engineers",
+        "stack": "Playwright, Cypress, Appium, k6"
+      },
+      {
+        "name": "UI/UX-designers",
+        "stack": "Figma, prototyping, design systems"
+      }
+    ],
+    "modelsTitle": "Samenwerkingsmodellen",
+    "models": [
+      {
+        "name": "Vaste prijs",
+        "best": "Ideaal bij een duidelijk afgebakende scope",
+        "text": "Afgesproken scope, planning en prijs. Ideaal voor MVP's, discoveryfases en helder gespecificeerde projecten.",
+        "points": [
+          "Voorspelbaar budget",
+          "Betaling per mijlpaal",
+          "Transparante afhandeling van wijzigingsverzoeken"
+        ]
+      },
+      {
+        "name": "Toegewijd team",
+        "best": "Ideaal voor producten op lange termijn",
+        "text": "Een fulltime team dat uitsluitend aan uw product werkt en meegroeit met uw roadmap.",
+        "points": [
+          "Maandtarief per engineer",
+          "Direct contact met het team",
+          "Op- of afschalen met opzegtermijn"
+        ]
+      },
+      {
+        "name": "Nacalculatie",
+        "best": "Ideaal bij veranderende requirements",
+        "text": "U betaalt voor de daadwerkelijk gewerkte uren, met volledige vrijheid om prioriteiten te verschuiven.",
+        "points": [
+          "Gedetailleerde urenstaten",
+          "Snel van start",
+          "Ideaal voor support en iteratie"
+        ]
+      }
+    ],
+    "stepsTitle": "Zo werkt inhuren",
+    "steps": [
+      {
+        "title": "Deel uw behoeften",
+        "text": "Vertel ons welke vaardigheden, senioriteit en looptijd u nodig hebt."
+      },
+      {
+        "title": "Maak kennis met de engineers",
+        "text": "Interview de geselecteerde developers en beoordeel of ze bij u passen."
+      },
+      {
+        "title": "Start een proefsprint",
+        "text": "Begin met een korte proefperiode om te bevestigen dat de samenwerking werkt."
+      },
+      {
+        "title": "Schaal met vertrouwen op",
+        "text": "Voeg mensen of vaardigheden toe naarmate uw roadmap groeit."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Over Seaneb.Net — onderdeel van Seaneb Technologies",
+    "metaDescription": "Seaneb.Net is de divisie voor softwareontwikkeling op maat van Seaneb Technologies Pvt Ltd uit Anand, Gujarat, India, en bouwt software voor klanten wereldwijd.",
+    "eyebrow": "Over ons",
+    "title": "Maatwerk software van het team achter Seaneb",
+    "lead": "Seaneb.Net is de divisie voor softwareontwikkeling op maat van Seaneb Technologies Pvt Ltd, een technologiebedrijf gevestigd in Anand, Gujarat, India.",
+    "storyTitle": "Wie we zijn",
+    "story": [
+      "Seaneb Technologies bouwt digitale producten die worden gebruikt door lokale ondernemers en gemeenschappen. Seaneb.Net zet hetzelfde engineeringteam, dezelfde processen en dezelfde standaarden in voor klantprojecten.",
+      "We helpen startups, het mkb en grote organisaties om ideeën en handmatige processen om te zetten in betrouwbare software — en we blijven die ondersteunen na de lancering.",
+      "Vanuit India werken we met klanten in Europa, het Midden-Oosten en daarbuiten. We combineren sterke engineering met de overlap in tijdzones en de communicatie die nodig zijn voor nauwe samenwerking."
+    ],
+    "valuesTitle": "Waar we in geloven",
+    "values": [
+      {
+        "title": "Eerlijkheid boven hype",
+        "text": "We vertellen u wat werkt, wat niet werkt en wat het echt gaat kosten."
+      },
+      {
+        "title": "Eigenaarschap",
+        "text": "We nemen verantwoordelijkheid voor resultaten, niet alleen voor taken."
+      },
+      {
+        "title": "Vakmanschap",
+        "text": "Schone code, goede tests en heldere documentatie horen bij het werk."
+      },
+      {
+        "title": "Privacy en security",
+        "text": "We gaan met uw data en die van uw gebruikers om alsof het onze eigen data is."
+      }
+    ],
+    "factsTitle": "Bedrijfsgegevens",
+    "facts": [
+      {
+        "label": "Rechtspersoon",
+        "value": "Seaneb Technologies Pvt Ltd"
+      },
+      {
+        "label": "Divisie",
+        "value": "Seaneb.Net — softwareontwikkeling op maat"
+      },
+      {
+        "label": "Hoofdkantoor",
+        "value": "Anand, Gujarat, India"
+      },
+      {
+        "label": "Erkenning",
+        "value": "Door DPIIT erkende startup (DIPP30161)"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Contact — start uw softwareproject | Seaneb.Net",
+    "metaDescription": "Contact over maatwerk software, een webapplicatie of een app laten maken? Mail hello@seaneb.net of bezoek ons kantoor in Anand, Gujarat, India.",
+    "eyebrow": "Contact",
+    "title": "Laten we het over uw project hebben",
+    "lead": "Stuur ons een korte beschrijving van wat u wilt bouwen. We lezen elk bericht en reageren persoonlijk.",
+    "emailTitle": "E-mail",
+    "emailText": "De snelste manier om ons team te bereiken.",
+    "addressTitle": "Kantoor",
+    "addressLines": [
+      "F8 Madhav Arcade",
+      "Jol, Anand",
+      "Gujarat, India"
+    ],
+    "mapLink": "Openen in Google Maps",
+    "socialTitle": "Sociale media",
+    "briefTitle": "Wat u in uw e-mail kunt opnemen",
+    "brief": [
+      "Een paar regels over uw bedrijf en uw gebruikers",
+      "Het probleem dat u wilt oplossen of het idee dat u wilt bouwen",
+      "Eventuele bestaande systemen, ontwerpen of documenten",
+      "Uw gewenste planning en budgetindicatie",
+      "Of u een NDA nodig hebt voordat u details deelt"
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privacybeleid | Seaneb.Net",
+    "metaDescription": "Hoe Seaneb.Net en Seaneb Technologies Pvt Ltd omgaan met persoonsgegevens op deze website.",
+    "title": "Privacybeleid",
+    "updated": "Laatst bijgewerkt: 5 december 2026",
+    "sections": [
+      {
+        "h": "Wie we zijn",
+        "p": "Deze website wordt beheerd door Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, voor haar divisie voor softwareontwikkeling op maat, Seaneb.Net."
+      },
+      {
+        "h": "Welke gegevens we verzamelen",
+        "p": "Deze website gebruikt geen formulieren, accounts, advertenties of analytische cookies. Als u ons mailt, ontvangen we uw e-mailadres en de informatie die u zelf in uw bericht opneemt."
+      },
+      {
+        "h": "Hoe we uw gegevens gebruiken",
+        "p": "We gebruiken de informatie die u stuurt alleen om u te antwoorden en om de diensten waarnaar u vraagt te bespreken of te leveren. We verkopen uw persoonsgegevens niet."
+      },
+      {
+        "h": "Hosting",
+        "p": "De website is een statische site die wordt gehost op GitHub Pages. De hostingprovider kan technische gegevens, zoals IP-adressen in serverlogs, verwerken voor beveiliging en betrouwbaarheid."
+      },
+      {
+        "h": "Uw rechten",
+        "p": "U kunt ons vragen om persoonsgegevens die we over u bewaren in te zien, te corrigeren of te verwijderen, in overeenstemming met toepasselijke wetgeving zoals de Indiase Digital Personal Data Protection Act en de Europese AVG. Schrijf naar hello@seaneb.net."
+      },
+      {
+        "h": "Wijzigingen",
+        "p": "We kunnen dit beleid bijwerken. De datum bovenaan geeft aan wanneer het voor het laatst is gewijzigd."
+      }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Gebruiksvoorwaarden | Seaneb.Net",
+    "metaDescription": "Gebruiksvoorwaarden van de website Seaneb.Net van Seaneb Technologies Pvt Ltd, Anand, India: toegestaan gebruik, intellectueel eigendom en aansprakelijkheid.",
+    "title": "Gebruiksvoorwaarden",
+    "updated": "Laatst bijgewerkt: 5 december 2026",
+    "sections": [
+      {
+        "h": "Gebruik van deze website",
+        "p": "Deze website biedt algemene informatie over de diensten van Seaneb.Net, een divisie van Seaneb Technologies Pvt Ltd. U mag de website uitsluitend voor rechtmatige doeleinden gebruiken."
+      },
+      {
+        "h": "Geen aanbod of overeenkomst",
+        "p": "De inhoud van deze website is uitsluitend informatief en vormt geen aanbod of overeenkomst. Diensten worden alleen geleverd op basis van een afzonderlijke schriftelijke overeenkomst."
+      },
+      {
+        "h": "Intellectueel eigendom",
+        "p": "De naam Seaneb, de logo's en de inhoud van de website zijn eigendom van Seaneb Technologies Pvt Ltd, tenzij anders vermeld. Namen en handelsmerken van derden zijn eigendom van hun respectieve eigenaren."
+      },
+      {
+        "h": "Externe links",
+        "p": "Links naar andere websites worden aangeboden voor uw gemak. Wij zijn niet verantwoordelijk voor de inhoud of het privacybeleid van die websites."
+      },
+      {
+        "h": "Aansprakelijkheid",
+        "p": "We doen ons best om deze website juist en beschikbaar te houden, maar geven daarover geen garanties. Voor zover wettelijk toegestaan zijn wij niet aansprakelijk voor schade die voortvloeit uit het gebruik ervan."
+      },
+      {
+        "h": "Toepasselijk recht",
+        "p": "Op deze voorwaarden is het Indiase recht van toepassing; de rechtbanken in Gujarat zijn bevoegd."
+      }
+    ]
+  }
+}

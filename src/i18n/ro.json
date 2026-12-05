@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Seaneb.Net",
+    "defaultTitle": "Seaneb.Net — Companie de dezvoltare software personalizat",
+    "defaultDescription": "Seaneb.Net dezvoltă software personalizat, aplicații web și mobile, soluții AI și platforme cloud pentru companii din întreaga lume. O divizie a Seaneb Technologies Pvt Ltd, India."
+  },
+  "ui": {
+    "skip": "Salt la conținut",
+    "home": "Acasă",
+    "services": "Servicii",
+    "allServices": "Toate serviciile",
+    "industries": "Industrii",
+    "technologies": "Tehnologii",
+    "hire": "Angajați programatori",
+    "company": "Companie",
+    "about": "Despre noi",
+    "contact": "Contact",
+    "privacy": "Politica de confidențialitate",
+    "terms": "Termeni de utilizare",
+    "legal": "Informații legale",
+    "getQuote": "Discutați proiectul dumneavoastră",
+    "learnMore": "Aflați mai multe",
+    "openMenu": "Deschide meniul",
+    "closeMenu": "Închide meniul",
+    "language": "Limbă",
+    "theme": "Temă de culori",
+    "themeSystem": "Sistem",
+    "themeLight": "Luminoasă",
+    "themeDark": "Întunecată",
+    "breadcrumb": "Fir de navigare",
+    "followUs": "Urmăriți Seaneb.Net",
+    "opensNewTab": "se deschide într-o filă nouă",
+    "servicesKicker": "Ce dezvoltăm",
+    "servicesMenuFoot": "Nu știți de unde să începeți?",
+    "companyKicker": "Seaneb.Net",
+    "menuAboutDesc": "Cine suntem și cum lucrăm",
+    "menuIndustriesDesc": "Domeniile pentru care dezvoltăm software",
+    "menuTechDesc": "Limbaje, framework-uri și cloud",
+    "menuHireDesc": "Ingineri și echipe dedicate",
+    "menuContactDesc": "Scrieți-ne sau vizitați biroul nostru din Anand",
+    "partOf": "Parte din Seaneb Technologies Pvt Ltd",
+    "footerTag": "Seaneb.Net este divizia de dezvoltare software personalizat a Seaneb Technologies Pvt Ltd. Proiectăm, dezvoltăm și operăm software adaptat modului în care funcționează afacerea dumneavoastră.",
+    "footerRights": "© {year} Seaneb Technologies Pvt Ltd. Toate drepturile rezervate.",
+    "footerDpiit": "Seaneb Technologies este recunoscută de DPIIT, Guvernul Indiei —",
+    "footerDpiitLink": "Certificat nr. DIPP30161",
+    "footerParent": "Vizitați Seaneb Technologies",
+    "faqTitle": "Întrebări frecvente",
+    "notFoundTitle": "Pagina nu a fost găsită",
+    "notFoundText": "Pagina pe care o căutați nu există sau a fost mutată.",
+    "notFoundCta": "Înapoi la pagina principală"
+  },
+  "home": {
+    "metaTitle": "Dezvoltare software personalizat | Seaneb.Net",
+    "metaDescription": "Software personalizat, aplicații web și mobile, soluții AI și cloud. Ingineri din India care răspund de rezultat, de la idee la lansare.",
+    "pill": "Dezvoltare software personalizat",
+    "titleA": "Software construit în jurul",
+    "titleB": "afacerii dumneavoastră.",
+    "lead": "Seaneb.Net proiectează, dezvoltă și întreține software personalizat — platforme web, aplicații mobile, funcții AI și sisteme cloud — pentru companiile care au depășit limitele soluțiilor standard.",
+    "ctaPrimary": "Discutați proiectul dumneavoastră",
+    "ctaServices": "Descoperiți serviciile",
+    "proof1": "Dețineți 100% din codul sursă",
+    "proof2": "Modele cu preț fix sau echipă dedicată",
+    "proof3": "Parte din Seaneb Technologies Pvt Ltd",
+    "visualLabel": "Ilustrație cu un editor de cod și un panou de implementare pentru un proiect software personalizat.",
+    "float1": "Aplicații web",
+    "float1Sub": "Rapide, accesibile, optimizate SEO",
+    "float2": "Mobile",
+    "float2Sub": "iOS și Android",
+    "float3": "AI",
+    "float3Sub": "Asistenți și automatizare",
+    "float4": "Cloud",
+    "float4Sub": "Sigur și scalabil",
+    "deployLabel": "Implementare în producție",
+    "deployStatus": "Toate verificările au trecut",
+    "servicesEyebrow": "Servicii",
+    "servicesTitle": "Dezvoltare software personalizat, cap-coadă",
+    "servicesLead": "De la primul workshop până la ani de suport, o singură echipă răspunde de întregul ciclu de viață al produsului dumneavoastră.",
+    "whyEyebrow": "De ce Seaneb.Net",
+    "whyTitle": "Parteneri de inginerie, nu simpli executanți",
+    "whyLead": "Lucrăm ca o extensie a echipei dumneavoastră: punem întrebările dificile din timp, vă arătăm progresul în fiecare săptămână și scriem software pe care îl puteți întreține mult după lansare.",
+    "why": [
+      {
+        "title": "Afacerea pe primul loc",
+        "text": "Fiecare funcționalitate este legată de un obiectiv măsurabil — venituri, ore economisite sau mai puține erori — înainte de a scrie o singură linie de cod."
+      },
+      {
+        "title": "Totul vă aparține",
+        "text": "Codul sursă, designul, documentația și conturile cloud sunt ale dumneavoastră. Fără dependență de furnizor, fără licențe ascunse."
+      },
+      {
+        "title": "Securitate din proiectare",
+        "text": "Accesul cu privilegii minime, criptarea datelor, code review-ul și scanarea dependențelor fac parte din fiecare proiect, nu sunt opționale."
+      },
+      {
+        "title": "Livrare transparentă",
+        "text": "Sprinturi scurte, un mediu demo live și un panou comun vă arată mereu ce este gata și ce urmează."
+      },
+      {
+        "title": "Construit să dureze",
+        "text": "Arhitectura curată, testele automate și pipeline-urile CI/CD fac ca software-ul să fie ușor de modificat și ieftin de operat."
+      },
+      {
+        "title": "Fusuri orare compatibile",
+        "text": "Echipa noastră din India programează ore comune de lucru cu clienții din Europa, Golf și nu numai, pentru colaborare în timp real."
+      }
+    ],
+    "processEyebrow": "Cum lucrăm",
+    "processTitle": "Un drum clar de la idee la producție",
+    "processLead": "Un proces verificat în șase pași reduce riscurile și menține vizibile scopul, bugetul și calendarul încă din prima zi.",
+    "process": [
+      {
+        "title": "Descoperire",
+        "text": "Workshopuri pentru a înțelege utilizatorii, obiectivele, constrângerile și indicatorii de succes."
+      },
+      {
+        "title": "Planificare",
+        "text": "Scop, arhitectură, estimări și o foaie de parcurs a lansărilor pe care o puteți aproba."
+      },
+      {
+        "title": "Design",
+        "text": "Wireframe-uri, prototipuri și un sistem UI testat cu utilizatori reali."
+      },
+      {
+        "title": "Dezvoltare",
+        "text": "Sprinturi agile cu demo-uri săptămânale, code review și teste automate."
+      },
+      {
+        "title": "Lansare",
+        "text": "Verificări de securitate, optimizarea performanței și o lansare fără întreruperi."
+      },
+      {
+        "title": "Evoluție",
+        "text": "Monitorizare, suport și îmbunătățire continuă după punerea în funcțiune."
+      }
+    ],
+    "industriesEyebrow": "Industrii",
+    "industriesTitle": "Cunoașterea domeniului accelerează livrarea",
+    "industriesLead": "Dezvoltăm software pentru afaceri reglementate, cu volume mari de date sau orientate spre clienți, din numeroase sectoare.",
+    "techEyebrow": "Tehnologii",
+    "techTitle": "Tehnologii moderne și verificate",
+    "techLead": "Alegem instrumentele în funcție de mentenabilitatea pe termen lung, disponibilitatea specialiștilor și costul total — nu după modă.",
+    "modelsEyebrow": "Modele de colaborare",
+    "modelsTitle": "Lucrați cu noi în modul care vi se potrivește",
+    "modelsLead": "Începeți cu o etapă de descoperire la preț fix, extindeți-vă cu o echipă dedicată sau alegeți flexibilitatea modelului time & materials.",
+    "faqEyebrow": "Întrebări frecvente",
+    "faq": [
+      {
+        "q": "Ce înseamnă dezvoltarea de software personalizat?",
+        "a": "Dezvoltarea de software personalizat este procesul de proiectare, construire și întreținere a unui software creat pentru utilizatorii, fluxurile de lucru și obiectivele specifice ale unei organizații, în loc să adaptați un produs generic, standard."
+      },
+      {
+        "q": "Cât costă un software personalizat?",
+        "a": "Costul depinde de scop, complexitate, integrări și dimensiunea echipei. După o scurtă etapă de descoperire, oferim o ofertă la preț fix pentru lucrări clar definite sau un tarif lunar pentru o echipă dedicată. Începem întotdeauna cu cea mai mică versiune care aduce valoare."
+      },
+      {
+        "q": "Cât durează dezvoltarea unei aplicații?",
+        "a": "Un produs minim viabil (MVP) bine delimitat durează de regulă între 8 și 16 săptămâni. Platformele mai mari sunt livrate în etape, cu versiuni utilizabile la câteva săptămâni, nu printr-o singură lansare de amploare."
+      },
+      {
+        "q": "Cui îi aparține codul sursă?",
+        "a": "Dumneavoastră. La plata integrală, toată proprietatea intelectuală, codul sursă, designul și documentația vă sunt transferate, iar codul se află în depozite pe care le controlați."
+      },
+      {
+        "q": "Semnați un acord de confidențialitate (NDA)?",
+        "a": "Da. Semnăm cu plăcere un acord de confidențialitate înainte să ne împărtășiți detalii confidențiale despre ideea sau afacerea dumneavoastră."
+      },
+      {
+        "q": "Puteți lucra cu echipa sau sistemul nostru existent?",
+        "a": "Da. Extindem frecvent echipe interne, preluăm baze de cod existente și modernizăm sau integrăm sisteme legacy fără a vă opri activitatea."
+      }
+    ],
+    "ctaTitle": "Aveți o idee de software? Să o transformăm în realitate.",
+    "ctaLead": "Spuneți-ne ce doriți să construiți. Un inginer — nu un agent de vânzări — vă va răspunde cu întrebări, opțiuni și pașii următori.",
+    "ctaButton": "Scrieți la hello@seaneb.net",
+    "ctaSecondary": "Angajați programatori"
+  },
+  "services": {
+    "metaTitle": "Serviciile noastre: web, mobil, AI și cloud | Seaneb.Net",
+    "metaDescription": "Servicii Seaneb.Net: software personalizat, aplicații web și mobile, AI și ML, cloud și DevOps, design UI/UX, software enterprise, QA și modernizare.",
+    "eyebrow": "Servicii",
+    "title": "Servicii de dezvoltare software personalizat",
+    "lead": "Alegeți un singur serviciu sau lăsați o singură echipă să acopere strategia, designul, dezvoltarea, testarea și suportul pentru întregul produs.",
+    "offeringsTitle": "Ce livrăm",
+    "outcomesTitle": "Ce obțineți",
+    "relatedTitle": "Servicii conexe",
+    "items": [
+      {
+        "slug": "custom-software-development",
+        "icon": "code",
+        "name": "Dezvoltare software personalizat",
+        "short": "Aplicații de business create pe măsură, care automatizează fluxurile de lucru și se potrivesc modului real în care lucrează echipele dumneavoastră.",
+        "metaTitle": "Servicii de dezvoltare software personalizat | Seaneb.Net",
+        "metaDescription": "Software la comandă pentru startupuri și companii: cerințe, arhitectură, dezvoltare, testare și suport. Codul vă aparține. Solicitați o consultanță gratuită.",
+        "intro": "Software-ul standard obligă afacerea dumneavoastră să se adapteze la el. Noi construim software care se adaptează afacerii dumneavoastră — de la instrumente interne și portaluri pentru clienți până la produse SaaS complete.",
+        "offerings": [
+          {
+            "title": "Descoperirea produsului",
+            "text": "Cercetarea utilizatorilor, cerințe și o foaie de parcurs prioritizată înainte de începerea dezvoltării."
+          },
+          {
+            "title": "Arhitectură software",
+            "text": "Arhitecturi scalabile și sigure, cu microservicii sau un monolit bine structurat — în funcție de ce se potrivește."
+          },
+          {
+            "title": "Dezvoltare de produse SaaS",
+            "text": "Platforme multi-tenant cu abonamente, roluri, facturare și analiză de date."
+          },
+          {
+            "title": "Instrumente interne și portaluri",
+            "text": "Dashboarduri, sisteme de back-office și portaluri pentru clienți sau parteneri."
+          },
+          {
+            "title": "Automatizarea fluxurilor de lucru",
+            "text": "Înlocuiți foile de calcul și pașii manuali cu procese fiabile și auditabile."
+          },
+          {
+            "title": "Integrări cu terți",
+            "text": "Conectăm procesatori de plăți, ERP-uri, CRM-uri, hărți, servicii de mesagerie și API-uri guvernamentale."
+          }
+        ],
+        "outcomes": [
+          "Software care se potrivește exact procesului dumneavoastră",
+          "Costuri operaționale mai mici prin automatizare",
+          "Proprietate deplină asupra codului și datelor",
+          "O foaie de parcurs care crește odată cu afacerea"
+        ],
+        "faq": [
+          {
+            "q": "Când ar trebui să aleg software personalizat în locul unui produs standard?",
+            "a": "Alegeți software personalizat atunci când procesul dumneavoastră este un avantaj competitiv, când costurile de licențiere cresc cu fiecare utilizator sau când aveți nevoie de integrări și control asupra datelor pe care soluțiile gata făcute nu le pot oferi."
+          },
+          {
+            "q": "Dezvoltați MVP-uri pentru startupuri?",
+            "a": "Da. Ajutăm fondatorii să definească cel mai mic produs valoros, îl construim rapid și îl proiectăm astfel încât să poată scala după atingerea product–market fit."
+          },
+          {
+            "q": "Ce tehnologii folosiți?",
+            "a": "De obicei TypeScript, React, Node.js, Python, .NET sau Java pe AWS, Azure sau Google Cloud — alese în funcție de echipa, bugetul și mentenanța pe termen lung."
+          }
+        ]
+      },
+      {
+        "slug": "web-application-development",
+        "icon": "globe",
+        "name": "Dezvoltare aplicații web",
+        "short": "Aplicații web, portaluri și aplicații web progresive rapide, sigure și optimizate SEO, care scalează odată cu cererea.",
+        "metaTitle": "Dezvoltare aplicații web personalizate | Seaneb.Net",
+        "metaDescription": "Dezvoltare de aplicații web personalizate cu React, Next.js, Astro, Node.js și Python. Aplicații și portaluri web rapide, accesibile, sigure și optimizate SEO.",
+        "intro": "Aplicația web este adesea primul și cel mai frecvent punct de contact al clienților cu brandul dumneavoastră. Construim aplicații web care se încarcă rapid, se poziționează bine în căutări și rămân fiabile sub trafic real.",
+        "offerings": [
+          {
+            "title": "Portaluri și dashboarduri web",
+            "text": "Portaluri bazate pe roluri pentru clienți, parteneri și angajați, cu date în timp real."
+          },
+          {
+            "title": "Aplicații web progresive",
+            "text": "Aplicații instalabile, care funcționează și offline, pe orice dispozitiv, dintr-o singură bază de cod."
+          },
+          {
+            "title": "Site-uri de prezentare și marketing",
+            "text": "Site-uri multilingve, de înaltă performanță, cu date structurate și Core Web Vitals în zona verde."
+          },
+          {
+            "title": "Platforme de e-commerce",
+            "text": "Magazine online personalizate, marketplace-uri și headless commerce cu checkout securizat."
+          },
+          {
+            "title": "Dezvoltare API și backend",
+            "text": "API-uri REST și GraphQL robuste, autentificare și procesare în fundal."
+          },
+          {
+            "title": "Accesibilitate și performanță",
+            "text": "Interfețe aliniate la WCAG și bugete de performanță integrate în proces."
+          }
+        ],
+        "outcomes": [
+          "Pagini rapide care convertesc și se poziționează bine",
+          "Experiențe accesibile pentru fiecare utilizator",
+          "API-uri sigure și bine documentate",
+          "Infrastructură care scalează odată cu traficul"
+        ],
+        "faq": [
+          {
+            "q": "Cu ce framework-uri web lucrați?",
+            "a": "React, Next.js, Astro, Vue și Angular pe front-end, iar pe back-end Node.js, Python (Django, FastAPI), .NET, Java (Spring) și PHP (Laravel)."
+          },
+          {
+            "q": "Aplicația mea web va fi optimizată SEO?",
+            "a": "Da. Folosim randare pe server sau statică, HTML semantic, date structurate, URL-uri curate, sitemap-uri și încărcare rapidă pentru a ajuta motoarele de căutare să vă indexeze conținutul."
+          },
+          {
+            "q": "Puteți reproiecta sau reconstrui un site existent?",
+            "a": "Da. Audităm site-ul actual, păstrăm pozițiile în căutări prin redirecționări corecte și migrăm conținutul pe o platformă mai rapidă și mai ușor de administrat."
+          }
+        ]
+      },
+      {
+        "slug": "mobile-app-development",
+        "icon": "phone",
+        "name": "Dezvoltare aplicații mobile",
+        "short": "Aplicații iOS și Android native și cross-platform, cu UX rafinat și backend fiabil.",
+        "metaTitle": "Dezvoltare aplicații mobile iOS și Android | Seaneb.Net",
+        "metaDescription": "Dezvoltare aplicații mobile iOS, Android și cross-platform cu Flutter, React Native, Swift și Kotlin. De la design UX la lansarea în App Store și Google Play.",
+        "intro": "Proiectăm și dezvoltăm aplicații mobile pe care oamenii le păstrează pe telefon — rapide, intuitive și fiabile — și ne ocupăm de tot, de la API-urile de backend până la aprobarea în magazine.",
+        "offerings": [
+          {
+            "title": "Aplicații cross-platform",
+            "text": "Aplicații Flutter și React Native cu o singură bază de cod pentru iOS și Android."
+          },
+          {
+            "title": "iOS și Android nativ",
+            "text": "Aplicații Swift și Kotlin atunci când aveți nevoie de performanță maximă sau de acces profund la funcțiile dispozitivului."
+          },
+          {
+            "title": "Design UX și UI mobil",
+            "text": "Design adaptat fiecărei platforme, prototipuri și teste de utilizabilitate."
+          },
+          {
+            "title": "Backend și API-uri",
+            "text": "API-uri securizate, notificări push, plăți, hărți și sincronizare în timp real."
+          },
+          {
+            "title": "Lansare în magazinele de aplicații",
+            "text": "Pagini de prezentare în magazine, verificări de conformitate, managementul versiunilor și lansări graduale."
+          },
+          {
+            "title": "Mentenanță și actualizări de sistem",
+            "text": "Monitorizarea erorilor, analiză de date și actualizări pentru noile versiuni iOS și Android."
+          }
+        ],
+        "outcomes": [
+          "O singură echipă pentru aplicație, backend și design",
+          "Lansare mai rapidă pe piață datorită codului comun",
+          "Aprobări și lansări fără probleme în magazine",
+          "Aplicații compatibile cu noile versiuni de sistem de operare"
+        ],
+        "faq": [
+          {
+            "q": "Ar trebui să dezvolt o aplicație nativă sau cross-platform?",
+            "a": "Varianta cross-platform (Flutter sau React Native) se potrivește majorității aplicațiilor de business și reduce costurile. Dezvoltarea nativă este mai potrivită pentru aplicațiile cu grafică intensă sau acces profund la hardware. Vă recomandăm soluția în funcție de funcționalități și buget."
+          },
+          {
+            "q": "Publicați aplicații în App Store și Google Play?",
+            "a": "Da. Pregătim paginile din magazine și ne ocupăm de trimitere, de feedbackul din procesul de verificare și de lansare, folosind propriile dumneavoastră conturi de dezvoltator."
+          },
+          {
+            "q": "Puteți adăuga funcționalități unei aplicații existente?",
+            "a": "Da. Analizăm codul existent, îl stabilizăm dacă este necesar și apoi continuăm dezvoltarea."
+          }
+        ]
+      },
+      {
+        "slug": "ai-ml-development",
+        "icon": "spark",
+        "name": "AI și Machine Learning",
+        "short": "Asistenți AI generativi, automatizare inteligentă și modele predictive care rezolvă probleme reale de business.",
+        "metaTitle": "Servicii de dezvoltare AI și Machine Learning | Seaneb.Net",
+        "metaDescription": "Dezvoltare AI personalizată: asistenți AI generativi, RAG, procesarea documentelor, computer vision și analiză predictivă, construite în condiții de securitate.",
+        "intro": "AI-ul este util atunci când este conectat la datele și fluxurile dumneavoastră de lucru. Construim funcții AI practice — cu evaluare clară, controale de confidențialitate și supraveghere umană — care aduc rezultate măsurabile.",
+        "offerings": [
+          {
+            "title": "Asistenți AI generativi",
+            "text": "Experiențe de chat și copilot bazate pe propriile dumneavoastră documente și sisteme."
+          },
+          {
+            "title": "Retrieval-augmented generation (RAG)",
+            "text": "Căutare și răspunsuri la întrebări pe baza de cunoștințe proprie, cu citarea surselor."
+          },
+          {
+            "title": "Procesarea inteligentă a documentelor",
+            "text": "Extragerea datelor din facturi, formulare și contracte și direcționarea lor automată."
+          },
+          {
+            "title": "Analiză predictivă",
+            "text": "Prognozarea cererii, a pierderii clienților sau a riscului cu modele de machine learning."
+          },
+          {
+            "title": "Computer vision",
+            "text": "Analiză de imagini și video pentru inspecție, numărare și recunoaștere."
+          },
+          {
+            "title": "Integrare AI și MLOps",
+            "text": "Implementarea, monitorizarea și evaluarea în siguranță a modelelor în produsele existente."
+          }
+        ],
+        "outcomes": [
+          "Ore de muncă manuală automatizate",
+          "Răspunsuri bazate pe propriile dumneavoastră date",
+          "Confidențialitate și controale de acces din proiectare",
+          "Acuratețe măsurată înainte și după lansare"
+        ],
+        "faq": [
+          {
+            "q": "Datele mele sunt în siguranță atunci când folosesc AI?",
+            "a": "Proiectăm funcțiile AI astfel încât datele sensibile să rămână la furnizori aprobați sau în propriul dumneavoastră cloud, cu controale de acces, jurnalizare și acorduri care împiedică folosirea datelor pentru antrenarea modelelor publice."
+          },
+          {
+            "q": "Cum măsurați dacă o funcție AI funcționează?",
+            "a": "Înainte de dezvoltare, construim un set de evaluare din exemple reale și urmărim în raport cu acesta acuratețea, costul și timpul de răspuns pe tot parcursul proiectului."
+          },
+          {
+            "q": "Putem adăuga AI în software-ul nostru existent?",
+            "a": "Da. Cea mai mare parte a proiectelor noastre AI adaugă asistenți, automatizări sau predicții în aplicațiile pe care clienții noștri le folosesc deja."
+          }
+        ]
+      },
+      {
+        "slug": "cloud-devops",
+        "icon": "cloud",
+        "name": "Cloud și DevOps",
+        "short": "Arhitectură cloud, migrare, CI/CD și infrastructure as code pentru sisteme fiabile și eficiente ca cost.",
+        "metaTitle": "Servicii Cloud și DevOps — AWS, Azure, GCP | Seaneb.Net",
+        "metaDescription": "Consultanță cloud, migrare și DevOps: arhitectură AWS, Azure și Google Cloud, Kubernetes, CI/CD, infrastructure as code, monitorizare și optimizarea costurilor.",
+        "intro": "O infrastructură bună este invizibilă: lansările sunt de rutină, întreruperile sunt rare, iar factura are sens. Proiectăm, migrăm și operăm medii cloud care funcționează exact așa.",
+        "offerings": [
+          {
+            "title": "Arhitectură cloud",
+            "text": "Arhitecturi sigure și bine gândite pe AWS, Microsoft Azure și Google Cloud."
+          },
+          {
+            "title": "Migrare în cloud",
+            "text": "Mutarea aplicațiilor și datelor din infrastructura proprie sau din alte cloud-uri, cu întreruperi minime."
+          },
+          {
+            "title": "Pipeline-uri CI/CD",
+            "text": "Build, testare și implementare automate, astfel încât fiecare modificare să poată fi lansată în siguranță."
+          },
+          {
+            "title": "Containere și Kubernetes",
+            "text": "Configurări Docker și Kubernetes dimensionate corect pentru volumul dumneavoastră de lucru."
+          },
+          {
+            "title": "Infrastructure as code",
+            "text": "Terraform și instrumente similare pentru medii reproductibile și ușor de verificat."
+          },
+          {
+            "title": "Monitorizare și controlul costurilor",
+            "text": "Observabilitate, alerte și analize periodice ale costurilor pentru eliminarea risipei."
+          }
+        ],
+        "outcomes": [
+          "Lansări mai rapide și mai sigure",
+          "Disponibilitate mai mare și recuperare mai rapidă",
+          "Costuri cloud previzibile și optimizate",
+          "Infrastructură documentată, pe care echipa dumneavoastră o poate prelua"
+        ],
+        "faq": [
+          {
+            "q": "Ce furnizori de cloud acceptați?",
+            "a": "Lucrăm cu Amazon Web Services, Microsoft Azure și Google Cloud, precum și cu platforme mai simple acolo unde acestea se potrivesc mai bine."
+          },
+          {
+            "q": "Puteți reduce costurile noastre de cloud?",
+            "a": "De multe ori, da. Analizăm utilizarea, redimensionăm resursele, adăugăm autoscalare și folosim capacitate rezervată sau spot acolo unde este cazul."
+          },
+          {
+            "q": "Oferiți suport DevOps continuu?",
+            "a": "Da. Putem administra mediile, implementările și monitorizarea printr-un plan lunar de suport."
+          }
+        ]
+      },
+      {
+        "slug": "ui-ux-design",
+        "icon": "pen",
+        "name": "Design UI/UX",
+        "short": "Design de produs bazat pe cercetare, prototipuri și design systems care fac software-ul complex ușor de folosit.",
+        "metaTitle": "Design UI/UX pentru aplicații web și mobile | Seaneb.Net",
+        "metaDescription": "Cercetare cu utilizatorii, strategie UX, wireframe-uri, prototipuri, design UI și design systems pentru web și mobil. Design accesibil, care convertește.",
+        "intro": "Utilizabilitatea decide dacă oamenii vă adoptă software-ul. Designerii noștri lucrează alături de ingineri pentru a crea interfețe clare, accesibile și realiste din punct de vedere tehnic.",
+        "offerings": [
+          {
+            "title": "Cercetare cu utilizatorii",
+            "text": "Interviuri, analiza datelor de utilizare și maparea parcursului pentru a identifica problemele reale."
+          },
+          {
+            "title": "Arhitectura informației",
+            "text": "Structuri de navigare și de conținut care îi ajută pe utilizatori să găsească ce au nevoie."
+          },
+          {
+            "title": "Wireframe-uri și prototipuri",
+            "text": "Prototipuri interactive pentru validarea ideilor înainte de dezvoltare."
+          },
+          {
+            "title": "Design vizual UI",
+            "text": "Interfețe moderne, în acord cu brandul, pentru web, mobil și dashboarduri."
+          },
+          {
+            "title": "Design systems",
+            "text": "Componente și design tokens reutilizabile, folosite în comun de designeri și programatori."
+          },
+          {
+            "title": "Audituri de accesibilitate",
+            "text": "Verificări de contrast, navigare cu tastatura și cititoare de ecran conform ghidurilor WCAG."
+          }
+        ],
+        "outcomes": [
+          "Adopție și conversie mai mari",
+          "Mai puține solicitări de suport",
+          "Design consecvent în toate produsele",
+          "Dezvoltare mai rapidă cu componente gata pregătite"
+        ],
+        "faq": [
+          {
+            "q": "Doar proiectați sau și dezvoltați?",
+            "a": "Ambele. Ne puteți angaja doar pentru design, dar proiectele decurg cel mai bine atunci când aceeași echipă proiectează și dezvoltă."
+          },
+          {
+            "q": "Ce instrumente de design folosiți?",
+            "a": "În principal Figma pentru design și prototipare, cu design tokens exportate pentru utilizare în cod."
+          },
+          {
+            "q": "Puteți îmbunătăți UX-ul unui produs existent?",
+            "a": "Da. Începem cu un audit UX, prioritizăm cele mai mari puncte de fricțiune și le reproiectăm pas cu pas."
+          }
+        ]
+      },
+      {
+        "slug": "enterprise-software",
+        "icon": "building",
+        "name": "Software enterprise, ERP și CRM",
+        "short": "ERP, CRM și automatizarea proceselor de business adaptate operațiunilor dumneavoastră și integrate cu datele existente.",
+        "metaTitle": "Software enterprise, ERP și CRM personalizat | Seaneb.Net",
+        "metaDescription": "Dezvoltare ERP, CRM și aplicații enterprise personalizate: stocuri, vânzări, HR, financiar și automatizarea fluxurilor, integrate cu sistemele existente.",
+        "intro": "Suitele ERP și CRM generice costă adesea mai mult de personalizat decât ar costa construirea a ceea ce vă trebuie. Construim software enterprise în jurul operațiunilor dumneavoastră și îl conectăm cu instrumentele pe care vă bazați deja.",
+        "offerings": [
+          {
+            "title": "ERP personalizat",
+            "text": "Stocuri, achiziții, producție, financiar și raportare într-un singur sistem."
+          },
+          {
+            "title": "CRM personalizat",
+            "text": "Lead-uri, pipeline de vânzări, serviciu clienți și automatizare de marketing."
+          },
+          {
+            "title": "Instrumente HR și de personal",
+            "text": "Fluxuri pentru pontaj, date pentru salarizare, personal de teren și recrutare."
+          },
+          {
+            "title": "Automatizarea proceselor de business",
+            "text": "Fluxuri de aprobare, notificări și generare de documente."
+          },
+          {
+            "title": "Raportare și BI",
+            "text": "Dashboarduri și rapoarte care transformă datele operaționale în decizii."
+          },
+          {
+            "title": "Integrare de sisteme",
+            "text": "Conectăm contabilitatea, e-commerce-ul, logistica și bazele de date legacy."
+          }
+        ],
+        "outcomes": [
+          "O singură sursă de adevăr pentru operațiuni",
+          "Fără surprize legate de licențe per utilizator",
+          "Procese care se potrivesc modului în care lucrați",
+          "Vizibilitate în timp real pentru management"
+        ],
+        "faq": [
+          {
+            "q": "Este un ERP personalizat mai bun decât SAP, Odoo sau Dynamics?",
+            "a": "Nu întotdeauna. ERP-urile standard sunt excelente pentru procese standard. Un ERP personalizat merită atunci când fluxurile dumneavoastră sunt unice sau când costurile de licențiere și personalizare continuă să crească. Vă spunem sincer ce variantă vi se potrivește."
+          },
+          {
+            "q": "Vă puteți integra cu software-ul nostru de contabilitate?",
+            "a": "Da. Ne integrăm cu sisteme populare de contabilitate, plăți și taxe prin API-urile acestora sau prin schimb securizat de date."
+          },
+          {
+            "q": "Cum migrați datele din sistemele vechi?",
+            "a": "Mapăm, curățăm și migrăm datele în etape repetate în prealabil, validând totalurile și înregistrările înainte de trecerea la noul sistem."
+          }
+        ]
+      },
+      {
+        "slug": "qa-testing",
+        "icon": "check",
+        "name": "Testare software și QA",
+        "short": "Testare manuală și automată pentru funcționalitate, performanță, securitate și accesibilitate.",
+        "metaTitle": "Servicii de testare software și QA | Seaneb.Net",
+        "metaDescription": "Testare software și QA: teste manuale și automate, end-to-end, API, de performanță, securitate și accesibilitate pentru aplicații web și mobile.",
+        "intro": "Erorile descoperite de utilizatori sunt cele mai costisitoare. Inginerii noștri QA integrează calitatea în fiecare sprint, astfel încât lansările să fie previzibile, iar clienții să aibă încredere în produsul dumneavoastră.",
+        "offerings": [
+          {
+            "title": "Strategie de testare",
+            "text": "Planuri bazate pe risc, care concentrează efortul acolo unde erorile contează cel mai mult."
+          },
+          {
+            "title": "Automatizarea testelor",
+            "text": "Teste end-to-end, de API și unitare care rulează în pipeline-ul CI."
+          },
+          {
+            "title": "Testare manuală și exploratorie",
+            "text": "Testare umană pe browsere, dispozitive și scenarii reale."
+          },
+          {
+            "title": "Testare de performanță",
+            "text": "Teste de încărcare și de stres care scot la iveală blocajele înainte de lansare."
+          },
+          {
+            "title": "Testare de securitate",
+            "text": "Scanare de vulnerabilități și verificări conform OWASP Top 10."
+          },
+          {
+            "title": "Testare de accesibilitate",
+            "text": "Audituri pentru navigarea cu tastatura, cititoare de ecran și contrastul culorilor."
+          }
+        ],
+        "outcomes": [
+          "Mai puține incidente în producție",
+          "Lansări mai rapide, făcute cu încredere",
+          "Acoperire cu teste măsurabilă",
+          "O experiență mai bună pentru fiecare utilizator"
+        ],
+        "faq": [
+          {
+            "q": "Puteți testa software dezvoltat de altă echipă?",
+            "a": "Da. Oferim QA independent pentru aplicații dezvoltate intern sau de alți furnizori."
+          },
+          {
+            "q": "Ce instrumente de automatizare folosiți?",
+            "a": "Playwright, Cypress, Selenium, Appium, Postman și k6, în funcție de platformă."
+          },
+          {
+            "q": "Furnizați rapoarte de testare?",
+            "a": "Da. Fiecare ciclu se încheie cu rapoarte clare privind defectele, severitatea, pașii de reproducere și acoperirea."
+          }
+        ]
+      },
+      {
+        "slug": "software-modernization",
+        "icon": "refresh",
+        "name": "Modernizare și suport",
+        "short": "Modernizăm sisteme legacy, preluăm baze de cod existente și menținem software-ul critic în funcțiune fără probleme.",
+        "metaTitle": "Modernizare software legacy și mentenanță | Seaneb.Net",
+        "metaDescription": "Modernizarea aplicațiilor legacy, preluare de cod, refactorizare, migrare în cloud, mentenanță și suport software pe termen lung, cu niveluri de servicii clare.",
+        "intro": "Multe afaceri încă funcționează pe software vechi, dar modificarea lui devine tot mai dificilă și mai riscantă. Modernizăm pas cu pas și oferim suport pentru sistemele active, astfel încât nimic să nu se strice pe parcurs.",
+        "offerings": [
+          {
+            "title": "Audit și preluare de cod",
+            "text": "Evaluăm calitatea codului, securitatea și riscurile, apoi preluăm proiectul în siguranță."
+          },
+          {
+            "title": "Refactorizare",
+            "text": "Îmbunătățim structura și acoperirea cu teste fără a schimba comportamentul."
+          },
+          {
+            "title": "Migrare pe platforme moderne",
+            "text": "Trecerea de la framework-uri sau servere învechite la tehnologii moderne, cu suport activ."
+          },
+          {
+            "title": "Modernizarea bazelor de date",
+            "text": "Actualizăm, optimizăm și migrăm bazele de date fără pierderi de date."
+          },
+          {
+            "title": "Mentenanță și suport",
+            "text": "Remedieri de erori, patch-uri de securitate, actualizări de dependențe și mici îmbunătățiri."
+          },
+          {
+            "title": "Optimizarea performanței",
+            "text": "Identificăm și remediem paginile, interogările și procesele lente."
+          }
+        ],
+        "outcomes": [
+          "Risc tehnic redus",
+          "Costuri de mentenanță mai mici",
+          "Sisteme pe tehnologii cu suport activ",
+          "Un partener disponibil atunci când contează"
+        ],
+        "faq": [
+          {
+            "q": "Puteți lucra pe software scris de altcineva?",
+            "a": "Da. Începem cu un audit de cod, documentăm ce găsim și stabilizăm sistemul înainte de a adăuga funcționalități noi."
+          },
+          {
+            "q": "Trebuie să rescriem totul?",
+            "a": "Rareori. De obicei modernizăm incremental, înlocuind mai întâi părțile cele mai riscante, în timp ce sistemul continuă să funcționeze."
+          },
+          {
+            "q": "Ce include un plan de suport?",
+            "a": "Monitorizare, remedieri de erori, actualizări de securitate și un număr lunar de ore pentru îmbunătățiri, cu timpi de răspuns conveniți."
+          }
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "metaTitle": "Industrii — software personalizat pe sectoare | Seaneb.Net",
+    "metaDescription": "Software personalizat pentru sănătate, fintech, retail și e-commerce, educație, logistică, producție, imobiliare și turism. Dezvoltare cu expertiză de domeniu.",
+    "eyebrow": "Industrii",
+    "title": "Software personalizat pentru industria dumneavoastră",
+    "lead": "Fiecare sector are propriile reguli, utilizatori și date. Aducem soluții care și-au dovedit eficiența și le adaptăm afacerii dumneavoastră.",
+    "examples": "Soluții tipice",
+    "items": [
+      {
+        "icon": "health",
+        "name": "Sănătate",
+        "text": "Software sigur, cu accent pe confidențialitate, pentru clinici, laboratoare și startupuri din domeniul sănătății.",
+        "examples": [
+          "Portaluri pentru pacienți și telemedicină",
+          "Programări și managementul clinicii",
+          "Fluxuri pentru laboratoare și diagnostic"
+        ]
+      },
+      {
+        "icon": "bank",
+        "name": "Fintech și BFSI",
+        "text": "Sisteme fiabile și auditabile pentru creditori, asigurători și companii de plăți.",
+        "examples": [
+          "Acordare de credite și KYC",
+          "Integrări de plăți și portofele digitale",
+          "Dashboarduri de risc și conformitate"
+        ]
+      },
+      {
+        "icon": "cart",
+        "name": "Retail și e-commerce",
+        "text": "Platforme de comerț care conectează vânzările online cu cele din magazine.",
+        "examples": [
+          "Magazine online și marketplace-uri personalizate",
+          "Managementul stocurilor și comenzilor",
+          "Loialitate și personalizare"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "Educație și e-learning",
+        "text": "Platforme de învățare pentru școli, universități și furnizori de formare.",
+        "examples": [
+          "Sisteme de management al învățării (LMS)",
+          "Evaluări online",
+          "Managementul studenților și taxelor"
+        ]
+      },
+      {
+        "icon": "truck",
+        "name": "Logistică și lanț de aprovizionare",
+        "text": "Vizibilitate și automatizare de la depozit până la ușa clientului.",
+        "examples": [
+          "Urmărirea flotei și a livrărilor",
+          "Managementul depozitelor",
+          "Planificarea rutelor"
+        ]
+      },
+      {
+        "icon": "factory",
+        "name": "Producție",
+        "text": "Instrumente digitale care conectează linia de producție cu managementul.",
+        "examples": [
+          "Planificarea producției",
+          "Aplicații pentru inspecția calității",
+          "Dashboarduri IoT și pentru utilaje"
+        ]
+      },
+      {
+        "icon": "home",
+        "name": "Imobiliare și construcții",
+        "text": "Software pentru dezvoltatori imobiliari, agenți și echipe de proiect.",
+        "examples": [
+          "Portaluri imobiliare și CRM",
+          "Managementul proiectelor și șantierelor",
+          "Aplicații pentru chiriași și administrarea clădirilor"
+        ]
+      },
+      {
+        "icon": "plane",
+        "name": "Turism și ospitalitate",
+        "text": "Experiențe de rezervare și pentru oaspeți care funcționează pe toate canalele.",
+        "examples": [
+          "Motoare de rezervare",
+          "Managementul hotelurilor și restaurantelor",
+          "Aplicații mobile pentru oaspeți"
+        ]
+      }
+    ]
+  },
+  "technologies": {
+    "metaTitle": "Tehnologii folosite — stack software | Seaneb.Net",
+    "metaDescription": "Lucrăm cu React, Next.js, Astro, Node.js, Python, .NET, Java, Flutter, Swift, Kotlin, AWS, Azure, Google Cloud, Kubernetes, PostgreSQL și instrumente AI.",
+    "eyebrow": "Tehnologii",
+    "title": "Stack-ul nostru tehnologic",
+    "lead": "Nu suntem legați de o anumită tehnologie, dar avem opinii clare: recomandăm instrumente mature, bine susținute, pentru care viitoarea dumneavoastră echipă poate găsi ușor specialiști.",
+    "groups": [
+      {
+        "key": "frontend",
+        "name": "Front-end"
+      },
+      {
+        "key": "backend",
+        "name": "Back-end"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobil"
+      },
+      {
+        "key": "cloud",
+        "name": "Cloud și DevOps"
+      },
+      {
+        "key": "data",
+        "name": "Date și AI"
+      },
+      {
+        "key": "db",
+        "name": "Baze de date"
+      },
+      {
+        "key": "qa",
+        "name": "Testare"
+      },
+      {
+        "key": "cms",
+        "name": "CMS și comerț"
+      }
+    ],
+    "principlesTitle": "Cum alegem tehnologia",
+    "principles": [
+      {
+        "title": "Potrivită scopului",
+        "text": "Cel mai simplu stack care răspunde cerințelor de performanță, securitate și scalare."
+      },
+      {
+        "title": "Suport pe termen lung",
+        "text": "Servicii open-source și cloud mature, întreținute activ."
+      },
+      {
+        "title": "Specialiști ușor de găsit",
+        "text": "Tehnologii populare, astfel încât să nu depindeți niciodată de un singur furnizor."
+      }
+    ]
+  },
+  "hire": {
+    "metaTitle": "Angajați programatori dedicați din India | Seaneb.Net",
+    "metaDescription": "Programatori și echipe dedicate: React, Node.js, Python, .NET, Java, Flutter, DevOps, QA și UI/UX. Modele flexibile, cu proprietate deplină asupra codului.",
+    "eyebrow": "Angajați programatori",
+    "title": "Angajați programatori și echipe dedicate",
+    "lead": "Extindeți-vă echipa cu ingineri experimentați care lucrează cu instrumentele dumneavoastră, în sprinturile dumneavoastră și în orele comune de lucru — coordonați de Seaneb.Net.",
+    "rolesTitle": "Programatori pe care îi puteți angaja",
+    "roles": [
+      {
+        "name": "Programatori front-end",
+        "stack": "React, Next.js, Vue, Angular, Astro"
+      },
+      {
+        "name": "Programatori back-end",
+        "stack": "Node.js, Python, .NET, Java, PHP"
+      },
+      {
+        "name": "Programatori full-stack",
+        "stack": "TypeScript, React și Node.js"
+      },
+      {
+        "name": "Programatori mobile",
+        "stack": "Flutter, React Native, Swift, Kotlin"
+      },
+      {
+        "name": "Ingineri AI și de date",
+        "stack": "Python, API-uri LLM, RAG, pipeline-uri ML"
+      },
+      {
+        "name": "Ingineri DevOps",
+        "stack": "AWS, Azure, GCP, Docker, Kubernetes, Terraform"
+      },
+      {
+        "name": "Ingineri QA",
+        "stack": "Playwright, Cypress, Appium, k6"
+      },
+      {
+        "name": "Designeri UI/UX",
+        "stack": "Figma, prototipare, design systems"
+      }
+    ],
+    "modelsTitle": "Modele de colaborare",
+    "models": [
+      {
+        "name": "Preț fix",
+        "best": "Ideal pentru un scop bine definit",
+        "text": "Scop, termen și preț agreate. Ideal pentru MVP-uri, etape de descoperire și proiecte clar specificate.",
+        "points": [
+          "Buget previzibil",
+          "Plăți pe etape",
+          "Solicitări de modificare gestionate transparent"
+        ]
+      },
+      {
+        "name": "Echipă dedicată",
+        "best": "Ideal pentru produse pe termen lung",
+        "text": "O echipă cu normă întreagă care lucrează exclusiv la produsul dumneavoastră și crește odată cu foaia de parcurs.",
+        "points": [
+          "Tarif lunar per inginer",
+          "Comunicare directă cu echipa",
+          "Extindere sau reducere cu preaviz"
+        ]
+      },
+      {
+        "name": "Time & materials",
+        "best": "Ideal pentru cerințe în schimbare",
+        "text": "Plătiți orele efectiv lucrate, cu flexibilitate deplină de a schimba prioritățile.",
+        "points": [
+          "Pontaje detaliate",
+          "Începere rapidă",
+          "Ideal pentru suport și iterații"
+        ]
+      }
+    ],
+    "stepsTitle": "Cum funcționează angajarea",
+    "steps": [
+      {
+        "title": "Spuneți-ne de ce aveți nevoie",
+        "text": "Precizați competențele, nivelul de experiență și durata de care aveți nevoie."
+      },
+      {
+        "title": "Cunoașteți inginerii",
+        "text": "Intervievați programatorii selectați și verificați dacă se potrivesc."
+      },
+      {
+        "title": "Începeți cu un sprint de probă",
+        "text": "Porniți cu o scurtă perioadă de probă pentru a confirma că colaborarea funcționează."
+      },
+      {
+        "title": "Extindeți-vă cu încredere",
+        "text": "Adăugați oameni sau competențe pe măsură ce foaia de parcurs crește."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Despre Seaneb.Net — o companie Seaneb Technologies",
+    "metaDescription": "Seaneb.Net este divizia de dezvoltare software personalizat a Seaneb Technologies Pvt Ltd, din Anand, Gujarat, India, cu clienți din întreaga lume.",
+    "eyebrow": "Despre noi",
+    "title": "Software personalizat, de la echipa din spatele Seaneb",
+    "lead": "Seaneb.Net este divizia de dezvoltare software personalizat a Seaneb Technologies Pvt Ltd, o companie de tehnologie cu sediul în Anand, Gujarat, India.",
+    "storyTitle": "Cine suntem",
+    "story": [
+      "Seaneb Technologies dezvoltă produse digitale folosite de afaceri și comunități locale. Seaneb.Net aduce aceeași echipă de ingineri, aceleași procese și standarde în proiectele clienților.",
+      "Ajutăm startupurile, IMM-urile și marile companii să transforme ideile și procesele manuale în software fiabil — și rămânem alături de ele cu suport după lansare.",
+      "Lucrând din India cu clienți din Europa, Orientul Mijlociu și nu numai, îmbinăm competențele solide de inginerie cu suprapunerea de fus orar și comunicarea necesare unei colaborări strânse."
+    ],
+    "valuesTitle": "Ce credem",
+    "values": [
+      {
+        "title": "Onestitate, nu promisiuni goale",
+        "text": "Vă spunem ce va funcționa, ce nu și cât va costa cu adevărat."
+      },
+      {
+        "title": "Responsabilitate",
+        "text": "Ne asumăm responsabilitatea pentru rezultate, nu doar pentru sarcini."
+      },
+      {
+        "title": "Meșteșug",
+        "text": "Codul curat, testele bune și documentația clară fac parte din meserie."
+      },
+      {
+        "title": "Confidențialitate și securitate",
+        "text": "Tratăm datele dumneavoastră și pe cele ale utilizatorilor dumneavoastră ca și cum ar fi ale noastre."
+      }
+    ],
+    "factsTitle": "Date despre companie",
+    "facts": [
+      {
+        "label": "Entitate juridică",
+        "value": "Seaneb Technologies Pvt Ltd"
+      },
+      {
+        "label": "Divizie",
+        "value": "Seaneb.Net — dezvoltare software personalizat"
+      },
+      {
+        "label": "Sediu central",
+        "value": "Anand, Gujarat, India"
+      },
+      {
+        "label": "Recunoaștere",
+        "value": "Startup recunoscut de DPIIT (DIPP30161)"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Contact Seaneb.Net — începeți proiectul software",
+    "metaDescription": "Contactați Seaneb.Net pentru software personalizat sau dezvoltare de aplicații web și mobile. Scrieți la hello@seaneb.net sau vizitați-ne în Anand, India.",
+    "eyebrow": "Contact",
+    "title": "Să discutăm despre proiectul dumneavoastră",
+    "lead": "Trimiteți-ne o scurtă descriere a ceea ce doriți să construiți. Citim fiecare mesaj și răspundem personal.",
+    "emailTitle": "E-mail",
+    "emailText": "Cea mai rapidă cale de a contacta echipa noastră.",
+    "addressTitle": "Birou",
+    "addressLines": [
+      "F8 Madhav Arcade",
+      "Jol, Anand",
+      "Gujarat, India"
+    ],
+    "mapLink": "Deschideți în Google Maps",
+    "socialTitle": "Rețele sociale",
+    "briefTitle": "Ce să includeți în e-mail",
+    "brief": [
+      "Câteva rânduri despre afacerea și utilizatorii dumneavoastră",
+      "Problema pe care doriți să o rezolvați sau ideea pe care doriți să o realizați",
+      "Orice sisteme, designuri sau documente existente",
+      "Termenul preferat și intervalul de buget",
+      "Dacă aveți nevoie de un NDA înainte de a ne împărtăși detalii"
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Politica de confidențialitate | Seaneb.Net",
+    "metaDescription": "Cum gestionează Seaneb.Net și Seaneb Technologies Pvt Ltd datele cu caracter personal pe acest site.",
+    "title": "Politica de confidențialitate",
+    "updated": "Ultima actualizare: 5 decembrie 2026",
+    "sections": [
+      {
+        "h": "Cine suntem",
+        "p": "Acest site este administrat de Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, pentru divizia sa de dezvoltare software personalizat, Seaneb.Net."
+      },
+      {
+        "h": "Datele pe care le colectăm",
+        "p": "Acest site nu folosește formulare, conturi, publicitate sau cookie-uri de analiză. Dacă ne scrieți un e-mail, primim adresa dumneavoastră de e-mail și orice informații alegeți să includeți în mesaj."
+      },
+      {
+        "h": "Cum folosim datele dumneavoastră",
+        "p": "Folosim informațiile pe care ni le trimiteți doar pentru a vă răspunde și pentru a discuta sau a furniza serviciile despre care întrebați. Nu vindem datele dumneavoastră cu caracter personal."
+      },
+      {
+        "h": "Găzduire",
+        "p": "Site-ul este un site static găzduit pe GitHub Pages. Furnizorul de găzduire poate prelucra date tehnice, precum adresele IP din jurnalele serverului, în scopuri de securitate și fiabilitate."
+      },
+      {
+        "h": "Drepturile dumneavoastră",
+        "p": "Ne puteți solicita accesul la datele cu caracter personal pe care le deținem despre dumneavoastră, rectificarea sau ștergerea acestora, în conformitate cu legislația aplicabilă, precum Digital Personal Data Protection Act din India și GDPR al UE. Scrieți-ne la hello@seaneb.net."
+      },
+      {
+        "h": "Modificări",
+        "p": "Putem actualiza această politică. Data din partea de sus arată când a fost modificată ultima dată."
+      }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Termeni de utilizare | Seaneb.Net",
+    "metaDescription": "Condițiile de utilizare a site-ului Seaneb.Net, operat de Seaneb Technologies Pvt Ltd, Anand, India: utilizare permisă, proprietate intelectuală și răspundere.",
+    "title": "Termeni de utilizare",
+    "updated": "Ultima actualizare: 5 decembrie 2026",
+    "sections": [
+      {
+        "h": "Utilizarea acestui site",
+        "p": "Acest site oferă informații generale despre serviciile Seaneb.Net, o divizie a Seaneb Technologies Pvt Ltd. Îl puteți folosi exclusiv în scopuri legale."
+      },
+      {
+        "h": "Nicio ofertă sau contract",
+        "p": "Conținutul acestui site are caracter exclusiv informativ și nu constituie o ofertă sau un contract. Serviciile sunt furnizate doar în baza unui acord scris separat."
+      },
+      {
+        "h": "Proprietate intelectuală",
+        "p": "Numele Seaneb, siglele și conținutul site-ului aparțin Seaneb Technologies Pvt Ltd, cu excepția cazului în care se specifică altfel. Numele și mărcile comerciale ale terților aparțin proprietarilor lor."
+      },
+      {
+        "h": "Linkuri externe",
+        "p": "Linkurile către alte site-uri sunt oferite pentru comoditate. Nu suntem responsabili pentru conținutul sau practicile de confidențialitate ale acestora."
+      },
+      {
+        "h": "Răspundere",
+        "p": "Depunem eforturi ca acest site să fie corect și disponibil, dar nu oferim garanții în privința lui. În măsura permisă de lege, nu răspundem pentru pierderile rezultate din utilizarea sa."
+      },
+      {
+        "h": "Legea aplicabilă",
+        "p": "Acești termeni sunt guvernați de legile Indiei, iar competența aparține instanțelor din Gujarat."
+      }
+    ]
+  }
+}

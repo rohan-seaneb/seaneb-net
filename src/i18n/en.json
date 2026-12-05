@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Seaneb.Net",
+    "defaultTitle": "Seaneb.Net — Custom Software Development Company",
+    "defaultDescription": "Seaneb.Net builds custom software, web and mobile apps, AI solutions and cloud platforms for businesses worldwide. A division of Seaneb Technologies Pvt Ltd, India."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "industries": "Industries",
+    "technologies": "Technologies",
+    "hire": "Hire developers",
+    "company": "Company",
+    "about": "About us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "legal": "Legal",
+    "getQuote": "Discuss your project",
+    "learnMore": "Learn more",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "theme": "Colour theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "breadcrumb": "Breadcrumb",
+    "followUs": "Follow Seaneb.Net",
+    "opensNewTab": "opens in a new tab",
+    "servicesKicker": "What we build",
+    "servicesMenuFoot": "Not sure where to start?",
+    "companyKicker": "Seaneb.Net",
+    "menuAboutDesc": "Who we are and how we work",
+    "menuIndustriesDesc": "Domains we build software for",
+    "menuTechDesc": "Languages, frameworks and cloud",
+    "menuHireDesc": "Dedicated engineers and teams",
+    "menuContactDesc": "Email us or visit our office in Anand",
+    "partOf": "Part of Seaneb Technologies Pvt Ltd",
+    "footerTag": "Seaneb.Net is the custom software development division of Seaneb Technologies Pvt Ltd. We design, build and run software that fits the way your business works.",
+    "footerRights": "© {year} Seaneb Technologies Pvt Ltd. All rights reserved.",
+    "footerDpiit": "Seaneb Technologies is recognised by DPIIT, Government of India —",
+    "footerDpiitLink": "Certificate No. DIPP30161",
+    "footerParent": "Visit Seaneb Technologies",
+    "faqTitle": "Frequently asked questions",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The page you are looking for does not exist or has moved.",
+    "notFoundCta": "Back to home"
+  },
+  "home": {
+    "metaTitle": "Custom Software Development Company | Seaneb.Net",
+    "metaDescription": "Seaneb.Net designs and builds custom software, web and mobile apps, AI and cloud solutions — with engineers in India who own your outcome from idea to launch.",
+    "pill": "Custom software development",
+    "titleA": "Software built around",
+    "titleB": "your business.",
+    "lead": "Seaneb.Net designs, builds and maintains custom software — web platforms, mobile apps, AI features and cloud systems — for companies that have outgrown off-the-shelf tools.",
+    "ctaPrimary": "Discuss your project",
+    "ctaServices": "Explore services",
+    "proof1": "You own 100% of the source code",
+    "proof2": "Fixed-price or dedicated-team models",
+    "proof3": "Part of Seaneb Technologies Pvt Ltd",
+    "visualLabel": "Illustration of a code editor and a deployment dashboard for a custom software project.",
+    "float1": "Web apps",
+    "float1Sub": "Fast, accessible, SEO-ready",
+    "float2": "Mobile",
+    "float2Sub": "iOS & Android",
+    "float3": "AI",
+    "float3Sub": "Assistants & automation",
+    "float4": "Cloud",
+    "float4Sub": "Secure & scalable",
+    "deployLabel": "Production deploy",
+    "deployStatus": "All checks passed",
+    "servicesEyebrow": "Services",
+    "servicesTitle": "End-to-end custom software development",
+    "servicesLead": "From the first workshop to years of support, one team owns the whole lifecycle of your product.",
+    "whyEyebrow": "Why Seaneb.Net",
+    "whyTitle": "Engineering partners, not order-takers",
+    "whyLead": "We work like an extension of your team: we ask hard questions early, show progress every week and write software you can maintain long after launch.",
+    "why": [
+      {
+        "title": "Business first",
+        "text": "Every feature is tied to a measurable goal — revenue, saved hours or fewer errors — before a line of code is written."
+      },
+      {
+        "title": "You own everything",
+        "text": "Source code, designs, documentation and cloud accounts belong to you. No lock-in, no hidden licences."
+      },
+      {
+        "title": "Security by design",
+        "text": "Least-privilege access, encrypted data, code review and dependency scanning are part of every project, not an add-on."
+      },
+      {
+        "title": "Transparent delivery",
+        "text": "Short sprints, a live demo environment and a shared board mean you always know what is done and what is next."
+      },
+      {
+        "title": "Built to last",
+        "text": "Clean architecture, automated tests and CI/CD pipelines keep your software fast to change and cheap to run."
+      },
+      {
+        "title": "Global time-zone overlap",
+        "text": "Our team in India schedules overlap hours with clients in Europe, the Gulf and beyond for real-time collaboration."
+      }
+    ],
+    "processEyebrow": "How we work",
+    "processTitle": "A clear path from idea to production",
+    "processLead": "A proven six-step process reduces risk and keeps scope, budget and timeline visible from day one.",
+    "process": [
+      {
+        "title": "Discover",
+        "text": "Workshops to understand users, goals, constraints and success metrics."
+      },
+      {
+        "title": "Plan",
+        "text": "Scope, architecture, estimates and a release roadmap you can sign off."
+      },
+      {
+        "title": "Design",
+        "text": "Wireframes, prototypes and a UI system tested with real users."
+      },
+      {
+        "title": "Build",
+        "text": "Agile sprints with weekly demos, code review and automated tests."
+      },
+      {
+        "title": "Launch",
+        "text": "Security checks, performance tuning and a zero-downtime release."
+      },
+      {
+        "title": "Evolve",
+        "text": "Monitoring, support and continuous improvement after go-live."
+      }
+    ],
+    "industriesEyebrow": "Industries",
+    "industriesTitle": "Domain knowledge that speeds up delivery",
+    "industriesLead": "We build software for regulated, data-heavy and customer-facing businesses across many sectors.",
+    "techEyebrow": "Technologies",
+    "techTitle": "Modern, proven technology stacks",
+    "techLead": "We choose tools for long-term maintainability, hiring availability and total cost — not hype.",
+    "modelsEyebrow": "Engagement models",
+    "modelsTitle": "Work with us the way that suits you",
+    "modelsLead": "Start small with a fixed-price discovery, scale with a dedicated team, or flex with time and materials.",
+    "faqEyebrow": "FAQ",
+    "faq": [
+      {
+        "q": "What is custom software development?",
+        "a": "Custom software development is the process of designing, building and maintaining software made for one organisation's specific users, workflows and goals, instead of adapting a generic off-the-shelf product."
+      },
+      {
+        "q": "How much does custom software cost?",
+        "a": "Cost depends on scope, complexity, integrations and team size. After a short discovery we provide a fixed-price quote for clearly defined work, or a monthly rate for a dedicated team. We always start with the smallest release that delivers value."
+      },
+      {
+        "q": "How long does it take to build an application?",
+        "a": "A focused minimum viable product typically takes 8 to 16 weeks. Larger platforms are delivered in phases, with usable releases every few weeks rather than one big launch."
+      },
+      {
+        "q": "Who owns the source code?",
+        "a": "You do. On full payment all intellectual property, source code, designs and documentation are transferred to you, and code lives in repositories you control."
+      },
+      {
+        "q": "Do you sign an NDA?",
+        "a": "Yes. We are happy to sign a non-disclosure agreement before you share any confidential details about your idea or business."
+      },
+      {
+        "q": "Can you work with our existing team or system?",
+        "a": "Yes. We regularly extend in-house teams, take over existing codebases, and modernise or integrate legacy systems without stopping your business."
+      }
+    ],
+    "ctaTitle": "Have a software idea? Let's make it real.",
+    "ctaLead": "Tell us what you want to build. An engineer — not a salesperson — will reply with questions, options and next steps.",
+    "ctaButton": "Email hello@seaneb.net",
+    "ctaSecondary": "Hire developers"
+  },
+  "services": {
+    "metaTitle": "Our Services — Web, Mobile, AI & Cloud | Seaneb.Net",
+    "metaDescription": "Seaneb.Net services: custom software, web and mobile apps, AI and machine learning, cloud and DevOps, UI/UX, enterprise software, QA and modernisation.",
+    "eyebrow": "Services",
+    "title": "Custom software development services",
+    "lead": "Pick a single service or let one team cover strategy, design, engineering, testing and support for your entire product.",
+    "offeringsTitle": "What we deliver",
+    "outcomesTitle": "What you get",
+    "relatedTitle": "Related services",
+    "items": [
+      {
+        "slug": "custom-software-development",
+        "icon": "code",
+        "name": "Custom Software Development",
+        "short": "Tailor-made business applications that automate workflows and fit the way your teams actually work.",
+        "metaTitle": "Custom Software Development Services | Seaneb.Net",
+        "metaDescription": "Bespoke software development for startups and enterprises: requirements, architecture, development, testing and support. You own the code. Get a free consultation.",
+        "intro": "Off-the-shelf software forces your business to adapt to it. We build software that adapts to your business — from internal tools and customer portals to complete SaaS products.",
+        "offerings": [
+          {
+            "title": "Product discovery",
+            "text": "User research, requirements and a prioritised roadmap before development starts."
+          },
+          {
+            "title": "Software architecture",
+            "text": "Scalable, secure architectures using microservices or a well-structured monolith — whichever fits."
+          },
+          {
+            "title": "SaaS product development",
+            "text": "Multi-tenant platforms with subscriptions, roles, billing and analytics."
+          },
+          {
+            "title": "Internal tools & portals",
+            "text": "Dashboards, back-office systems and customer or partner portals."
+          },
+          {
+            "title": "Workflow automation",
+            "text": "Replace spreadsheets and manual steps with reliable, auditable processes."
+          },
+          {
+            "title": "Third-party integrations",
+            "text": "Connect payment gateways, ERPs, CRMs, maps, messaging and government APIs."
+          }
+        ],
+        "outcomes": [
+          "Software that matches your exact process",
+          "Lower operating costs through automation",
+          "Full ownership of code and data",
+          "A roadmap that grows with your business"
+        ],
+        "faq": [
+          {
+            "q": "When should I choose custom software over an off-the-shelf product?",
+            "a": "Choose custom software when your process is a competitive advantage, when licence costs grow with every user, or when you need integrations and data control that packaged tools cannot provide."
+          },
+          {
+            "q": "Do you build MVPs for startups?",
+            "a": "Yes. We help founders define the smallest valuable product, build it quickly and design it so it can scale after product–market fit."
+          },
+          {
+            "q": "Which technologies do you use?",
+            "a": "Typically TypeScript, React, Node.js, Python, .NET or Java on AWS, Azure or Google Cloud — chosen to suit your team, budget and long-term maintenance."
+          }
+        ]
+      },
+      {
+        "slug": "web-application-development",
+        "icon": "globe",
+        "name": "Web Application Development",
+        "short": "Fast, secure and SEO-friendly web apps, portals and progressive web apps that scale with demand.",
+        "metaTitle": "Web Application Development Company | Seaneb.Net",
+        "metaDescription": "Custom web application development with React, Next.js, Astro, Node.js and Python. Fast, accessible, secure and SEO-friendly web apps and portals.",
+        "intro": "Your web application is often the first and most frequent touchpoint customers have with your brand. We build web apps that load fast, rank well and stay reliable under real traffic.",
+        "offerings": [
+          {
+            "title": "Web portals & dashboards",
+            "text": "Role-based portals for customers, partners and staff with real-time data."
+          },
+          {
+            "title": "Progressive web apps",
+            "text": "Installable, offline-capable apps that work on any device from one codebase."
+          },
+          {
+            "title": "Corporate & marketing sites",
+            "text": "Multilingual, high-performance websites with structured data and Core Web Vitals in the green."
+          },
+          {
+            "title": "E-commerce platforms",
+            "text": "Custom storefronts, marketplaces and headless commerce with secure checkout."
+          },
+          {
+            "title": "API & backend development",
+            "text": "Robust REST and GraphQL APIs, authentication and background processing."
+          },
+          {
+            "title": "Accessibility & performance",
+            "text": "WCAG-aligned interfaces and performance budgets built into the process."
+          }
+        ],
+        "outcomes": [
+          "Fast pages that convert and rank",
+          "Accessible experiences for every user",
+          "Secure, well-documented APIs",
+          "Infrastructure that scales with traffic"
+        ],
+        "faq": [
+          {
+            "q": "Which web frameworks do you work with?",
+            "a": "React, Next.js, Astro, Vue and Angular on the front end, and Node.js, Python (Django, FastAPI), .NET, Java (Spring) and PHP (Laravel) on the back end."
+          },
+          {
+            "q": "Will my web app be SEO-friendly?",
+            "a": "Yes. We use server or static rendering, semantic HTML, structured data, clean URLs, sitemaps and fast loading to help search engines index your content."
+          },
+          {
+            "q": "Can you redesign or rebuild an existing website?",
+            "a": "Yes. We audit the current site, preserve rankings with proper redirects and migrate content to a faster, easier-to-manage platform."
+          }
+        ]
+      },
+      {
+        "slug": "mobile-app-development",
+        "icon": "phone",
+        "name": "Mobile App Development",
+        "short": "Native and cross-platform iOS and Android apps with polished UX and reliable backends.",
+        "metaTitle": "Mobile App Development Company — iOS & Android | Seaneb.Net",
+        "metaDescription": "iOS, Android and cross-platform mobile app development with Flutter, React Native, Swift and Kotlin. From UX design to App Store and Google Play launch.",
+        "intro": "We design and build mobile apps people keep on their phones — fast, intuitive and dependable — and handle everything from backend APIs to store approval.",
+        "offerings": [
+          {
+            "title": "Cross-platform apps",
+            "text": "Flutter and React Native apps that share one codebase across iOS and Android."
+          },
+          {
+            "title": "Native iOS & Android",
+            "text": "Swift and Kotlin apps when you need maximum performance or deep device features."
+          },
+          {
+            "title": "Mobile UX & UI design",
+            "text": "Platform-appropriate design, prototypes and usability testing."
+          },
+          {
+            "title": "Backend & APIs",
+            "text": "Secure APIs, push notifications, payments, maps and real-time sync."
+          },
+          {
+            "title": "App store launch",
+            "text": "Store listings, compliance reviews, release management and phased rollouts."
+          },
+          {
+            "title": "Maintenance & OS updates",
+            "text": "Crash monitoring, analytics and updates for new iOS and Android versions."
+          }
+        ],
+        "outcomes": [
+          "One team for app, backend and design",
+          "Faster time to market with shared code",
+          "Smooth store approval and releases",
+          "Apps that stay compatible with new OS versions"
+        ],
+        "faq": [
+          {
+            "q": "Should I build a native or cross-platform app?",
+            "a": "Cross-platform (Flutter or React Native) suits most business apps and lowers cost. Native development is better for graphics-heavy apps or deep hardware access. We recommend based on your features and budget."
+          },
+          {
+            "q": "Do you publish apps to the App Store and Google Play?",
+            "a": "Yes. We prepare store listings and handle submission, review feedback and release under your own developer accounts."
+          },
+          {
+            "q": "Can you add features to an existing app?",
+            "a": "Yes. We review the existing code, stabilise it if needed and then continue development."
+          }
+        ]
+      },
+      {
+        "slug": "ai-ml-development",
+        "icon": "spark",
+        "name": "AI & Machine Learning",
+        "short": "Generative AI assistants, intelligent automation and predictive models that solve real business problems.",
+        "metaTitle": "AI & Machine Learning Development Services | Seaneb.Net",
+        "metaDescription": "Custom AI development: generative AI assistants, retrieval-augmented generation (RAG), document processing, computer vision and predictive analytics, built securely.",
+        "intro": "AI is useful when it is connected to your data and your workflows. We build practical AI features — with clear evaluation, privacy controls and human oversight — that deliver measurable results.",
+        "offerings": [
+          {
+            "title": "Generative AI assistants",
+            "text": "Chat and copilot experiences grounded in your own documents and systems."
+          },
+          {
+            "title": "Retrieval-augmented generation",
+            "text": "Search and question answering over your knowledge base with source citations."
+          },
+          {
+            "title": "Document intelligence",
+            "text": "Extract data from invoices, forms and contracts and route it automatically."
+          },
+          {
+            "title": "Predictive analytics",
+            "text": "Forecast demand, churn or risk with machine learning models."
+          },
+          {
+            "title": "Computer vision",
+            "text": "Image and video analysis for inspection, counting and recognition."
+          },
+          {
+            "title": "AI integration & MLOps",
+            "text": "Deploy, monitor and evaluate models safely inside your existing products."
+          }
+        ],
+        "outcomes": [
+          "Hours of manual work automated",
+          "Answers grounded in your own data",
+          "Privacy and access controls by design",
+          "Measured accuracy before and after launch"
+        ],
+        "faq": [
+          {
+            "q": "Is my data safe when using AI?",
+            "a": "We design AI features so sensitive data stays within approved providers or your own cloud, with access controls, logging and agreements that prevent your data from being used to train public models."
+          },
+          {
+            "q": "How do you measure whether an AI feature works?",
+            "a": "We build an evaluation set from real examples before development and track accuracy, cost and response time against it throughout the project."
+          },
+          {
+            "q": "Can AI be added to our existing software?",
+            "a": "Yes. Most of our AI work adds assistants, automation or predictions to applications our clients already use."
+          }
+        ]
+      },
+      {
+        "slug": "cloud-devops",
+        "icon": "cloud",
+        "name": "Cloud & DevOps",
+        "short": "Cloud architecture, migration, CI/CD and infrastructure as code for reliable, cost-efficient systems.",
+        "metaTitle": "Cloud & DevOps Services — AWS, Azure, Google Cloud | Seaneb.Net",
+        "metaDescription": "Cloud consulting, migration and DevOps on AWS, Azure and Google Cloud: Kubernetes, CI/CD pipelines, infrastructure as code, monitoring and cost optimisation.",
+        "intro": "Good infrastructure is invisible: releases are routine, outages are rare and the bill makes sense. We design, migrate and operate cloud environments that work that way.",
+        "offerings": [
+          {
+            "title": "Cloud architecture",
+            "text": "Secure, well-architected designs on AWS, Microsoft Azure and Google Cloud."
+          },
+          {
+            "title": "Cloud migration",
+            "text": "Move applications and data from on-premise or other clouds with minimal downtime."
+          },
+          {
+            "title": "CI/CD pipelines",
+            "text": "Automated build, test and deployment so every change can ship safely."
+          },
+          {
+            "title": "Containers & Kubernetes",
+            "text": "Docker and Kubernetes setups that are right-sized for your workload."
+          },
+          {
+            "title": "Infrastructure as code",
+            "text": "Terraform and similar tools for repeatable, reviewable environments."
+          },
+          {
+            "title": "Monitoring & cost control",
+            "text": "Observability, alerting and regular cost reviews to remove waste."
+          }
+        ],
+        "outcomes": [
+          "Faster, safer releases",
+          "Higher uptime and quicker recovery",
+          "Predictable, optimised cloud costs",
+          "Documented infrastructure your team can own"
+        ],
+        "faq": [
+          {
+            "q": "Which cloud providers do you support?",
+            "a": "We work with Amazon Web Services, Microsoft Azure and Google Cloud, as well as simpler platforms where they are a better fit."
+          },
+          {
+            "q": "Can you reduce our cloud bill?",
+            "a": "Often, yes. We review usage, right-size resources, add autoscaling and use reserved or spot capacity where appropriate."
+          },
+          {
+            "q": "Do you provide ongoing DevOps support?",
+            "a": "Yes. We can manage environments, deployments and monitoring on a monthly support plan."
+          }
+        ]
+      },
+      {
+        "slug": "ui-ux-design",
+        "icon": "pen",
+        "name": "UI/UX Design",
+        "short": "Research-led product design, prototypes and design systems that make complex software simple to use.",
+        "metaTitle": "UI/UX Design Services for Web & Mobile Apps | Seaneb.Net",
+        "metaDescription": "User research, UX strategy, wireframes, prototypes, UI design and design systems for web and mobile products. Accessible, conversion-focused design.",
+        "intro": "Usability decides whether people adopt your software. Our designers work alongside engineers to create interfaces that are clear, accessible and realistic to build.",
+        "offerings": [
+          {
+            "title": "User research",
+            "text": "Interviews, analytics review and journey mapping to find real problems."
+          },
+          {
+            "title": "Information architecture",
+            "text": "Navigation and content structures that help users find what they need."
+          },
+          {
+            "title": "Wireframes & prototypes",
+            "text": "Clickable prototypes to validate ideas before development."
+          },
+          {
+            "title": "Visual UI design",
+            "text": "Modern, on-brand interfaces for web, mobile and dashboards."
+          },
+          {
+            "title": "Design systems",
+            "text": "Reusable components and tokens shared by designers and developers."
+          },
+          {
+            "title": "Accessibility reviews",
+            "text": "Contrast, keyboard and screen-reader checks against WCAG guidelines."
+          }
+        ],
+        "outcomes": [
+          "Higher adoption and conversion",
+          "Fewer support requests",
+          "Consistent design across products",
+          "Faster development from ready components"
+        ],
+        "faq": [
+          {
+            "q": "Do you only design, or also build?",
+            "a": "Both. You can hire us for design only, but projects run smoothest when the same team designs and builds."
+          },
+          {
+            "q": "Which design tools do you use?",
+            "a": "Mainly Figma for design and prototyping, with design tokens exported for use in code."
+          },
+          {
+            "q": "Can you improve the UX of an existing product?",
+            "a": "Yes. We start with a UX audit, prioritise the biggest friction points and redesign them step by step."
+          }
+        ]
+      },
+      {
+        "slug": "enterprise-software",
+        "icon": "building",
+        "name": "Enterprise Software, ERP & CRM",
+        "short": "ERP, CRM and business process automation tailored to your operations and integrated with your data.",
+        "metaTitle": "Enterprise Software, Custom ERP & CRM Development | Seaneb.Net",
+        "metaDescription": "Custom ERP, CRM and enterprise application development: inventory, sales, HR, finance and workflow automation integrated with your existing systems.",
+        "intro": "Generic ERP and CRM suites often cost more to customise than to build what you need. We build enterprise software around your operations and connect it with the tools you already rely on.",
+        "offerings": [
+          {
+            "title": "Custom ERP",
+            "text": "Inventory, procurement, production, finance and reporting in one system."
+          },
+          {
+            "title": "Custom CRM",
+            "text": "Lead, sales pipeline, customer service and marketing automation."
+          },
+          {
+            "title": "HR & workforce tools",
+            "text": "Attendance, payroll inputs, field-staff and recruitment workflows."
+          },
+          {
+            "title": "Business process automation",
+            "text": "Approval flows, notifications and document generation."
+          },
+          {
+            "title": "Reporting & BI",
+            "text": "Dashboards and reports that turn operational data into decisions."
+          },
+          {
+            "title": "System integration",
+            "text": "Connect accounting, e-commerce, logistics and legacy databases."
+          }
+        ],
+        "outcomes": [
+          "One source of truth for operations",
+          "No per-user licence surprises",
+          "Processes that match how you work",
+          "Real-time visibility for management"
+        ],
+        "faq": [
+          {
+            "q": "Is custom ERP better than SAP, Odoo or Dynamics?",
+            "a": "Not always. Packaged ERPs are excellent for standard processes. Custom ERP pays off when your workflows are unique or licence and customisation costs keep growing. We will tell you honestly which fits."
+          },
+          {
+            "q": "Can you integrate with our accounting software?",
+            "a": "Yes. We integrate with popular accounting, payment and tax systems through their APIs or secure data exchange."
+          },
+          {
+            "q": "How do you migrate data from old systems?",
+            "a": "We map, clean and migrate data in rehearsed stages, validating totals and records before switching over."
+          }
+        ]
+      },
+      {
+        "slug": "qa-testing",
+        "icon": "check",
+        "name": "Software Testing & QA",
+        "short": "Manual and automated testing for functionality, performance, security and accessibility.",
+        "metaTitle": "Software Testing & QA Services | Seaneb.Net",
+        "metaDescription": "Software testing and QA: manual and automated, end-to-end and API testing, plus performance, security and accessibility testing for web and mobile apps.",
+        "intro": "Bugs found by users are the most expensive kind. Our QA engineers build quality into every sprint so releases are predictable and your customers trust your product.",
+        "offerings": [
+          {
+            "title": "Test strategy",
+            "text": "Risk-based plans that focus effort where failures matter most."
+          },
+          {
+            "title": "Test automation",
+            "text": "End-to-end, API and unit tests running in your CI pipeline."
+          },
+          {
+            "title": "Manual & exploratory testing",
+            "text": "Human testing across browsers, devices and real-world scenarios."
+          },
+          {
+            "title": "Performance testing",
+            "text": "Load and stress tests that reveal bottlenecks before launch."
+          },
+          {
+            "title": "Security testing",
+            "text": "Vulnerability scanning and checks against the OWASP Top 10."
+          },
+          {
+            "title": "Accessibility testing",
+            "text": "Audits for keyboard use, screen readers and colour contrast."
+          }
+        ],
+        "outcomes": [
+          "Fewer production incidents",
+          "Faster, confident releases",
+          "Measurable test coverage",
+          "Better experience for every user"
+        ],
+        "faq": [
+          {
+            "q": "Can you test software built by another team?",
+            "a": "Yes. We offer independent QA for applications built in-house or by other vendors."
+          },
+          {
+            "q": "Which automation tools do you use?",
+            "a": "Playwright, Cypress, Selenium, Appium, Postman and k6, depending on the platform."
+          },
+          {
+            "q": "Do you provide test reports?",
+            "a": "Yes. Every cycle produces clear reports with defects, severity, steps to reproduce and coverage."
+          }
+        ]
+      },
+      {
+        "slug": "software-modernization",
+        "icon": "refresh",
+        "name": "Modernisation & Support",
+        "short": "Upgrade legacy systems, take over existing codebases and keep critical software running smoothly.",
+        "metaTitle": "Legacy Software Modernisation & Maintenance Services | Seaneb.Net",
+        "metaDescription": "Legacy application modernisation, code takeover, refactoring, cloud re-platforming and long-term software maintenance and support with clear service levels.",
+        "intro": "Old software still runs many businesses, but it gets harder and riskier to change. We modernise step by step and support live systems so nothing breaks along the way.",
+        "offerings": [
+          {
+            "title": "Code audit & takeover",
+            "text": "Assess code quality, security and risks, then take ownership safely."
+          },
+          {
+            "title": "Refactoring",
+            "text": "Improve structure and test coverage without changing behaviour."
+          },
+          {
+            "title": "Re-platforming",
+            "text": "Move from outdated frameworks or servers to modern, supported stacks."
+          },
+          {
+            "title": "Database modernisation",
+            "text": "Upgrade, optimise and migrate databases with zero data loss."
+          },
+          {
+            "title": "Maintenance & support",
+            "text": "Bug fixes, security patches, dependency updates and small enhancements."
+          },
+          {
+            "title": "Performance optimisation",
+            "text": "Find and fix slow pages, queries and processes."
+          }
+        ],
+        "outcomes": [
+          "Reduced technical risk",
+          "Lower maintenance costs",
+          "Systems on supported technology",
+          "A partner on call when it matters"
+        ],
+        "faq": [
+          {
+            "q": "Can you work on software written by someone else?",
+            "a": "Yes. We start with a code audit, document what we find and stabilise the system before adding new features."
+          },
+          {
+            "q": "Do we have to rewrite everything?",
+            "a": "Rarely. We usually modernise incrementally, replacing the riskiest parts first while the system keeps running."
+          },
+          {
+            "q": "What does a support plan include?",
+            "a": "Monitoring, bug fixes, security updates and a monthly allowance of improvement hours, with agreed response times."
+          }
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "metaTitle": "Industries We Serve — Custom Software by Sector | Seaneb.Net",
+    "metaDescription": "Custom software for healthcare, fintech, retail, education, logistics, manufacturing, real estate and travel. Domain-aware development from Seaneb.Net.",
+    "eyebrow": "Industries",
+    "title": "Custom software for your industry",
+    "lead": "Every sector has its own rules, users and data. We bring patterns that work and adapt them to your business.",
+    "examples": "Typical solutions",
+    "items": [
+      {
+        "icon": "health",
+        "name": "Healthcare",
+        "text": "Secure, privacy-first software for clinics, labs and health startups.",
+        "examples": [
+          "Patient portals & telehealth",
+          "Appointment & clinic management",
+          "Lab and diagnostics workflows"
+        ]
+      },
+      {
+        "icon": "bank",
+        "name": "Fintech & BFSI",
+        "text": "Reliable, auditable systems for lenders, insurers and payment businesses.",
+        "examples": [
+          "Loan origination & KYC",
+          "Payment & wallet integrations",
+          "Risk and compliance dashboards"
+        ]
+      },
+      {
+        "icon": "cart",
+        "name": "Retail & E-commerce",
+        "text": "Commerce platforms that connect online and in-store sales.",
+        "examples": [
+          "Custom storefronts & marketplaces",
+          "Inventory & order management",
+          "Loyalty and personalisation"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "Education & e-Learning",
+        "text": "Learning platforms for schools, universities and training providers.",
+        "examples": [
+          "Learning management systems",
+          "Online assessments",
+          "Student & fee management"
+        ]
+      },
+      {
+        "icon": "truck",
+        "name": "Logistics & Supply Chain",
+        "text": "Visibility and automation from warehouse to doorstep.",
+        "examples": [
+          "Fleet & delivery tracking",
+          "Warehouse management",
+          "Route planning"
+        ]
+      },
+      {
+        "icon": "factory",
+        "name": "Manufacturing",
+        "text": "Digital tools that connect the shop floor to management.",
+        "examples": [
+          "Production planning",
+          "Quality inspection apps",
+          "IoT & machine dashboards"
+        ]
+      },
+      {
+        "icon": "home",
+        "name": "Real Estate & Construction",
+        "text": "Software for developers, brokers and project teams.",
+        "examples": [
+          "Property portals & CRM",
+          "Project & site management",
+          "Tenant and facility apps"
+        ]
+      },
+      {
+        "icon": "plane",
+        "name": "Travel & Hospitality",
+        "text": "Booking and guest experiences that work across channels.",
+        "examples": [
+          "Booking engines",
+          "Hotel & restaurant management",
+          "Guest mobile apps"
+        ]
+      }
+    ]
+  },
+  "technologies": {
+    "metaTitle": "Technologies We Use — Software Tech Stack | Seaneb.Net",
+    "metaDescription": "Seaneb.Net works with React, Next.js, Astro, Node.js, Python, .NET, Java, Flutter, Swift, Kotlin, AWS, Azure, Google Cloud, Kubernetes, PostgreSQL and AI tools.",
+    "eyebrow": "Technologies",
+    "title": "Our technology stack",
+    "lead": "We are technology-agnostic but opinionated: we recommend mature, well-supported tools that your future team can easily hire for.",
+    "groups": [
+      {
+        "key": "frontend",
+        "name": "Front-end"
+      },
+      {
+        "key": "backend",
+        "name": "Back-end"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobile"
+      },
+      {
+        "key": "cloud",
+        "name": "Cloud & DevOps"
+      },
+      {
+        "key": "data",
+        "name": "Data & AI"
+      },
+      {
+        "key": "db",
+        "name": "Databases"
+      },
+      {
+        "key": "qa",
+        "name": "Testing"
+      },
+      {
+        "key": "cms",
+        "name": "CMS & Commerce"
+      }
+    ],
+    "principlesTitle": "How we choose technology",
+    "principles": [
+      {
+        "title": "Fit for purpose",
+        "text": "The simplest stack that meets your performance, security and scale needs."
+      },
+      {
+        "title": "Long-term support",
+        "text": "Mature, actively maintained open-source and cloud services."
+      },
+      {
+        "title": "Easy to hire for",
+        "text": "Popular technologies so you are never dependent on a single vendor."
+      }
+    ]
+  },
+  "hire": {
+    "metaTitle": "Hire Dedicated Software Developers from India | Seaneb.Net",
+    "metaDescription": "Hire dedicated developers and teams: React, Node.js, Python, .NET, Java, Flutter, DevOps, QA and UI/UX experts. Flexible engagement models with full code ownership.",
+    "eyebrow": "Hire developers",
+    "title": "Hire dedicated developers and teams",
+    "lead": "Extend your team with experienced engineers who work in your tools, your sprints and your time zone overlap — managed by Seaneb.Net.",
+    "rolesTitle": "Developers you can hire",
+    "roles": [
+      {
+        "name": "Front-end developers",
+        "stack": "React, Next.js, Vue, Angular, Astro"
+      },
+      {
+        "name": "Back-end developers",
+        "stack": "Node.js, Python, .NET, Java, PHP"
+      },
+      {
+        "name": "Full-stack developers",
+        "stack": "TypeScript, React and Node.js"
+      },
+      {
+        "name": "Mobile developers",
+        "stack": "Flutter, React Native, Swift, Kotlin"
+      },
+      {
+        "name": "AI & data engineers",
+        "stack": "Python, LLM APIs, RAG, ML pipelines"
+      },
+      {
+        "name": "DevOps engineers",
+        "stack": "AWS, Azure, GCP, Docker, Kubernetes, Terraform"
+      },
+      {
+        "name": "QA engineers",
+        "stack": "Playwright, Cypress, Appium, k6"
+      },
+      {
+        "name": "UI/UX designers",
+        "stack": "Figma, prototyping, design systems"
+      }
+    ],
+    "modelsTitle": "Engagement models",
+    "models": [
+      {
+        "name": "Fixed price",
+        "best": "Best for well-defined scope",
+        "text": "Agreed scope, timeline and price. Ideal for MVPs, discovery phases and clearly specified projects.",
+        "points": [
+          "Predictable budget",
+          "Milestone-based payments",
+          "Change requests handled transparently"
+        ]
+      },
+      {
+        "name": "Dedicated team",
+        "best": "Best for long-term products",
+        "text": "A full-time team that works only on your product and grows with your roadmap.",
+        "points": [
+          "Monthly rate per engineer",
+          "Direct communication with the team",
+          "Scale up or down with notice"
+        ]
+      },
+      {
+        "name": "Time & materials",
+        "best": "Best for evolving requirements",
+        "text": "Pay for actual hours worked, with full flexibility to change priorities.",
+        "points": [
+          "Detailed timesheets",
+          "Start quickly",
+          "Ideal for support and iteration"
+        ]
+      }
+    ],
+    "stepsTitle": "How hiring works",
+    "steps": [
+      {
+        "title": "Share your needs",
+        "text": "Tell us the skills, seniority and duration you need."
+      },
+      {
+        "title": "Meet the engineers",
+        "text": "Interview shortlisted developers and check their fit."
+      },
+      {
+        "title": "Start a trial sprint",
+        "text": "Begin with a short trial to confirm the collaboration works."
+      },
+      {
+        "title": "Scale with confidence",
+        "text": "Add people or skills as your roadmap grows."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "About Seaneb.Net — A Seaneb Technologies Company",
+    "metaDescription": "Seaneb.Net is the custom software development division of Seaneb Technologies Pvt Ltd, based in Anand, Gujarat, India, building software for clients worldwide.",
+    "eyebrow": "About us",
+    "title": "Custom software, from the team behind Seaneb",
+    "lead": "Seaneb.Net is the custom software development division of Seaneb Technologies Pvt Ltd, a technology company based in Anand, Gujarat, India.",
+    "storyTitle": "Who we are",
+    "story": [
+      "Seaneb Technologies builds digital products used by local businesses and communities. Seaneb.Net brings the same engineering team, processes and standards to client projects.",
+      "We help startups, small and medium businesses and enterprises turn ideas and manual processes into reliable software — and we stay to support it after launch.",
+      "Working from India with clients across Europe, the Middle East and beyond, we combine strong engineering with the time-zone overlap and communication needed for close collaboration."
+    ],
+    "valuesTitle": "What we believe",
+    "values": [
+      {
+        "title": "Honesty over hype",
+        "text": "We tell you what will work, what will not and what it will really cost."
+      },
+      {
+        "title": "Ownership",
+        "text": "We take responsibility for outcomes, not just tasks."
+      },
+      {
+        "title": "Craft",
+        "text": "Clean code, good tests and clear documentation are part of the job."
+      },
+      {
+        "title": "Privacy and security",
+        "text": "We treat your data and your users' data as if it were our own."
+      }
+    ],
+    "factsTitle": "Company facts",
+    "facts": [
+      {
+        "label": "Legal entity",
+        "value": "Seaneb Technologies Pvt Ltd"
+      },
+      {
+        "label": "Division",
+        "value": "Seaneb.Net — custom software development"
+      },
+      {
+        "label": "Headquarters",
+        "value": "Anand, Gujarat, India"
+      },
+      {
+        "label": "Recognition",
+        "value": "DPIIT-recognised startup (DIPP30161)"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Contact Seaneb.Net — Start Your Software Project",
+    "metaDescription": "Contact Seaneb.Net to discuss custom software, web or mobile app development. Email hello@seaneb.net or visit our office in Anand, Gujarat, India.",
+    "eyebrow": "Contact",
+    "title": "Let's talk about your project",
+    "lead": "Send us a short description of what you want to build. We read every message and reply personally.",
+    "emailTitle": "Email",
+    "emailText": "The fastest way to reach our team.",
+    "addressTitle": "Office",
+    "addressLines": [
+      "F8 Madhav Arcade",
+      "Jol, Anand",
+      "Gujarat, India"
+    ],
+    "mapLink": "Open in Google Maps",
+    "socialTitle": "Social media",
+    "briefTitle": "What to include in your email",
+    "brief": [
+      "A few lines about your business and users",
+      "The problem you want to solve or the idea you want to build",
+      "Any existing systems, designs or documents",
+      "Your preferred timeline and budget range",
+      "Whether you need an NDA before sharing details"
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privacy Policy | Seaneb.Net",
+    "metaDescription": "How Seaneb.Net and Seaneb Technologies Pvt Ltd handle personal data on this website.",
+    "title": "Privacy Policy",
+    "updated": "Last updated: 5 December 2026",
+    "sections": [
+      {
+        "h": "Who we are",
+        "p": "This website is operated by Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, for its custom software development division Seaneb.Net."
+      },
+      {
+        "h": "Data we collect",
+        "p": "This website does not use forms, accounts, advertising or analytics cookies. If you email us, we receive your email address and whatever information you choose to include in your message."
+      },
+      {
+        "h": "How we use your data",
+        "p": "We use the information you send only to reply to you and to discuss or deliver the services you ask about. We do not sell your personal data."
+      },
+      {
+        "h": "Hosting",
+        "p": "The website is a static site hosted on GitHub Pages. The hosting provider may process technical data such as IP addresses in server logs for security and reliability."
+      },
+      {
+        "h": "Your rights",
+        "p": "You may ask us to access, correct or delete personal data we hold about you, in line with applicable laws such as India's Digital Personal Data Protection Act and the EU GDPR. Write to hello@seaneb.net."
+      },
+      {
+        "h": "Changes",
+        "p": "We may update this policy. The date at the top shows when it was last changed."
+      }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Terms of Use | Seaneb.Net",
+    "metaDescription": "Terms of use for the Seaneb.Net website, operated by Seaneb Technologies Pvt Ltd, Anand, Gujarat, India: permitted use, intellectual property and liability.",
+    "title": "Terms of Use",
+    "updated": "Last updated: 5 December 2026",
+    "sections": [
+      {
+        "h": "Use of this website",
+        "p": "This website provides general information about the services of Seaneb.Net, a division of Seaneb Technologies Pvt Ltd. You may use it for lawful purposes only."
+      },
+      {
+        "h": "No offer or contract",
+        "p": "Content on this website is for information only and does not form an offer or a contract. Services are provided only under a separate written agreement."
+      },
+      {
+        "h": "Intellectual property",
+        "p": "The Seaneb name, logos and website content belong to Seaneb Technologies Pvt Ltd unless stated otherwise. Third-party names and trademarks belong to their owners."
+      },
+      {
+        "h": "External links",
+        "p": "Links to other websites are provided for convenience. We are not responsible for their content or privacy practices."
+      },
+      {
+        "h": "Liability",
+        "p": "We work to keep this website accurate and available but make no warranties about it. To the extent permitted by law, we are not liable for losses arising from its use."
+      },
+      {
+        "h": "Governing law",
+        "p": "These terms are governed by the laws of India, with courts in Gujarat having jurisdiction."
+      }
+    ]
+  }
+}

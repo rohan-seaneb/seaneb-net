@@ -1,0 +1,47 @@
+---
+// One catch-all route renders every page in every language.
+// English lives at the root (/services/...), other locales under /{lang}/.
+import Home from '../views/Home.astro';
+import Services from '../views/Services.astro';
+import Service from '../views/Service.astro';
+import Industries from '../views/Industries.astro';
+import Technologies from '../views/Technologies.astro';
+import Hire from '../views/Hire.astro';
+import About from '../views/About.astro';
+import Contact from '../views/Contact.astro';
+import Legal from '../views/Legal.astro';
+import { AVAILABLE_LANGS, DEFAULT_LANG, ROUTES, t, type Lang } from '../lib/i18n';
+
+export function getStaticPaths() {
+  const pages: { view: string; route: string; slug?: string }[] = [
+    { view: 'home', route: ROUTES.home },
+    { view: 'services', route: ROUTES.services },
+    ...t('en').services.items.map((s) => ({ view: 'service', route: `services/${s.slug}/`, slug: s.slug })),
+    { view: 'industries', route: ROUTES.industries },
+    { view: 'technologies', route: ROUTES.technologies },
+    { view: 'hire', route: ROUTES.hire },
+    { view: 'about', route: ROUTES.about },
+    { view: 'contact', route: ROUTES.contact },
+    { view: 'privacy', route: ROUTES.privacy },
+    { view: 'terms', route: ROUTES.terms },
+  ];
+  return AVAILABLE_LANGS.flatMap((lang) =>
+    pages.map((p) => {
+      const parts = [lang === DEFAULT_LANG ? '' : lang, p.route.replace(/\/$/, '')].filter(Boolean);
+      return { params: { path: parts.length ? parts.join('/') : undefined }, props: { lang, ...p } };
+    }),
+  );
+}
+
+const { lang, view, slug } = Astro.props as { lang: Lang; view: string; slug?: string };
+---
+{view === 'home' && <Home lang={lang} />}
+{view === 'services' && <Services lang={lang} />}
+{view === 'service' && <Service lang={lang} slug={slug!} />}
+{view === 'industries' && <Industries lang={lang} />}
+{view === 'technologies' && <Technologies lang={lang} />}
+{view === 'hire' && <Hire lang={lang} />}
+{view === 'about' && <About lang={lang} />}
+{view === 'contact' && <Contact lang={lang} />}
+{view === 'privacy' && <Legal lang={lang} kind="privacy" />}
+{view === 'terms' && <Legal lang={lang} kind="terms" />}

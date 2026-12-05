@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { t, url, AVAILABLE_LANGS, LOCALES } from '../lib/i18n';
+const d = t('en');
+---
+<Layout lang="en" route="404/" title={`${d.ui.notFoundTitle} | Seaneb.Net`} description={d.ui.notFoundText} noindex>
+  <section class="nf">
+    <div class="container">
+      <p class="eyebrow">404</p>
+      <h1>{d.ui.notFoundTitle}</h1>
+      <p class="lead">{d.ui.notFoundText}</p>
+      <p class="actions"><a class="btn btn-primary" href="/">{d.ui.notFoundCta}</a></p>
+      <ul class="chips langs">
+        {AVAILABLE_LANGS.filter((l) => l !== 'en').map((l) => <li><a class="chip" href={url(l)} lang={l}>{LOCALES[l].name}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</Layout>
+<style>
+  .nf { padding-block: clamp(64px, 10vw, 140px); text-align: center; }
+  .lead { margin-top: 16px; }
+  .actions { margin-top: 28px; }
+  .langs { justify-content: center; margin-top: 32px; }
+</style>

@@ -1,0 +1,220 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import FAQ from '../components/FAQ.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import ServiceCards from '../components/ServiceCards.astro';
+import { t, url, ROUTES, type Lang } from '../lib/i18n';
+import { WHY_ICONS } from '../lib/icons';
+import { HOME_TECH } from '../lib/tech';
+import { faqLd } from '../lib/schema';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const h = d.home;
+---
+<Layout lang={lang} route="" title={h.metaTitle} description={h.metaDescription} jsonld={[faqLd(h.faq)]}>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="grid-lines"></div></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="pill"><span class="pill-dot" aria-hidden="true"></span>{h.pill}</p>
+        <h1 id="hero-title" class="hero-title">{h.titleA}<br /><span class="underlined">{h.titleB}</span></h1>
+        <p class="lead hero-lead">{h.lead}</p>
+        <div class="hero-actions">
+          <a href={url(lang, ROUTES.contact)} class="btn btn-primary">{h.ctaPrimary}<Icon name="arrow" size={18} class="flip" /></a>
+          <a href={url(lang, ROUTES.services)} class="btn btn-secondary">{h.ctaServices}</a>
+        </div>
+        <ul class="hero-proof">
+          <li><Icon name="tickCircle" size={18} />{h.proof1}</li>
+          <li><Icon name="tickCircle" size={18} />{h.proof2}</li>
+          <li><Icon name="tickCircle" size={18} />{h.proof3}</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" role="img" aria-label={h.visualLabel}>
+        <div class="editor" dir="ltr">
+          <div class="editor-bar"><span></span><span></span><span></span><em>orders.service.ts</em></div>
+          <pre class="editor-code" aria-hidden="true"><code><i class="c-k">export async function</i> <i class="c-f">createOrder</i>(input: <i class="c-t">OrderInput</i>) {'{'}
+  <i class="c-k">const</i> order = <i class="c-k">await</i> db.orders.<i class="c-f">insert</i>(input);
+  <i class="c-k">await</i> payments.<i class="c-f">authorize</i>(order.id);
+  <i class="c-k">await</i> erp.<i class="c-f">sync</i>(order);
+  <i class="c-k">await</i> notify.<i class="c-f">customer</i>(order, <i class="c-s">'confirmed'</i>);
+  <i class="c-k">return</i> order;
+{'}'}
+
+<i class="c-c">// covered by automated tests</i></code></pre>
+          <div class="deploy">
+            <span class="deploy-dot"></span>
+            <div><strong>{h.deployLabel}</strong><span>{h.deployStatus}</span></div>
+            <span class="deploy-bar"><span></span></span>
+          </div>
+        </div>
+        <div class="float float-a"><span class="icon-tile float-icon"><Icon name="globe" size={20} /></span><span><strong>{h.float1}</strong>{h.float1Sub}</span></div>
+        <div class="float float-b"><span class="icon-tile float-icon"><Icon name="phone" size={20} /></span><span><strong>{h.float2}</strong>{h.float2Sub}</span></div>
+        <div class="float float-c"><span class="icon-tile float-icon"><Icon name="spark" size={20} /></span><span><strong>{h.float3}</strong>{h.float3Sub}</span></div>
+        <div class="float float-d"><span class="icon-tile float-icon"><Icon name="cloud" size={20} /></span><span><strong>{h.float4}</strong>{h.float4Sub}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">{h.servicesEyebrow}</p>
+          <h2 id="services-title">{h.servicesTitle}</h2>
+          <p class="lead">{h.servicesLead}</p>
+        </div>
+        <a href={url(lang, ROUTES.services)} class="btn btn-secondary">{d.ui.allServices}<Icon name="arrow" size={18} class="flip" /></a>
+      </div>
+      <ServiceCards lang={lang} />
+    </div>
+  </section>
+
+  <section aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">{h.whyEyebrow}</p>
+        <h2 id="why-title">{h.whyTitle}</h2>
+        <p class="lead">{h.whyLead}</p>
+      </div>
+      <ul class="grid grid-3">
+        {h.why.map((w, i) => (
+          <li class="card"><span class="icon-tile"><Icon name={WHY_ICONS[i]} size={24} /></span><h3>{w.title}</h3><p>{w.text}</p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-dark process" aria-labelledby="process-title">
+    <div class="process-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">{h.processEyebrow}</p>
+        <h2 id="process-title">{h.processTitle}</h2>
+        <p class="lead">{h.processLead}</p>
+      </div>
+      <ol class="steps">
+        {h.process.map((p, i) => (
+          <li class="step"><span class="step-num num">{String(i + 1).padStart(2, '0')}</span><h3>{p.title}</h3><p>{p.text}</p></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="ind-title">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">{h.industriesEyebrow}</p>
+          <h2 id="ind-title">{h.industriesTitle}</h2>
+          <p class="lead">{h.industriesLead}</p>
+        </div>
+        <a href={url(lang, ROUTES.industries)} class="link-arrow">{d.ui.industries}<Icon name="arrow" size={16} class="flip" /></a>
+      </div>
+      <ul class="grid grid-4">
+        {d.industries.items.map((it) => (
+          <li class="card ind"><span class="icon-tile"><Icon name={it.icon} size={24} /></span><h3>{it.name}</h3><p>{it.text}</p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="tech-title">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow">{h.techEyebrow}</p>
+        <h2 id="tech-title">{h.techTitle}</h2>
+        <p class="lead">{h.techLead}</p>
+      </div>
+      <ul class="chips tech-chips">{HOME_TECH.map((n) => <li class="chip">{n}</li>)}</ul>
+      <p class="center-link"><a href={url(lang, ROUTES.technologies)} class="link-arrow">{d.ui.technologies}<Icon name="arrow" size={16} class="flip" /></a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="models-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">{h.modelsEyebrow}</p>
+        <h2 id="models-title">{h.modelsTitle}</h2>
+        <p class="lead">{h.modelsLead}</p>
+      </div>
+      <ul class="grid grid-3">
+        {d.hire.models.map((m) => (
+          <li class="card model">
+            <span class="badge">{m.best}</span>
+            <h3>{m.name}</h3>
+            <p>{m.text}</p>
+            <ul class="check-list">{m.points.map((p) => <li><Icon name="tick" size={18} />{p}</li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <FAQ items={h.faq} title={d.ui.faqTitle} eyebrow={h.faqEyebrow} alt />
+  <FinalCTA lang={lang} />
+</Layout>
+
+<style>
+  .hero { padding-block: clamp(40px, 5vw, 72px) clamp(56px, 6vw, 96px); position: relative; overflow: hidden; }
+  .hero-bg { pointer-events: none; position: absolute; inset: 0; }
+  .orb { filter: blur(80px); border-radius: 50%; position: absolute; }
+  .orb-a { background: var(--spectrum-conic); opacity: .22; width: 520px; height: 520px; top: -140px; inset-inline-end: -80px; }
+  .orb-b { opacity: .1; background: #3a2fd6; width: 420px; height: 420px; bottom: -220px; inset-inline-start: -160px; }
+  .grid-lines { background-image: linear-gradient(90deg, var(--grid-line) 1px, transparent 1px), linear-gradient(var(--grid-line) 1px, transparent 1px); background-size: 56px 56px; position: absolute; inset: 0; -webkit-mask-image: radial-gradient(at 70% 30%, #000 0%, transparent 65%); mask-image: radial-gradient(at 70% 30%, #000 0%, transparent 65%); }
+  .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: clamp(32px, 4.5vw, 56px); display: grid; position: relative; }
+  .hero-title { margin-top: 24px; }
+  .underlined { position: relative; display: inline-block; }
+  .underlined::after { content: ''; background: var(--spectrum); z-index: -1; border-radius: 999px; height: .14em; position: absolute; bottom: .02em; left: 0; right: 0; }
+  .hero-lead { max-width: 54ch; margin-top: 24px; }
+  .hero-actions { flex-wrap: wrap; gap: 12px; margin-top: 36px; display: flex; }
+  .hero-proof { font-size: var(--fs-sm); color: var(--muted); flex-wrap: wrap; gap: 10px 24px; margin-top: 36px; display: flex; }
+  .hero-proof li { align-items: center; gap: 8px; display: inline-flex; }
+  .hero-proof :global(svg) { color: var(--brand); }
+
+  .hero-visual { place-items: center; min-height: 600px; display: grid; position: relative; }
+  .editor { width: min(100%, 480px); border-radius: 22px; background: #0e1120; border: 1px solid light-dark(#0e1120, #2a2f4a); box-shadow: var(--shadow-lg); overflow: hidden; color: #c4c8d8; position: relative; }
+  .editor::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: var(--spectrum); }
+  .editor-bar { display: flex; align-items: center; gap: 7px; padding: 14px 18px; border-bottom: 1px solid #ffffff14; }
+  .editor-bar span { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
+  .editor-bar span:nth-child(2) { background: #febc2e; }
+  .editor-bar span:nth-child(3) { background: #28c840; }
+  .editor-bar em { font-style: normal; font-size: .75rem; color: #8a90a3; margin-left: 10px; }
+  .editor-code { margin: 0; padding: 20px 22px; font: 500 .8rem/1.75 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; overflow-x: auto; }
+  .editor-code i { font-style: normal; }
+  .c-k { color: #b99bff; } .c-f { color: #6fd3ff; } .c-t { color: #ffcf6a; } .c-s { color: #7ee2a8; } .c-c { color: #7d849b; }
+  .deploy { display: flex; align-items: center; gap: 12px; margin: 0 16px 16px; padding: 12px 14px; border-radius: 14px; background: #ffffff0d; border: 1px solid #ffffff1a; font-size: .78rem; }
+  .deploy strong { display: block; color: #fff; font-size: .85rem; }
+  .deploy-dot { width: 10px; height: 10px; border-radius: 50%; background: #19c37d; box-shadow: 0 0 0 4px #19c37d33; flex-shrink: 0; }
+  .deploy-bar { margin-left: auto; width: 90px; height: 6px; border-radius: 6px; background: #ffffff1a; overflow: hidden; }
+  .deploy-bar span { display: block; height: 100%; width: 100%; background: var(--spectrum); }
+  .float { border: 1px solid var(--line); box-shadow: var(--shadow); color: var(--muted); background: var(--float-bg); border-radius: 18px; align-items: center; gap: 12px; padding: 10px 16px 10px 10px; font-size: .78rem; display: flex; position: absolute; line-height: 1.35; }
+  .float strong { color: var(--ink); font-size: .9rem; display: block; }
+  .float-icon { border-radius: 12px; width: 40px; height: 40px; }
+  .float-a { top: 0; left: -4%; }
+  .float-b { top: 34%; right: -7%; }
+  .float-c { bottom: 0; left: 0; }
+  .float-d { bottom: 0; right: -2%; }
+  @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } .hero-visual { width: 100%; max-width: 560px; margin-inline: auto; } }
+  @media (max-width: 600px) { .float { display: none; } .hero-visual { min-height: 0; } }
+
+  .section-head.split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; max-width: none; }
+  .section-head.split > div { max-width: 760px; }
+
+  .process { position: relative; overflow: hidden; }
+  .process-glow { background: var(--spectrum-conic); opacity: .18; filter: blur(90px); border-radius: 50%; width: 640px; height: 640px; position: absolute; top: -200px; inset-inline-end: -200px; }
+  .process .container { position: relative; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 16px; counter-reset: s; }
+  .step { border-radius: var(--radius-lg); background: #ffffff0a; border: 1px solid #ffffff1f; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+  .step-num { font-size: 2rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 8px; }
+  .step h3 { font-size: 1.125rem; }
+  .step p { color: var(--on-dark-muted); font-size: var(--fs-sm); }
+
+  .tech-chips { justify-content: center; max-width: 920px; margin-inline: auto; }
+  .center-link { text-align: center; margin-top: 28px; }
+  .model .badge { align-self: flex-start; background: var(--brand-soft); color: var(--brand-ink); }
+  .model .check-list { margin-top: 8px; font-size: var(--fs-sm); }
+</style>

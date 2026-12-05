@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Seaneb.Net",
+    "defaultTitle": "Seaneb.Net — oprogramowanie na zamówienie, software house",
+    "defaultDescription": "Seaneb.Net tworzy oprogramowanie na zamówienie, aplikacje webowe i mobilne, rozwiązania AI i platformy chmurowe dla firm na całym świecie. Dział Seaneb Technologies Pvt Ltd, Indie."
+  },
+  "ui": {
+    "skip": "Przejdź do treści",
+    "home": "Strona główna",
+    "services": "Usługi",
+    "allServices": "Wszystkie usługi",
+    "industries": "Branże",
+    "technologies": "Technologie",
+    "hire": "Zatrudnij programistów",
+    "company": "Firma",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "legal": "Informacje prawne",
+    "getQuote": "Porozmawiajmy o projekcie",
+    "learnMore": "Dowiedz się więcej",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "language": "Język",
+    "theme": "Motyw kolorystyczny",
+    "themeSystem": "Systemowy",
+    "themeLight": "Jasny",
+    "themeDark": "Ciemny",
+    "breadcrumb": "Ścieżka nawigacji",
+    "followUs": "Obserwuj Seaneb.Net",
+    "opensNewTab": "otwiera się w nowej karcie",
+    "servicesKicker": "Co tworzymy",
+    "servicesMenuFoot": "Nie wiedzą Państwo, od czego zacząć?",
+    "companyKicker": "Seaneb.Net",
+    "menuAboutDesc": "Kim jesteśmy i jak pracujemy",
+    "menuIndustriesDesc": "Branże, dla których tworzymy oprogramowanie",
+    "menuTechDesc": "Języki, frameworki i chmura",
+    "menuHireDesc": "Dedykowani inżynierowie i zespoły",
+    "menuContactDesc": "E-mail lub wizyta w naszym biurze w Anand",
+    "partOf": "Część Seaneb Technologies Pvt Ltd",
+    "footerTag": "Seaneb.Net to dział Seaneb Technologies Pvt Ltd zajmujący się tworzeniem oprogramowania na zamówienie. Projektujemy, budujemy i utrzymujemy oprogramowanie dopasowane do sposobu działania Państwa firmy.",
+    "footerRights": "© {year} Seaneb Technologies Pvt Ltd. Wszelkie prawa zastrzeżone.",
+    "footerDpiit": "Seaneb Technologies posiada uznanie DPIIT, rządu Indii —",
+    "footerDpiitLink": "Certyfikat nr DIPP30161",
+    "footerParent": "Odwiedź Seaneb Technologies",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "notFoundTitle": "Nie znaleziono strony",
+    "notFoundText": "Strona, której Państwo szukają, nie istnieje lub została przeniesiona.",
+    "notFoundCta": "Wróć na stronę główną"
+  },
+  "home": {
+    "metaTitle": "Oprogramowanie na zamówienie — software house | Seaneb.Net",
+    "metaDescription": "Software house Seaneb.Net: oprogramowanie na zamówienie, aplikacje webowe i mobilne, AI i chmura. Inżynierowie z Indii — od pomysłu do wdrożenia.",
+    "pill": "Oprogramowanie na zamówienie",
+    "titleA": "Oprogramowanie skrojone",
+    "titleB": "pod Państwa biznes.",
+    "lead": "Seaneb.Net projektuje, tworzy i utrzymuje oprogramowanie na zamówienie — platformy webowe, aplikacje mobilne, funkcje AI i systemy chmurowe — dla firm, którym gotowe narzędzia już nie wystarczają.",
+    "ctaPrimary": "Porozmawiajmy o projekcie",
+    "ctaServices": "Poznaj usługi",
+    "proof1": "100% praw do kodu źródłowego po Państwa stronie",
+    "proof2": "Model fixed price lub dedykowany zespół",
+    "proof3": "Część Seaneb Technologies Pvt Ltd",
+    "visualLabel": "Ilustracja przedstawiająca edytor kodu i panel wdrożeń projektu oprogramowania na zamówienie.",
+    "float1": "Aplikacje webowe",
+    "float1Sub": "Szybkie, dostępne, gotowe na SEO",
+    "float2": "Mobile",
+    "float2Sub": "iOS i Android",
+    "float3": "AI",
+    "float3Sub": "Asystenci i automatyzacja",
+    "float4": "Chmura",
+    "float4Sub": "Bezpieczna i skalowalna",
+    "deployLabel": "Wdrożenie produkcyjne",
+    "deployStatus": "Wszystkie testy zaliczone",
+    "servicesEyebrow": "Usługi",
+    "servicesTitle": "Kompleksowe tworzenie oprogramowania na zamówienie",
+    "servicesLead": "Od pierwszych warsztatów po lata wsparcia — jeden zespół odpowiada za cały cykl życia Państwa produktu.",
+    "whyEyebrow": "Dlaczego Seaneb.Net",
+    "whyTitle": "Partnerzy technologiczni, a nie tylko wykonawcy",
+    "whyLead": "Działamy jak przedłużenie Państwa zespołu: trudne pytania zadajemy na starcie, co tydzień pokazujemy postępy i piszemy oprogramowanie, które łatwo utrzymać długo po wdrożeniu.",
+    "why": [
+      {
+        "title": "Najpierw biznes",
+        "text": "Zanim powstanie pierwsza linijka kodu, każdą funkcję wiążemy z mierzalnym celem — przychodem, zaoszczędzonym czasem lub mniejszą liczbą błędów."
+      },
+      {
+        "title": "Wszystko należy do Państwa",
+        "text": "Kod źródłowy, projekty, dokumentacja i konta chmurowe są Państwa własnością. Bez vendor lock-in i ukrytych licencji."
+      },
+      {
+        "title": "Bezpieczeństwo od podstaw",
+        "text": "Zasada najmniejszych uprawnień, szyfrowanie danych, code review i skanowanie zależności to standard w każdym projekcie, a nie dodatek."
+      },
+      {
+        "title": "Przejrzysta realizacja",
+        "text": "Krótkie sprinty, środowisko demonstracyjne na żywo i wspólna tablica zadań sprawiają, że zawsze wiedzą Państwo, co zostało zrobione i co dalej."
+      },
+      {
+        "title": "Rozwiązania na lata",
+        "text": "Czysta architektura, testy automatyczne i pipeline'y CI/CD sprawiają, że oprogramowanie łatwo rozwijać, a jego utrzymanie jest tanie."
+      },
+      {
+        "title": "Wspólne godziny pracy w różnych strefach czasowych",
+        "text": "Nasz zespół w Indiach planuje wspólne godziny pracy z klientami z Europy, krajów Zatoki Perskiej i innych regionów, umożliwiając współpracę w czasie rzeczywistym."
+      }
+    ],
+    "processEyebrow": "Jak pracujemy",
+    "processTitle": "Jasna droga od pomysłu do produkcji",
+    "processLead": "Sprawdzony, sześcioetapowy proces ogranicza ryzyko, a zakres, budżet i harmonogram są widoczne od pierwszego dnia.",
+    "process": [
+      {
+        "title": "Analiza",
+        "text": "Warsztaty, podczas których poznajemy użytkowników, cele, ograniczenia i miary sukcesu."
+      },
+      {
+        "title": "Planowanie",
+        "text": "Zakres, architektura, wycena i roadmapa wydań do Państwa akceptacji."
+      },
+      {
+        "title": "Projektowanie",
+        "text": "Makiety, prototypy i system UI przetestowany z prawdziwymi użytkownikami."
+      },
+      {
+        "title": "Wytwarzanie",
+        "text": "Sprinty w metodyce Agile z cotygodniowymi demo, code review i testami automatycznymi."
+      },
+      {
+        "title": "Wdrożenie",
+        "text": "Kontrole bezpieczeństwa, optymalizacja wydajności i wdrożenie bez przestojów."
+      },
+      {
+        "title": "Rozwój",
+        "text": "Monitoring, wsparcie i ciągłe ulepszanie po uruchomieniu."
+      }
+    ],
+    "industriesEyebrow": "Branże",
+    "industriesTitle": "Wiedza branżowa, która przyspiesza realizację",
+    "industriesLead": "Tworzymy oprogramowanie dla firm z wielu sektorów — regulowanych, przetwarzających duże ilości danych i obsługujących klientów końcowych.",
+    "techEyebrow": "Technologie",
+    "techTitle": "Nowoczesne, sprawdzone stosy technologiczne",
+    "techLead": "Narzędzia dobieramy pod kątem długoterminowego utrzymania, dostępności specjalistów na rynku i całkowitego kosztu — a nie mody.",
+    "modelsEyebrow": "Modele współpracy",
+    "modelsTitle": "Współpraca na Państwa warunkach",
+    "modelsLead": "Można zacząć od analizy przedwdrożeniowej w modelu fixed price, skalować się z dedykowanym zespołem lub postawić na elastyczność modelu time & materials.",
+    "faqEyebrow": "FAQ",
+    "faq": [
+      {
+        "q": "Czym jest tworzenie oprogramowania na zamówienie?",
+        "a": "Tworzenie oprogramowania na zamówienie to proces projektowania, budowy i utrzymania oprogramowania przygotowanego z myślą o konkretnych użytkownikach, procesach i celach jednej organizacji — zamiast dostosowywania uniwersalnego, gotowego produktu."
+      },
+      {
+        "q": "Ile kosztuje oprogramowanie na zamówienie?",
+        "a": "Koszt zależy od zakresu, złożoności, integracji i wielkości zespołu. Po krótkiej analizie przedstawiamy wycenę fixed price dla jasno określonych prac lub miesięczną stawkę za dedykowany zespół. Zawsze zaczynamy od najmniejszego wydania, które przynosi realną wartość."
+      },
+      {
+        "q": "Jak długo trwa stworzenie aplikacji?",
+        "a": "Dobrze zdefiniowany MVP (minimum viable product) powstaje zazwyczaj w 8–16 tygodni. Większe platformy dostarczamy etapami — z działającymi wydaniami co kilka tygodni zamiast jednego dużego startu."
+      },
+      {
+        "q": "Do kogo należy kod źródłowy?",
+        "a": "Do Państwa. Po uregulowaniu pełnej płatności przekazujemy całą własność intelektualną, kod źródłowy, projekty i dokumentację, a kod znajduje się w repozytoriach pod Państwa kontrolą."
+      },
+      {
+        "q": "Czy podpisują Państwo umowę NDA?",
+        "a": "Tak. Chętnie podpiszemy umowę o zachowaniu poufności, zanim przekażą nam Państwo jakiekolwiek poufne informacje o swoim pomyśle lub firmie."
+      },
+      {
+        "q": "Czy mogą Państwo współpracować z naszym obecnym zespołem lub systemem?",
+        "a": "Tak. Regularnie wzmacniamy zespoły wewnętrzne, przejmujemy istniejący kod oraz modernizujemy i integrujemy systemy legacy bez zatrzymywania działalności firmy."
+      }
+    ],
+    "ctaTitle": "Mają Państwo pomysł na oprogramowanie? Zrealizujmy go.",
+    "ctaLead": "Prosimy opisać, co chcą Państwo zbudować. Odpowie inżynier — nie handlowiec — z pytaniami, możliwymi rozwiązaniami i kolejnymi krokami.",
+    "ctaButton": "Napisz: hello@seaneb.net",
+    "ctaSecondary": "Zatrudnij programistów"
+  },
+  "services": {
+    "metaTitle": "Usługi tworzenia oprogramowania na zamówienie | Seaneb.Net",
+    "metaDescription": "Usługi Seaneb.Net: oprogramowanie na zamówienie, aplikacje webowe i mobilne, AI i ML, chmura i DevOps, UI/UX, systemy dla firm, testy QA i modernizacja.",
+    "eyebrow": "Usługi",
+    "title": "Usługi tworzenia oprogramowania na zamówienie",
+    "lead": "Mogą Państwo wybrać pojedynczą usługę lub powierzyć jednemu zespołowi strategię, projektowanie, development, testy i wsparcie całego produktu.",
+    "offeringsTitle": "Co dostarczamy",
+    "outcomesTitle": "Co Państwo zyskują",
+    "relatedTitle": "Powiązane usługi",
+    "items": [
+      {
+        "slug": "custom-software-development",
+        "icon": "code",
+        "name": "Oprogramowanie na zamówienie",
+        "short": "Aplikacje biznesowe szyte na miarę, które automatyzują procesy i odpowiadają temu, jak naprawdę pracują Państwa zespoły.",
+        "metaTitle": "Tworzenie oprogramowania na zamówienie | Seaneb.Net",
+        "metaDescription": "Oprogramowanie na zamówienie dla startupów i dużych firm: wymagania, architektura, development, testy i wsparcie. Kod należy do Państwa. Bezpłatna konsultacja.",
+        "intro": "Gotowe oprogramowanie zmusza firmę, by się do niego dostosowała. My tworzymy oprogramowanie, które dostosowuje się do Państwa biznesu — od narzędzi wewnętrznych i portali klienta po kompletne produkty SaaS.",
+        "offerings": [
+          {
+            "title": "Product discovery",
+            "text": "Badania użytkowników, wymagania i uporządkowana według priorytetów roadmapa jeszcze przed rozpoczęciem developmentu."
+          },
+          {
+            "title": "Architektura oprogramowania",
+            "text": "Skalowalne i bezpieczne architektury oparte na mikroserwisach lub dobrze zaprojektowanym monolicie — w zależności od potrzeb."
+          },
+          {
+            "title": "Tworzenie produktów SaaS",
+            "text": "Platformy multi-tenant z subskrypcjami, rolami, rozliczeniami i analityką."
+          },
+          {
+            "title": "Narzędzia wewnętrzne i portale",
+            "text": "Dashboardy, systemy back-office oraz portale dla klientów i partnerów."
+          },
+          {
+            "title": "Automatyzacja procesów",
+            "text": "Arkusze kalkulacyjne i ręczne czynności zastępujemy niezawodnymi procesami z pełną ścieżką audytu."
+          },
+          {
+            "title": "Integracje z systemami zewnętrznymi",
+            "text": "Integracja bramek płatniczych, systemów ERP i CRM, map, komunikatorów oraz API administracji publicznej."
+          }
+        ],
+        "outcomes": [
+          "Oprogramowanie dopasowane dokładnie do Państwa procesów",
+          "Niższe koszty operacyjne dzięki automatyzacji",
+          "Pełna własność kodu i danych",
+          "Roadmapa, która rośnie razem z firmą"
+        ],
+        "faq": [
+          {
+            "q": "Kiedy wybrać oprogramowanie na zamówienie zamiast gotowego produktu?",
+            "a": "Oprogramowanie na zamówienie warto wybrać, gdy Państwa proces stanowi przewagę konkurencyjną, gdy koszty licencji rosną z każdym nowym użytkownikiem lub gdy potrzebne są integracje i kontrola nad danymi, których gotowe narzędzia nie zapewniają."
+          },
+          {
+            "q": "Czy tworzą Państwo MVP dla startupów?",
+            "a": "Tak. Pomagamy założycielom zdefiniować najmniejszy wartościowy produkt, szybko go zbudować i zaprojektować tak, by mógł się skalować po osiągnięciu product–market fit."
+          },
+          {
+            "q": "Z jakich technologii Państwo korzystają?",
+            "a": "Zazwyczaj z TypeScript, React, Node.js, Python, .NET lub Java na AWS, Azure albo Google Cloud — dobranych do Państwa zespołu, budżetu i długoterminowego utrzymania."
+          }
+        ]
+      },
+      {
+        "slug": "web-application-development",
+        "icon": "globe",
+        "name": "Tworzenie aplikacji webowych",
+        "short": "Szybkie, bezpieczne i przyjazne SEO aplikacje webowe, portale i aplikacje PWA, które skalują się wraz z ruchem.",
+        "metaTitle": "Tworzenie aplikacji webowych na zamówienie | Seaneb.Net",
+        "metaDescription": "Aplikacje webowe na zamówienie w React, Next.js, Astro, Node.js i Python. Szybkie, dostępne, bezpieczne i przyjazne SEO aplikacje oraz portale internetowe.",
+        "intro": "Aplikacja webowa jest często pierwszym i najczęstszym punktem styku klientów z Państwa marką. Tworzymy aplikacje, które szybko się ładują, dobrze pozycjonują i pozostają niezawodne przy realnym ruchu.",
+        "offerings": [
+          {
+            "title": "Portale i dashboardy",
+            "text": "Portale dla klientów, partnerów i pracowników z dostępem opartym na rolach i danymi w czasie rzeczywistym."
+          },
+          {
+            "title": "Progresywne aplikacje webowe (PWA)",
+            "text": "Instalowalne aplikacje działające offline na każdym urządzeniu, z jednej bazy kodu."
+          },
+          {
+            "title": "Strony firmowe i marketingowe",
+            "text": "Wielojęzyczne, wydajne strony z danymi strukturalnymi i wskaźnikami Core Web Vitals na zielono."
+          },
+          {
+            "title": "Platformy e-commerce",
+            "text": "Sklepy internetowe na zamówienie, marketplace'y i headless commerce z bezpiecznym procesem płatności."
+          },
+          {
+            "title": "Tworzenie API i backendu",
+            "text": "Solidne API REST i GraphQL, uwierzytelnianie i przetwarzanie w tle."
+          },
+          {
+            "title": "Dostępność i wydajność",
+            "text": "Interfejsy zgodne z WCAG i budżety wydajności wpisane w proces."
+          }
+        ],
+        "outcomes": [
+          "Szybkie strony, które konwertują i są wysoko w wynikach wyszukiwania",
+          "Dostępność dla każdego użytkownika",
+          "Bezpieczne, dobrze udokumentowane API",
+          "Infrastruktura skalująca się wraz z ruchem"
+        ],
+        "faq": [
+          {
+            "q": "Z jakimi frameworkami webowymi Państwo pracują?",
+            "a": "Na frontendzie z React, Next.js, Astro, Vue i Angular, a na backendzie z Node.js, Python (Django, FastAPI), .NET, Java (Spring) i PHP (Laravel)."
+          },
+          {
+            "q": "Czy moja aplikacja webowa będzie przyjazna SEO?",
+            "a": "Tak. Stosujemy renderowanie po stronie serwera lub statyczne, semantyczny HTML, dane strukturalne, czytelne adresy URL, mapy witryny i szybkie ładowanie, aby ułatwić wyszukiwarkom indeksowanie treści."
+          },
+          {
+            "q": "Czy mogą Państwo przeprojektować lub przebudować istniejącą stronę?",
+            "a": "Tak. Przeprowadzamy audyt obecnej strony, zachowujemy pozycje w wyszukiwarce dzięki prawidłowym przekierowaniom i przenosimy treści na szybszą, łatwiejszą w zarządzaniu platformę."
+          }
+        ]
+      },
+      {
+        "slug": "mobile-app-development",
+        "icon": "phone",
+        "name": "Tworzenie aplikacji mobilnych",
+        "short": "Natywne i wieloplatformowe aplikacje na iOS i Androida z dopracowanym UX i niezawodnym backendem.",
+        "metaTitle": "Tworzenie aplikacji mobilnych iOS i Android | Seaneb.Net",
+        "metaDescription": "Tworzenie aplikacji mobilnych na iOS i Androida we Flutter, React Native, Swift i Kotlin. Od projektu UX po publikację w App Store i Google Play.",
+        "intro": "Projektujemy i tworzymy aplikacje mobilne, których ludzie nie usuwają z telefonów — szybkie, intuicyjne i niezawodne — i zajmujemy się wszystkim, od API backendu po akceptację w sklepach.",
+        "offerings": [
+          {
+            "title": "Aplikacje wieloplatformowe",
+            "text": "Aplikacje we Flutter i React Native ze wspólną bazą kodu dla iOS i Androida."
+          },
+          {
+            "title": "Natywne iOS i Android",
+            "text": "Aplikacje w Swift i Kotlin, gdy potrzebna jest maksymalna wydajność lub głęboki dostęp do funkcji urządzenia."
+          },
+          {
+            "title": "Projektowanie UX i UI aplikacji mobilnych",
+            "text": "Projekty zgodne z wytycznymi platform, prototypy i testy użyteczności."
+          },
+          {
+            "title": "Backend i API",
+            "text": "Bezpieczne API, powiadomienia push, płatności, mapy i synchronizacja w czasie rzeczywistym."
+          },
+          {
+            "title": "Publikacja w sklepach",
+            "text": "Karty aplikacji, weryfikacja zgodności, zarządzanie wydaniami i stopniowe wdrażanie."
+          },
+          {
+            "title": "Utrzymanie i aktualizacje systemów",
+            "text": "Monitoring awarii, analityka i aktualizacje pod nowe wersje iOS i Androida."
+          }
+        ],
+        "outcomes": [
+          "Jeden zespół od aplikacji, backendu i designu",
+          "Szybsze wejście na rynek dzięki współdzielonemu kodowi",
+          "Sprawna akceptacja w sklepach i bezproblemowe wydania",
+          "Aplikacje zgodne z nowymi wersjami systemów"
+        ],
+        "faq": [
+          {
+            "q": "Aplikacja natywna czy wieloplatformowa?",
+            "a": "Rozwiązanie wieloplatformowe (Flutter lub React Native) sprawdza się w większości aplikacji biznesowych i obniża koszty. Development natywny jest lepszy dla aplikacji intensywnie wykorzystujących grafikę lub wymagających głębokiego dostępu do sprzętu. Rekomendację przygotowujemy na podstawie funkcji i budżetu."
+          },
+          {
+            "q": "Czy publikują Państwo aplikacje w App Store i Google Play?",
+            "a": "Tak. Przygotowujemy karty aplikacji oraz zajmujemy się zgłoszeniem, uwagami z weryfikacji i publikacją na Państwa kontach deweloperskich."
+          },
+          {
+            "q": "Czy mogą Państwo dodać funkcje do istniejącej aplikacji?",
+            "a": "Tak. Analizujemy istniejący kod, w razie potrzeby go stabilizujemy, a następnie kontynuujemy rozwój."
+          }
+        ]
+      },
+      {
+        "slug": "ai-ml-development",
+        "icon": "spark",
+        "name": "AI i uczenie maszynowe",
+        "short": "Asystenci oparci na generatywnej AI, inteligentna automatyzacja i modele predykcyjne, które rozwiązują realne problemy biznesowe.",
+        "metaTitle": "Wdrożenia AI i uczenia maszynowego dla firm | Seaneb.Net",
+        "metaDescription": "Rozwiązania AI na zamówienie: asystenci generatywnej AI, RAG, przetwarzanie dokumentów, wizja komputerowa i analityka predykcyjna. Bezpiecznie.",
+        "intro": "AI jest użyteczna, gdy ma dostęp do Państwa danych i procesów. Tworzymy praktyczne funkcje AI — z jasną ewaluacją, kontrolą prywatności i nadzorem człowieka — które przynoszą mierzalne efekty.",
+        "offerings": [
+          {
+            "title": "Asystenci generatywnej AI",
+            "text": "Czaty i copiloty oparte na Państwa własnych dokumentach i systemach."
+          },
+          {
+            "title": "Retrieval-augmented generation (RAG)",
+            "text": "Wyszukiwanie i odpowiadanie na pytania w oparciu o bazę wiedzy, z podaniem źródeł."
+          },
+          {
+            "title": "Inteligentne przetwarzanie dokumentów",
+            "text": "Wyodrębnianie danych z faktur, formularzy i umów oraz ich automatyczne przekazywanie dalej."
+          },
+          {
+            "title": "Analityka predykcyjna",
+            "text": "Prognozowanie popytu, odejść klientów lub ryzyka z użyciem modeli uczenia maszynowego."
+          },
+          {
+            "title": "Wizja komputerowa",
+            "text": "Analiza obrazu i wideo na potrzeby inspekcji, zliczania i rozpoznawania."
+          },
+          {
+            "title": "Integracja AI i MLOps",
+            "text": "Bezpieczne wdrażanie, monitorowanie i ewaluacja modeli w Państwa istniejących produktach."
+          }
+        ],
+        "outcomes": [
+          "Godziny ręcznej pracy zautomatyzowane",
+          "Odpowiedzi oparte na Państwa własnych danych",
+          "Prywatność i kontrola dostępu od podstaw",
+          "Zmierzona skuteczność przed wdrożeniem i po nim"
+        ],
+        "faq": [
+          {
+            "q": "Czy moje dane są bezpieczne przy korzystaniu z AI?",
+            "a": "Projektujemy funkcje AI tak, by dane wrażliwe pozostawały u zatwierdzonych dostawców lub w Państwa własnej chmurze — z kontrolą dostępu, logowaniem i umowami, które wykluczają wykorzystanie Państwa danych do trenowania publicznych modeli."
+          },
+          {
+            "q": "Jak mierzą Państwo, czy funkcja AI działa?",
+            "a": "Przed rozpoczęciem prac tworzymy zestaw ewaluacyjny z rzeczywistych przykładów i przez cały projekt mierzymy względem niego trafność, koszt i czas odpowiedzi."
+          },
+          {
+            "q": "Czy AI można dodać do naszego obecnego oprogramowania?",
+            "a": "Tak. Większość naszych projektów AI polega na dodaniu asystentów, automatyzacji lub predykcji do aplikacji, z których klienci już korzystają."
+          }
+        ]
+      },
+      {
+        "slug": "cloud-devops",
+        "icon": "cloud",
+        "name": "Chmura i DevOps",
+        "short": "Architektura chmurowa, migracje, CI/CD i infrastruktura jako kod dla niezawodnych i efektywnych kosztowo systemów.",
+        "metaTitle": "Usługi chmurowe i DevOps — AWS, Azure, GCP | Seaneb.Net",
+        "metaDescription": "Chmura i DevOps: architektura AWS, Azure i Google Cloud, migracje, Kubernetes, CI/CD, infrastruktura jako kod, monitoring i optymalizacja kosztów.",
+        "intro": "Dobra infrastruktura jest niewidoczna: wdrożenia są rutyną, awarie rzadkością, a rachunki zrozumiałe. Projektujemy, migrujemy i utrzymujemy środowiska chmurowe, które działają właśnie tak.",
+        "offerings": [
+          {
+            "title": "Architektura chmurowa",
+            "text": "Bezpieczne i dobrze zaprojektowane rozwiązania w AWS, Microsoft Azure i Google Cloud."
+          },
+          {
+            "title": "Migracja do chmury",
+            "text": "Przeniesienie aplikacji i danych z infrastruktury on-premise lub innych chmur przy minimalnych przestojach."
+          },
+          {
+            "title": "Pipeline'y CI/CD",
+            "text": "Automatyczne budowanie, testowanie i wdrażanie, dzięki którym każdą zmianę można bezpiecznie wydać."
+          },
+          {
+            "title": "Kontenery i Kubernetes",
+            "text": "Konfiguracje Docker i Kubernetes dopasowane do rzeczywistego obciążenia."
+          },
+          {
+            "title": "Infrastruktura jako kod",
+            "text": "Terraform i podobne narzędzia zapewniające powtarzalne środowiska, które można poddać przeglądowi."
+          },
+          {
+            "title": "Monitoring i kontrola kosztów",
+            "text": "Obserwowalność, alerty i regularne przeglądy kosztów eliminujące zbędne wydatki."
+          }
+        ],
+        "outcomes": [
+          "Szybsze i bezpieczniejsze wdrożenia",
+          "Wyższa dostępność i szybsze przywracanie działania",
+          "Przewidywalne, zoptymalizowane koszty chmury",
+          "Udokumentowana infrastruktura, którą przejmie Państwa zespół"
+        ],
+        "faq": [
+          {
+            "q": "Z jakimi dostawcami chmury Państwo pracują?",
+            "a": "Pracujemy z Amazon Web Services, Microsoft Azure i Google Cloud, a także z prostszymi platformami, gdy lepiej odpowiadają potrzebom."
+          },
+          {
+            "q": "Czy mogą Państwo obniżyć nasze rachunki za chmurę?",
+            "a": "Często tak. Analizujemy wykorzystanie, dopasowujemy rozmiar zasobów, wprowadzamy autoskalowanie i tam, gdzie to zasadne, korzystamy z instancji zarezerwowanych lub spot."
+          },
+          {
+            "q": "Czy oferują Państwo stałe wsparcie DevOps?",
+            "a": "Tak. W ramach miesięcznego planu wsparcia możemy zarządzać środowiskami, wdrożeniami i monitoringiem."
+          }
+        ]
+      },
+      {
+        "slug": "ui-ux-design",
+        "icon": "pen",
+        "name": "Projektowanie UI/UX",
+        "short": "Projektowanie produktów oparte na badaniach, prototypy i design systemy, dzięki którym złożone oprogramowanie jest proste w obsłudze.",
+        "metaTitle": "Projektowanie UI/UX aplikacji web i mobile | Seaneb.Net",
+        "metaDescription": "Badania UX, strategia, makiety, prototypy, projekty UI i design systemy dla aplikacji webowych i mobilnych. Dostępny design nastawiony na konwersję.",
+        "intro": "To użyteczność decyduje o tym, czy ludzie zaczną korzystać z Państwa oprogramowania. Nasi projektanci pracują ramię w ramię z inżynierami, tworząc interfejsy czytelne, dostępne i realne do zbudowania.",
+        "offerings": [
+          {
+            "title": "Badania użytkowników",
+            "text": "Wywiady, analiza danych i mapowanie ścieżek, by znaleźć prawdziwe problemy."
+          },
+          {
+            "title": "Architektura informacji",
+            "text": "Struktura nawigacji i treści, która pomaga użytkownikom znaleźć to, czego szukają."
+          },
+          {
+            "title": "Makiety i prototypy",
+            "text": "Klikalne prototypy do walidacji pomysłów przed rozpoczęciem developmentu."
+          },
+          {
+            "title": "Projektowanie UI",
+            "text": "Nowoczesne interfejsy zgodne z identyfikacją marki — dla web, mobile i dashboardów."
+          },
+          {
+            "title": "Design systemy",
+            "text": "Komponenty i tokeny wielokrotnego użytku, wspólne dla projektantów i programistów."
+          },
+          {
+            "title": "Audyty dostępności",
+            "text": "Weryfikacja kontrastu, obsługi z klawiatury i czytników ekranu zgodnie z wytycznymi WCAG."
+          }
+        ],
+        "outcomes": [
+          "Wyższa adopcja i konwersja",
+          "Mniej zgłoszeń do wsparcia",
+          "Spójny design we wszystkich produktach",
+          "Szybszy development dzięki gotowym komponentom"
+        ],
+        "faq": [
+          {
+            "q": "Czy zajmują się Państwo tylko projektowaniem, czy także wdrożeniem?",
+            "a": "Jednym i drugim. Mogą Państwo zlecić nam wyłącznie projekt, ale projekty przebiegają najsprawniej, gdy ten sam zespół projektuje i buduje."
+          },
+          {
+            "q": "Z jakich narzędzi projektowych Państwo korzystają?",
+            "a": "Głównie z Figma do projektowania i prototypowania, z eksportem tokenów designu do wykorzystania w kodzie."
+          },
+          {
+            "q": "Czy mogą Państwo poprawić UX istniejącego produktu?",
+            "a": "Tak. Zaczynamy od audytu UX, ustalamy priorytety dla największych problemów i przeprojektowujemy je krok po kroku."
+          }
+        ]
+      },
+      {
+        "slug": "enterprise-software",
+        "icon": "building",
+        "name": "Oprogramowanie dla firm, ERP i CRM",
+        "short": "Systemy ERP, CRM i automatyzacja procesów biznesowych dopasowane do Państwa działalności i zintegrowane z Państwa danymi.",
+        "metaTitle": "Systemy ERP i CRM na zamówienie dla firm | Seaneb.Net",
+        "metaDescription": "Systemy ERP, CRM i aplikacje dla firm na zamówienie: magazyn, sprzedaż, HR, finanse i automatyzacja procesów zintegrowane z Państwa obecnymi systemami.",
+        "intro": "Dostosowanie uniwersalnych pakietów ERP i CRM często kosztuje więcej niż zbudowanie tego, czego naprawdę Państwo potrzebują. Tworzymy oprogramowanie wokół Państwa procesów i łączymy je z narzędziami, na których już Państwo polegają.",
+        "offerings": [
+          {
+            "title": "ERP na zamówienie",
+            "text": "Magazyn, zaopatrzenie, produkcja, finanse i raportowanie w jednym systemie."
+          },
+          {
+            "title": "CRM na zamówienie",
+            "text": "Leady, lejek sprzedaży, obsługa klienta i automatyzacja marketingu."
+          },
+          {
+            "title": "Narzędzia HR i kadrowe",
+            "text": "Ewidencja czasu pracy, dane do płac, obsługa pracowników terenowych i rekrutacja."
+          },
+          {
+            "title": "Automatyzacja procesów biznesowych",
+            "text": "Ścieżki akceptacji, powiadomienia i generowanie dokumentów."
+          },
+          {
+            "title": "Raportowanie i BI",
+            "text": "Dashboardy i raporty, które zamieniają dane operacyjne w decyzje."
+          },
+          {
+            "title": "Integracja systemów",
+            "text": "Integracja z systemami księgowymi, e-commerce, logistycznymi i starszymi bazami danych."
+          }
+        ],
+        "outcomes": [
+          "Jedno źródło prawdy dla całej działalności",
+          "Bez niespodzianek w opłatach licencyjnych za użytkownika",
+          "Procesy odzwierciedlające sposób pracy firmy",
+          "Wgląd w czasie rzeczywistym dla zarządu"
+        ],
+        "faq": [
+          {
+            "q": "Czy ERP na zamówienie jest lepszy niż SAP, Odoo czy Dynamics?",
+            "a": "Nie zawsze. Gotowe systemy ERP świetnie sprawdzają się w standardowych procesach. ERP na zamówienie opłaca się, gdy Państwa procesy są unikalne lub koszty licencji i dostosowań stale rosną. Uczciwie powiemy, które rozwiązanie będzie lepsze."
+          },
+          {
+            "q": "Czy mogą Państwo zintegrować system z naszym oprogramowaniem księgowym?",
+            "a": "Tak. Integrujemy się z popularnymi systemami księgowymi, płatniczymi i podatkowymi przez ich API lub bezpieczną wymianę danych."
+          },
+          {
+            "q": "Jak migrują Państwo dane ze starych systemów?",
+            "a": "Mapujemy, czyścimy i przenosimy dane w przećwiczonych etapach, weryfikując sumy i rekordy przed przełączeniem."
+          }
+        ]
+      },
+      {
+        "slug": "qa-testing",
+        "icon": "check",
+        "name": "Testowanie oprogramowania i QA",
+        "short": "Testy manualne i automatyczne funkcjonalności, wydajności, bezpieczeństwa i dostępności.",
+        "metaTitle": "Testowanie oprogramowania i usługi QA | Seaneb.Net",
+        "metaDescription": "Testowanie oprogramowania i QA: testy manualne i automatyczne, E2E, API, wydajnościowe, bezpieczeństwa i dostępności aplikacji webowych i mobilnych.",
+        "intro": "Błędy znalezione przez użytkowników są najdroższe. Nasi inżynierowie QA wbudowują jakość w każdy sprint, dzięki czemu wydania są przewidywalne, a klienci ufają Państwa produktowi.",
+        "offerings": [
+          {
+            "title": "Strategia testów",
+            "text": "Plany oparte na analizie ryzyka, skupiające wysiłek tam, gdzie awarie są najbardziej dotkliwe."
+          },
+          {
+            "title": "Automatyzacja testów",
+            "text": "Testy end-to-end, API i jednostkowe uruchamiane w Państwa pipeline CI."
+          },
+          {
+            "title": "Testy manualne i eksploracyjne",
+            "text": "Testy prowadzone przez ludzi na różnych przeglądarkach, urządzeniach i w realnych scenariuszach."
+          },
+          {
+            "title": "Testy wydajnościowe",
+            "text": "Testy obciążeniowe i przeciążeniowe, które ujawniają wąskie gardła przed startem."
+          },
+          {
+            "title": "Testy bezpieczeństwa",
+            "text": "Skanowanie podatności i weryfikacja pod kątem OWASP Top 10."
+          },
+          {
+            "title": "Testy dostępności",
+            "text": "Audyty obsługi z klawiatury, czytników ekranu i kontrastu kolorów."
+          }
+        ],
+        "outcomes": [
+          "Mniej incydentów na produkcji",
+          "Szybsze wydania bez obaw",
+          "Mierzalne pokrycie testami",
+          "Lepsze doświadczenie dla każdego użytkownika"
+        ],
+        "faq": [
+          {
+            "q": "Czy mogą Państwo testować oprogramowanie stworzone przez inny zespół?",
+            "a": "Tak. Oferujemy niezależne QA aplikacji tworzonych wewnętrznie lub przez innych dostawców."
+          },
+          {
+            "q": "Z jakich narzędzi do automatyzacji Państwo korzystają?",
+            "a": "Z Playwright, Cypress, Selenium, Appium, Postman i k6 — w zależności od platformy."
+          },
+          {
+            "q": "Czy dostarczają Państwo raporty z testów?",
+            "a": "Tak. Każdy cykl kończy się czytelnym raportem z defektami, ich priorytetem, krokami do odtworzenia i pokryciem testami."
+          }
+        ]
+      },
+      {
+        "slug": "software-modernization",
+        "icon": "refresh",
+        "name": "Modernizacja i wsparcie",
+        "short": "Modernizacja systemów legacy, przejmowanie istniejącego kodu i utrzymanie krytycznego oprogramowania w sprawnym działaniu.",
+        "metaTitle": "Modernizacja i utrzymanie systemów legacy | Seaneb.Net",
+        "metaDescription": "Modernizacja aplikacji legacy, przejęcie kodu, refaktoryzacja, przeniesienie do chmury oraz długoterminowe utrzymanie i wsparcie oprogramowania z jasnym SLA.",
+        "intro": "Stare oprogramowanie wciąż napędza wiele firm, ale każda zmiana staje się trudniejsza i bardziej ryzykowna. Modernizujemy krok po kroku i wspieramy działające systemy, aby nic po drodze nie przestało działać.",
+        "offerings": [
+          {
+            "title": "Audyt i przejęcie kodu",
+            "text": "Ocena jakości kodu, bezpieczeństwa i ryzyk, a następnie bezpieczne przejęcie odpowiedzialności."
+          },
+          {
+            "title": "Refaktoryzacja",
+            "text": "Poprawa struktury i pokrycia testami bez zmiany działania."
+          },
+          {
+            "title": "Zmiana platformy",
+            "text": "Przejście z przestarzałych frameworków lub serwerów na nowoczesne, wspierane technologie."
+          },
+          {
+            "title": "Modernizacja baz danych",
+            "text": "Aktualizacja, optymalizacja i migracja baz danych bez utraty danych."
+          },
+          {
+            "title": "Utrzymanie i wsparcie",
+            "text": "Poprawki błędów, łatki bezpieczeństwa, aktualizacje zależności i drobne usprawnienia."
+          },
+          {
+            "title": "Optymalizacja wydajności",
+            "text": "Wykrywanie i usuwanie wolnych stron, zapytań i procesów."
+          }
+        ],
+        "outcomes": [
+          "Mniejsze ryzyko technologiczne",
+          "Niższe koszty utrzymania",
+          "Systemy na wspieranych technologiach",
+          "Partner dostępny wtedy, gdy to naprawdę ważne"
+        ],
+        "faq": [
+          {
+            "q": "Czy mogą Państwo pracować nad oprogramowaniem napisanym przez kogoś innego?",
+            "a": "Tak. Zaczynamy od audytu kodu, dokumentujemy ustalenia i stabilizujemy system, zanim dodamy nowe funkcje."
+          },
+          {
+            "q": "Czy musimy przepisać wszystko od nowa?",
+            "a": "Rzadko. Zwykle modernizujemy przyrostowo, zastępując najpierw najbardziej ryzykowne elementy, podczas gdy system nadal działa."
+          },
+          {
+            "q": "Co obejmuje plan wsparcia?",
+            "a": "Monitoring, poprawki błędów, aktualizacje bezpieczeństwa i miesięczną pulę godzin na usprawnienia, z uzgodnionymi czasami reakcji."
+          }
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "metaTitle": "Branże — oprogramowanie na zamówienie | Seaneb.Net",
+    "metaDescription": "Oprogramowanie na zamówienie dla medycyny, fintech, handlu i e-commerce, edukacji, logistyki, produkcji, nieruchomości i turystyki — ze znajomością branż.",
+    "eyebrow": "Branże",
+    "title": "Oprogramowanie na zamówienie dla Państwa branży",
+    "lead": "Każdy sektor ma własne przepisy, użytkowników i dane. Wnosimy sprawdzone wzorce i dopasowujemy je do Państwa biznesu.",
+    "examples": "Typowe rozwiązania",
+    "items": [
+      {
+        "icon": "health",
+        "name": "Ochrona zdrowia",
+        "text": "Bezpieczne oprogramowanie z priorytetem prywatności dla klinik, laboratoriów i startupów medycznych.",
+        "examples": [
+          "Portale pacjenta i telemedycyna",
+          "Rejestracja wizyt i zarządzanie placówką",
+          "Procesy laboratoryjne i diagnostyczne"
+        ]
+      },
+      {
+        "icon": "bank",
+        "name": "Fintech i BFSI",
+        "text": "Niezawodne, audytowalne systemy dla instytucji pożyczkowych, ubezpieczycieli i firm płatniczych.",
+        "examples": [
+          "Obsługa wniosków kredytowych i KYC",
+          "Integracje płatności i portfeli",
+          "Dashboardy ryzyka i compliance"
+        ]
+      },
+      {
+        "icon": "cart",
+        "name": "Handel i e-commerce",
+        "text": "Platformy handlowe łączące sprzedaż online i stacjonarną.",
+        "examples": [
+          "Sklepy internetowe i marketplace'y na zamówienie",
+          "Zarządzanie magazynem i zamówieniami",
+          "Programy lojalnościowe i personalizacja"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "Edukacja i e-learning",
+        "text": "Platformy edukacyjne dla szkół, uczelni i firm szkoleniowych.",
+        "examples": [
+          "Systemy LMS",
+          "Egzaminy i testy online",
+          "Zarządzanie studentami i opłatami"
+        ]
+      },
+      {
+        "icon": "truck",
+        "name": "Logistyka i łańcuch dostaw",
+        "text": "Pełna widoczność i automatyzacja — od magazynu po drzwi klienta.",
+        "examples": [
+          "Śledzenie floty i dostaw",
+          "Zarządzanie magazynem (WMS)",
+          "Planowanie tras"
+        ]
+      },
+      {
+        "icon": "factory",
+        "name": "Produkcja",
+        "text": "Narzędzia cyfrowe łączące halę produkcyjną z zarządem.",
+        "examples": [
+          "Planowanie produkcji",
+          "Aplikacje do kontroli jakości",
+          "IoT i dashboardy maszyn"
+        ]
+      },
+      {
+        "icon": "home",
+        "name": "Nieruchomości i budownictwo",
+        "text": "Oprogramowanie dla deweloperów, pośredników i zespołów projektowych.",
+        "examples": [
+          "Portale nieruchomości i CRM",
+          "Zarządzanie projektami i budowami",
+          "Aplikacje dla najemców i zarządców obiektów"
+        ]
+      },
+      {
+        "icon": "plane",
+        "name": "Turystyka i hotelarstwo",
+        "text": "Rezerwacje i obsługa gości spójne we wszystkich kanałach.",
+        "examples": [
+          "Silniki rezerwacyjne",
+          "Zarządzanie hotelem i restauracją",
+          "Aplikacje mobilne dla gości"
+        ]
+      }
+    ]
+  },
+  "technologies": {
+    "metaTitle": "Technologie — nasz stack technologiczny | Seaneb.Net",
+    "metaDescription": "Seaneb.Net pracuje z React, Next.js, Astro, Node.js, Python, .NET, Java, Flutter, Swift, Kotlin, AWS, Azure, Google Cloud, Kubernetes, PostgreSQL i AI.",
+    "eyebrow": "Technologie",
+    "title": "Nasz stack technologiczny",
+    "lead": "Nie jesteśmy przywiązani do jednej technologii, ale mamy wyraźne zdanie: rekomendujemy dojrzałe, dobrze wspierane narzędzia, do których łatwo znaleźć specjalistów.",
+    "groups": [
+      {
+        "key": "frontend",
+        "name": "Frontend"
+      },
+      {
+        "key": "backend",
+        "name": "Backend"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobile"
+      },
+      {
+        "key": "cloud",
+        "name": "Chmura i DevOps"
+      },
+      {
+        "key": "data",
+        "name": "Dane i AI"
+      },
+      {
+        "key": "db",
+        "name": "Bazy danych"
+      },
+      {
+        "key": "qa",
+        "name": "Testowanie"
+      },
+      {
+        "key": "cms",
+        "name": "CMS i e-commerce"
+      }
+    ],
+    "principlesTitle": "Jak dobieramy technologie",
+    "principles": [
+      {
+        "title": "Adekwatność do celu",
+        "text": "Najprostszy stack spełniający Państwa wymagania dotyczące wydajności, bezpieczeństwa i skali."
+      },
+      {
+        "title": "Długoterminowe wsparcie",
+        "text": "Dojrzałe, aktywnie rozwijane rozwiązania open source i usługi chmurowe."
+      },
+      {
+        "title": "Łatwość rekrutacji",
+        "text": "Popularne technologie, dzięki którym nigdy nie są Państwo zależni od jednego dostawcy."
+      }
+    ]
+  },
+  "hire": {
+    "metaTitle": "Dedykowani programiści z Indii — outsourcing IT | Seaneb.Net",
+    "metaDescription": "Dedykowani programiści i zespoły: React, Node.js, Python, .NET, Java, Flutter, DevOps, QA i UI/UX. Elastyczne modele współpracy i pełna własność kodu.",
+    "eyebrow": "Zatrudnij programistów",
+    "title": "Dedykowani programiści i zespoły",
+    "lead": "Wzmocnią Państwo swój zespół doświadczonymi inżynierami, którzy pracują w Państwa narzędziach i sprintach, we wspólnych godzinach pracy — pod opieką Seaneb.Net.",
+    "rolesTitle": "Specjaliści do zatrudnienia",
+    "roles": [
+      {
+        "name": "Programiści frontend",
+        "stack": "React, Next.js, Vue, Angular, Astro"
+      },
+      {
+        "name": "Programiści backend",
+        "stack": "Node.js, Python, .NET, Java, PHP"
+      },
+      {
+        "name": "Programiści full-stack",
+        "stack": "TypeScript, React i Node.js"
+      },
+      {
+        "name": "Programiści aplikacji mobilnych",
+        "stack": "Flutter, React Native, Swift, Kotlin"
+      },
+      {
+        "name": "Inżynierowie AI i danych",
+        "stack": "Python, API LLM, RAG, pipeline'y ML"
+      },
+      {
+        "name": "Inżynierowie DevOps",
+        "stack": "AWS, Azure, GCP, Docker, Kubernetes, Terraform"
+      },
+      {
+        "name": "Inżynierowie QA",
+        "stack": "Playwright, Cypress, Appium, k6"
+      },
+      {
+        "name": "Projektanci UI/UX",
+        "stack": "Figma, prototypowanie, design systemy"
+      }
+    ],
+    "modelsTitle": "Modele współpracy",
+    "models": [
+      {
+        "name": "Fixed price",
+        "best": "Najlepszy przy jasno określonym zakresie",
+        "text": "Uzgodniony zakres, harmonogram i cena. Idealny dla MVP, etapów analizy i precyzyjnie wyspecyfikowanych projektów.",
+        "points": [
+          "Przewidywalny budżet",
+          "Płatności za kamienie milowe",
+          "Przejrzysta obsługa zmian w zakresie"
+        ]
+      },
+      {
+        "name": "Dedykowany zespół",
+        "best": "Najlepszy dla produktów rozwijanych długoterminowo",
+        "text": "Zespół pracujący w pełnym wymiarze wyłącznie nad Państwa produktem, rosnący wraz z roadmapą.",
+        "points": [
+          "Miesięczna stawka za inżyniera",
+          "Bezpośrednia komunikacja z zespołem",
+          "Zwiększanie lub zmniejszanie zespołu z wyprzedzeniem"
+        ]
+      },
+      {
+        "name": "Time & materials",
+        "best": "Najlepszy przy zmieniających się wymaganiach",
+        "text": "Płacą Państwo za faktycznie przepracowane godziny, z pełną swobodą zmiany priorytetów.",
+        "points": [
+          "Szczegółowe raporty godzin",
+          "Szybki start",
+          "Idealny do wsparcia i iteracyjnego rozwoju"
+        ]
+      }
+    ],
+    "stepsTitle": "Jak wygląda proces",
+    "steps": [
+      {
+        "title": "Określenie potrzeb",
+        "text": "Wskazują nam Państwo wymagane umiejętności, poziom doświadczenia i czas współpracy."
+      },
+      {
+        "title": "Poznanie inżynierów",
+        "text": "Rozmowy z wybranymi programistami i ocena ich dopasowania."
+      },
+      {
+        "title": "Sprint próbny",
+        "text": "Krótki okres próbny, który potwierdza, że współpraca się sprawdza."
+      },
+      {
+        "title": "Skalowanie bez obaw",
+        "text": "Dodawanie osób lub kompetencji w miarę rozwoju roadmapy."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "O Seaneb.Net — firma Seaneb Technologies",
+    "metaDescription": "Seaneb.Net to dział Seaneb Technologies Pvt Ltd z Anand (Gujarat, Indie), tworzący oprogramowanie na zamówienie dla klientów z całego świata.",
+    "eyebrow": "O nas",
+    "title": "Oprogramowanie na zamówienie od zespołu stojącego za Seaneb",
+    "lead": "Seaneb.Net to dział tworzenia oprogramowania na zamówienie w Seaneb Technologies Pvt Ltd — firmie technologicznej z siedzibą w Anand w stanie Gujarat w Indiach.",
+    "storyTitle": "Kim jesteśmy",
+    "story": [
+      "Seaneb Technologies tworzy produkty cyfrowe, z których korzystają lokalne firmy i społeczności. Seaneb.Net przenosi ten sam zespół inżynierów, procesy i standardy do projektów realizowanych dla klientów.",
+      "Pomagamy startupom, małym i średnim przedsiębiorstwom oraz dużym firmom zamieniać pomysły i ręczne procesy w niezawodne oprogramowanie — i zostajemy, by wspierać je po wdrożeniu.",
+      "Pracując z Indii dla klientów z Europy, Bliskiego Wschodu i innych regionów, łączymy solidną inżynierię ze wspólnymi godzinami pracy i komunikacją, których wymaga bliska współpraca."
+    ],
+    "valuesTitle": "W co wierzymy",
+    "values": [
+      {
+        "title": "Uczciwość zamiast obietnic",
+        "text": "Mówimy wprost, co zadziała, co nie i ile to naprawdę będzie kosztować."
+      },
+      {
+        "title": "Odpowiedzialność",
+        "text": "Odpowiadamy za rezultaty, a nie tylko za zadania."
+      },
+      {
+        "title": "Rzemiosło",
+        "text": "Czysty kod, dobre testy i przejrzysta dokumentacja to część naszej pracy."
+      },
+      {
+        "title": "Prywatność i bezpieczeństwo",
+        "text": "Traktujemy Państwa dane i dane Państwa użytkowników tak, jakby były naszymi własnymi."
+      }
+    ],
+    "factsTitle": "Informacje o firmie",
+    "facts": [
+      {
+        "label": "Podmiot prawny",
+        "value": "Seaneb Technologies Pvt Ltd"
+      },
+      {
+        "label": "Dział",
+        "value": "Seaneb.Net — oprogramowanie na zamówienie"
+      },
+      {
+        "label": "Siedziba",
+        "value": "Anand, Gujarat, Indie"
+      },
+      {
+        "label": "Uznanie",
+        "value": "Startup uznany przez DPIIT (DIPP30161)"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Kontakt — rozpocznijmy Państwa projekt | Seaneb.Net",
+    "metaDescription": "Zapraszamy do kontaktu w sprawie oprogramowania na zamówienie, aplikacji webowych i mobilnych: hello@seaneb.net lub biuro w Anand (Gujarat, Indie).",
+    "eyebrow": "Kontakt",
+    "title": "Porozmawiajmy o Państwa projekcie",
+    "lead": "Prosimy przesłać krótki opis tego, co chcą Państwo zbudować. Czytamy każdą wiadomość i odpowiadamy osobiście.",
+    "emailTitle": "E-mail",
+    "emailText": "Najszybszy sposób kontaktu z naszym zespołem.",
+    "addressTitle": "Biuro",
+    "addressLines": [
+      "F8 Madhav Arcade",
+      "Jol, Anand",
+      "Gujarat, Indie"
+    ],
+    "mapLink": "Otwórz w Google Maps",
+    "socialTitle": "Media społecznościowe",
+    "briefTitle": "Co warto zawrzeć w wiadomości",
+    "brief": [
+      "Kilka zdań o firmie i jej użytkownikach",
+      "Problem do rozwiązania lub pomysł do zrealizowania",
+      "Informacje o istniejących systemach, projektach lub dokumentach",
+      "Preferowany harmonogram i przedział budżetu",
+      "Czy przed przekazaniem szczegółów potrzebna jest umowa NDA"
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Polityka prywatności | Seaneb.Net",
+    "metaDescription": "Jak Seaneb.Net i Seaneb Technologies Pvt Ltd przetwarzają dane osobowe w tym serwisie.",
+    "title": "Polityka prywatności",
+    "updated": "Ostatnia aktualizacja: 5 grudnia 2026 r.",
+    "sections": [
+      {
+        "h": "Kim jesteśmy",
+        "p": "Operatorem tej strony internetowej jest Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, Indie, działająca na rzecz swojego działu tworzenia oprogramowania na zamówienie Seaneb.Net."
+      },
+      {
+        "h": "Jakie dane zbieramy",
+        "p": "Ta strona nie korzysta z formularzy, kont użytkowników, reklam ani analitycznych plików cookie. Jeśli napiszą Państwo do nas e-mail, otrzymamy Państwa adres e-mail oraz informacje, które zdecydują się Państwo zawrzeć w wiadomości."
+      },
+      {
+        "h": "Jak wykorzystujemy dane",
+        "p": "Przesłane informacje wykorzystujemy wyłącznie po to, aby odpowiedzieć na wiadomość oraz omówić lub zrealizować usługi, o które Państwo pytają. Nie sprzedajemy danych osobowych."
+      },
+      {
+        "h": "Hosting",
+        "p": "Strona jest witryną statyczną hostowaną w GitHub Pages. Dostawca hostingu może przetwarzać dane techniczne, takie jak adresy IP w logach serwera, w celu zapewnienia bezpieczeństwa i niezawodności."
+      },
+      {
+        "h": "Państwa prawa",
+        "p": "Mogą Państwo zażądać dostępu do posiadanych przez nas danych osobowych, ich sprostowania lub usunięcia, zgodnie z obowiązującymi przepisami, takimi jak indyjska ustawa o ochronie cyfrowych danych osobowych (Digital Personal Data Protection Act) oraz unijne RODO. Prosimy pisać na adres hello@seaneb.net."
+      },
+      {
+        "h": "Zmiany",
+        "p": "Możemy aktualizować niniejszą politykę. Data na górze strony wskazuje, kiedy wprowadzono ostatnie zmiany."
+      }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Regulamin korzystania ze strony | Seaneb.Net",
+    "metaDescription": "Warunki korzystania ze strony Seaneb.Net prowadzonej przez Seaneb Technologies Pvt Ltd, Anand, Indie: dozwolone użycie, własność intelektualna i odpowiedzialność.",
+    "title": "Regulamin korzystania ze strony",
+    "updated": "Ostatnia aktualizacja: 5 grudnia 2026 r.",
+    "sections": [
+      {
+        "h": "Korzystanie ze strony",
+        "p": "Ta strona zawiera ogólne informacje o usługach Seaneb.Net, działu Seaneb Technologies Pvt Ltd. Można z niej korzystać wyłącznie w celach zgodnych z prawem."
+      },
+      {
+        "h": "Brak oferty i umowy",
+        "p": "Treści na tej stronie mają charakter wyłącznie informacyjny i nie stanowią oferty ani umowy. Usługi są świadczone wyłącznie na podstawie odrębnej umowy zawartej w formie pisemnej."
+      },
+      {
+        "h": "Własność intelektualna",
+        "p": "Nazwa Seaneb, logotypy i treści strony należą do Seaneb Technologies Pvt Ltd, o ile nie wskazano inaczej. Nazwy i znaki towarowe podmiotów trzecich należą do ich właścicieli."
+      },
+      {
+        "h": "Linki zewnętrzne",
+        "p": "Linki do innych stron udostępniamy dla wygody użytkowników. Nie odpowiadamy za ich treść ani praktyki dotyczące prywatności."
+      },
+      {
+        "h": "Odpowiedzialność",
+        "p": "Dokładamy starań, aby strona była aktualna i dostępna, ale nie udzielamy w tym zakresie żadnych gwarancji. W zakresie dozwolonym przez prawo nie ponosimy odpowiedzialności za szkody wynikające z korzystania z niej."
+      },
+      {
+        "h": "Prawo właściwe",
+        "p": "Niniejszy regulamin podlega prawu Indii, a sądami właściwymi są sądy w stanie Gujarat."
+      }
+    ]
+  }
+}

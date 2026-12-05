@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Seaneb.Net",
+    "defaultTitle": "Seaneb.Net — Sviluppo software personalizzato",
+    "defaultDescription": "Seaneb.Net sviluppa software personalizzato, app web e mobile, soluzioni di intelligenza artificiale e piattaforme cloud per aziende in tutto il mondo. Divisione di Seaneb Technologies Pvt Ltd, India."
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "home": "Home",
+    "services": "Servizi",
+    "allServices": "Tutti i servizi",
+    "industries": "Settori",
+    "technologies": "Tecnologie",
+    "hire": "Sviluppatori dedicati",
+    "company": "Azienda",
+    "about": "Chi siamo",
+    "contact": "Contatti",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Condizioni d'uso",
+    "legal": "Note legali",
+    "getQuote": "Parlateci del vostro progetto",
+    "learnMore": "Scoprite di più",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "language": "Lingua",
+    "theme": "Tema colore",
+    "themeSystem": "Sistema",
+    "themeLight": "Chiaro",
+    "themeDark": "Scuro",
+    "breadcrumb": "Percorso di navigazione",
+    "followUs": "Seguite Seaneb.Net",
+    "opensNewTab": "si apre in una nuova scheda",
+    "servicesKicker": "Cosa sviluppiamo",
+    "servicesMenuFoot": "Non sapete da dove iniziare?",
+    "companyKicker": "Seaneb.Net",
+    "menuAboutDesc": "Chi siamo e come lavoriamo",
+    "menuIndustriesDesc": "I settori per cui sviluppiamo software",
+    "menuTechDesc": "Linguaggi, framework e cloud",
+    "menuHireDesc": "Ingegneri e team dedicati",
+    "menuContactDesc": "Scriveteci o visitate il nostro ufficio ad Anand",
+    "partOf": "Parte di Seaneb Technologies Pvt Ltd",
+    "footerTag": "Seaneb.Net è la divisione di sviluppo software personalizzato di Seaneb Technologies Pvt Ltd. Progettiamo, sviluppiamo e gestiamo software su misura per il modo in cui lavora la vostra azienda.",
+    "footerRights": "© {year} Seaneb Technologies Pvt Ltd. Tutti i diritti riservati.",
+    "footerDpiit": "Seaneb Technologies è riconosciuta dal DPIIT, Governo dell'India —",
+    "footerDpiitLink": "Certificato n. DIPP30161",
+    "footerParent": "Visitate Seaneb Technologies",
+    "faqTitle": "Domande frequenti",
+    "notFoundTitle": "Pagina non trovata",
+    "notFoundText": "La pagina che state cercando non esiste o è stata spostata.",
+    "notFoundCta": "Torna alla home"
+  },
+  "home": {
+    "metaTitle": "Sviluppo Software Personalizzato | Seaneb.Net",
+    "metaDescription": "Seaneb.Net progetta e sviluppa software personalizzato, applicazioni web, app mobile, soluzioni AI e cloud, con ingegneri al vostro fianco dall'idea al lancio.",
+    "pill": "Sviluppo software personalizzato",
+    "titleA": "Software costruito attorno",
+    "titleB": "alla vostra azienda.",
+    "lead": "Seaneb.Net progetta, sviluppa e mantiene software personalizzato — piattaforme web, app mobile, funzionalità di intelligenza artificiale e sistemi cloud — per le aziende che hanno superato i limiti degli strumenti standard.",
+    "ctaPrimary": "Parlateci del vostro progetto",
+    "ctaServices": "Scopri i servizi",
+    "proof1": "Il codice sorgente è al 100% vostro",
+    "proof2": "Modelli a prezzo fisso o con team dedicato",
+    "proof3": "Parte di Seaneb Technologies Pvt Ltd",
+    "visualLabel": "Illustrazione di un editor di codice e di una dashboard di deployment per un progetto software personalizzato.",
+    "float1": "App web",
+    "float1Sub": "Veloci, accessibili, pronte per la SEO",
+    "float2": "Mobile",
+    "float2Sub": "iOS e Android",
+    "float3": "AI",
+    "float3Sub": "Assistenti e automazione",
+    "float4": "Cloud",
+    "float4Sub": "Sicuro e scalabile",
+    "deployLabel": "Deploy in produzione",
+    "deployStatus": "Tutti i controlli superati",
+    "servicesEyebrow": "Servizi",
+    "servicesTitle": "Sviluppo software personalizzato end-to-end",
+    "servicesLead": "Dal primo workshop agli anni di assistenza, un unico team segue l'intero ciclo di vita del vostro prodotto.",
+    "whyEyebrow": "Perché Seaneb.Net",
+    "whyTitle": "Partner tecnologici, non semplici esecutori",
+    "whyLead": "Lavoriamo come un'estensione del vostro team: poniamo subito le domande difficili, mostriamo i progressi ogni settimana e scriviamo software che potrete mantenere a lungo dopo il lancio.",
+    "why": [
+      {
+        "title": "Prima il business",
+        "text": "Ogni funzionalità è legata a un obiettivo misurabile — fatturato, ore risparmiate o meno errori — prima ancora di scrivere una riga di codice."
+      },
+      {
+        "title": "Tutto è vostro",
+        "text": "Codice sorgente, design, documentazione e account cloud appartengono a voi. Nessun vincolo, nessuna licenza nascosta."
+      },
+      {
+        "title": "Sicurezza by design",
+        "text": "Accessi con privilegi minimi, dati cifrati, code review e analisi delle dipendenze fanno parte di ogni progetto, non sono un extra."
+      },
+      {
+        "title": "Consegna trasparente",
+        "text": "Sprint brevi, un ambiente demo sempre attivo e una board condivisa: sapete sempre cosa è stato fatto e cosa viene dopo."
+      },
+      {
+        "title": "Fatto per durare",
+        "text": "Architettura pulita, test automatizzati e pipeline CI/CD rendono il vostro software facile da evolvere ed economico da gestire."
+      },
+      {
+        "title": "Fusi orari compatibili",
+        "text": "Il nostro team in India organizza fasce orarie condivise con i clienti in Europa, nei Paesi del Golfo e oltre, per collaborare in tempo reale."
+      }
+    ],
+    "processEyebrow": "Come lavoriamo",
+    "processTitle": "Un percorso chiaro dall'idea alla produzione",
+    "processLead": "Un processo collaudato in sei fasi riduce i rischi e mantiene visibili ambito, budget e tempi fin dal primo giorno.",
+    "process": [
+      {
+        "title": "Analisi",
+        "text": "Workshop per comprendere utenti, obiettivi, vincoli e metriche di successo."
+      },
+      {
+        "title": "Pianificazione",
+        "text": "Ambito, architettura, stime e una roadmap dei rilasci da approvare."
+      },
+      {
+        "title": "Design",
+        "text": "Wireframe, prototipi e un sistema di interfaccia testato con utenti reali."
+      },
+      {
+        "title": "Sviluppo",
+        "text": "Sprint agili con demo settimanali, code review e test automatizzati."
+      },
+      {
+        "title": "Lancio",
+        "text": "Controlli di sicurezza, ottimizzazione delle prestazioni e rilascio senza downtime."
+      },
+      {
+        "title": "Evoluzione",
+        "text": "Monitoraggio, assistenza e miglioramento continuo dopo il go-live."
+      }
+    ],
+    "industriesEyebrow": "Settori",
+    "industriesTitle": "Competenze di settore che accelerano la consegna",
+    "industriesLead": "Sviluppiamo software per aziende regolamentate, ad alta intensità di dati e a contatto con il cliente in numerosi settori.",
+    "techEyebrow": "Tecnologie",
+    "techTitle": "Stack tecnologici moderni e collaudati",
+    "techLead": "Scegliamo gli strumenti in base a manutenibilità nel lungo periodo, disponibilità di sviluppatori sul mercato e costo totale — non alle mode.",
+    "modelsEyebrow": "Modelli di collaborazione",
+    "modelsTitle": "Lavorate con noi nel modo più adatto a voi",
+    "modelsLead": "Iniziate in piccolo con una fase di analisi a prezzo fisso, crescete con un team dedicato o mantenete la flessibilità con la formula time & materials.",
+    "faqEyebrow": "FAQ",
+    "faq": [
+      {
+        "q": "Che cos'è lo sviluppo di software personalizzato?",
+        "a": "Lo sviluppo di software personalizzato è il processo di progettazione, realizzazione e manutenzione di software creato per gli utenti, i flussi di lavoro e gli obiettivi specifici di una singola organizzazione, invece di adattare un prodotto standard generico."
+      },
+      {
+        "q": "Quanto costa un software personalizzato?",
+        "a": "Il costo dipende da ambito, complessità, integrazioni e dimensione del team. Dopo una breve fase di analisi forniamo un preventivo a prezzo fisso per attività ben definite, oppure una tariffa mensile per un team dedicato. Partiamo sempre dal rilascio più piccolo in grado di generare valore."
+      },
+      {
+        "q": "Quanto tempo serve per sviluppare un'applicazione?",
+        "a": "Un MVP (minimum viable product) mirato richiede in genere dalle 8 alle 16 settimane. Le piattaforme più ampie vengono consegnate per fasi, con rilasci utilizzabili ogni poche settimane anziché un unico grande lancio."
+      },
+      {
+        "q": "A chi appartiene il codice sorgente?",
+        "a": "A voi. A pagamento completato vi trasferiamo tutta la proprietà intellettuale, il codice sorgente, i design e la documentazione, e il codice risiede in repository sotto il vostro controllo."
+      },
+      {
+        "q": "Firmate un NDA?",
+        "a": "Sì. Siamo disponibili a firmare un accordo di riservatezza prima che condividiate qualsiasi informazione riservata sulla vostra idea o sulla vostra azienda."
+      },
+      {
+        "q": "Potete lavorare con il nostro team o sistema esistente?",
+        "a": "Sì. Affianchiamo regolarmente team interni, prendiamo in carico codebase esistenti e modernizziamo o integriamo sistemi legacy senza fermare la vostra attività."
+      }
+    ],
+    "ctaTitle": "Avete un'idea per un software? Realizziamola insieme.",
+    "ctaLead": "Raccontateci cosa volete realizzare. Vi risponderà un ingegnere — non un commerciale — con domande, opzioni e prossimi passi.",
+    "ctaButton": "Scrivete a hello@seaneb.net",
+    "ctaSecondary": "Sviluppatori dedicati"
+  },
+  "services": {
+    "metaTitle": "Servizi di Sviluppo Software Personalizzato | Seaneb.Net",
+    "metaDescription": "Servizi Seaneb.Net: software su misura, sviluppo app web e mobile, AI e machine learning, cloud e DevOps, UI/UX, software aziendale, QA e modernizzazione.",
+    "eyebrow": "Servizi",
+    "title": "Servizi di sviluppo software personalizzato",
+    "lead": "Scegliete un singolo servizio oppure affidate a un unico team strategia, design, sviluppo, test e assistenza per l'intero prodotto.",
+    "offeringsTitle": "Cosa realizziamo",
+    "outcomesTitle": "Cosa ottenete",
+    "relatedTitle": "Servizi correlati",
+    "items": [
+      {
+        "slug": "custom-software-development",
+        "icon": "code",
+        "name": "Sviluppo software personalizzato",
+        "short": "Applicazioni aziendali su misura che automatizzano i flussi di lavoro e si adattano al modo in cui lavorano davvero i vostri team.",
+        "metaTitle": "Sviluppo Software Personalizzato su Misura | Seaneb.Net",
+        "metaDescription": "Sviluppo software su misura per startup e aziende: requisiti, architettura, sviluppo, test e assistenza. Il codice è vostro. Richiedete una consulenza gratuita.",
+        "intro": "Il software standard costringe la vostra azienda ad adattarsi. Noi sviluppiamo software che si adatta alla vostra azienda — dagli strumenti interni e portali clienti fino a prodotti SaaS completi.",
+        "offerings": [
+          {
+            "title": "Product discovery",
+            "text": "Ricerca sugli utenti, requisiti e una roadmap con priorità definite prima di iniziare lo sviluppo."
+          },
+          {
+            "title": "Architettura software",
+            "text": "Architetture scalabili e sicure basate su microservizi o su un monolite ben strutturato — a seconda di ciò che serve."
+          },
+          {
+            "title": "Sviluppo di prodotti SaaS",
+            "text": "Piattaforme multi-tenant con abbonamenti, ruoli, fatturazione e analytics."
+          },
+          {
+            "title": "Strumenti interni e portali",
+            "text": "Dashboard, sistemi di back-office e portali per clienti o partner."
+          },
+          {
+            "title": "Automazione dei flussi di lavoro",
+            "text": "Sostituite fogli di calcolo e passaggi manuali con processi affidabili e tracciabili."
+          },
+          {
+            "title": "Integrazioni con terze parti",
+            "text": "Collegamento a gateway di pagamento, ERP, CRM, mappe, messaggistica e API della pubblica amministrazione."
+          }
+        ],
+        "outcomes": [
+          "Software che rispecchia esattamente i vostri processi",
+          "Costi operativi ridotti grazie all'automazione",
+          "Piena proprietà di codice e dati",
+          "Una roadmap che cresce con la vostra azienda"
+        ],
+        "faq": [
+          {
+            "q": "Quando conviene scegliere un software personalizzato invece di un prodotto standard?",
+            "a": "Scegliete un software personalizzato quando i vostri processi rappresentano un vantaggio competitivo, quando i costi di licenza crescono a ogni nuovo utente o quando vi servono integrazioni e un controllo sui dati che i pacchetti standard non possono offrire."
+          },
+          {
+            "q": "Sviluppate MVP per startup?",
+            "a": "Sì. Aiutiamo i founder a definire il prodotto minimo di valore, a realizzarlo rapidamente e a progettarlo in modo che possa scalare dopo aver raggiunto il product–market fit."
+          },
+          {
+            "q": "Quali tecnologie utilizzate?",
+            "a": "In genere TypeScript, React, Node.js, Python, .NET o Java su AWS, Azure o Google Cloud — scelte in base al vostro team, al budget e alla manutenzione nel lungo periodo."
+          }
+        ]
+      },
+      {
+        "slug": "web-application-development",
+        "icon": "globe",
+        "name": "Sviluppo di applicazioni web",
+        "short": "App web, portali e progressive web app veloci, sicuri e SEO-friendly, che scalano con la domanda.",
+        "metaTitle": "Sviluppo Applicazioni Web su Misura | Seaneb.Net",
+        "metaDescription": "Sviluppo di applicazioni web su misura con React, Next.js, Astro, Node.js e Python. App web e portali veloci, accessibili, sicuri e ottimizzati per la SEO.",
+        "intro": "La vostra applicazione web è spesso il primo e più frequente punto di contatto tra i clienti e il vostro brand. Sviluppiamo app web che si caricano velocemente, si posizionano bene e restano affidabili con traffico reale.",
+        "offerings": [
+          {
+            "title": "Portali web e dashboard",
+            "text": "Portali basati sui ruoli per clienti, partner e dipendenti, con dati in tempo reale."
+          },
+          {
+            "title": "Progressive web app",
+            "text": "App installabili e utilizzabili offline, che funzionano su qualsiasi dispositivo con un'unica codebase."
+          },
+          {
+            "title": "Siti aziendali e di marketing",
+            "text": "Siti multilingue ad alte prestazioni, con dati strutturati e Core Web Vitals in verde."
+          },
+          {
+            "title": "Piattaforme e-commerce",
+            "text": "Storefront personalizzati, marketplace e headless commerce con checkout sicuro."
+          },
+          {
+            "title": "Sviluppo API e backend",
+            "text": "API REST e GraphQL robuste, autenticazione ed elaborazione in background."
+          },
+          {
+            "title": "Accessibilità e prestazioni",
+            "text": "Interfacce conformi alle linee guida WCAG e budget di performance integrati nel processo."
+          }
+        ],
+        "outcomes": [
+          "Pagine veloci che convertono e si posizionano",
+          "Esperienze accessibili per ogni utente",
+          "API sicure e ben documentate",
+          "Un'infrastruttura che scala con il traffico"
+        ],
+        "faq": [
+          {
+            "q": "Con quali framework web lavorate?",
+            "a": "React, Next.js, Astro, Vue e Angular per il front-end; Node.js, Python (Django, FastAPI), .NET, Java (Spring) e PHP (Laravel) per il back-end."
+          },
+          {
+            "q": "La mia app web sarà ottimizzata per la SEO?",
+            "a": "Sì. Utilizziamo rendering lato server o statico, HTML semantico, dati strutturati, URL puliti, sitemap e tempi di caricamento rapidi per aiutare i motori di ricerca a indicizzare i vostri contenuti."
+          },
+          {
+            "q": "Potete riprogettare o ricostruire un sito esistente?",
+            "a": "Sì. Analizziamo il sito attuale, preserviamo il posizionamento con redirect corretti e migriamo i contenuti su una piattaforma più veloce e più semplice da gestire."
+          }
+        ]
+      },
+      {
+        "slug": "mobile-app-development",
+        "icon": "phone",
+        "name": "Sviluppo di app mobile",
+        "short": "App iOS e Android native e cross-platform con una UX curata e backend affidabili.",
+        "metaTitle": "Sviluppo App Mobile iOS e Android | Seaneb.Net",
+        "metaDescription": "Sviluppo app iOS, Android e cross-platform con Flutter, React Native, Swift e Kotlin. Dal design UX alla pubblicazione su App Store e Google Play.",
+        "intro": "Progettiamo e sviluppiamo app mobile che le persone tengono sul telefono — veloci, intuitive e affidabili — e ci occupiamo di tutto, dalle API di backend all'approvazione negli store.",
+        "offerings": [
+          {
+            "title": "App cross-platform",
+            "text": "App Flutter e React Native con un'unica codebase per iOS e Android."
+          },
+          {
+            "title": "App native iOS e Android",
+            "text": "App in Swift e Kotlin quando servono le massime prestazioni o un accesso approfondito alle funzionalità del dispositivo."
+          },
+          {
+            "title": "Design UX e UI mobile",
+            "text": "Design coerente con ciascuna piattaforma, prototipi e test di usabilità."
+          },
+          {
+            "title": "Backend e API",
+            "text": "API sicure, notifiche push, pagamenti, mappe e sincronizzazione in tempo reale."
+          },
+          {
+            "title": "Pubblicazione negli store",
+            "text": "Schede negli store, verifiche di conformità, gestione dei rilasci e distribuzione graduale."
+          },
+          {
+            "title": "Manutenzione e aggiornamenti OS",
+            "text": "Monitoraggio dei crash, analytics e aggiornamenti per le nuove versioni di iOS e Android."
+          }
+        ],
+        "outcomes": [
+          "Un unico team per app, backend e design",
+          "Time-to-market più rapido grazie al codice condiviso",
+          "Approvazioni e rilasci negli store senza intoppi",
+          "App sempre compatibili con le nuove versioni del sistema operativo"
+        ],
+        "faq": [
+          {
+            "q": "Meglio un'app nativa o cross-platform?",
+            "a": "Il cross-platform (Flutter o React Native) è adatto alla maggior parte delle app aziendali e riduce i costi. Lo sviluppo nativo è preferibile per app con grafica intensiva o che richiedono un accesso approfondito all'hardware. Vi consigliamo la soluzione migliore in base a funzionalità e budget."
+          },
+          {
+            "q": "Pubblicate le app su App Store e Google Play?",
+            "a": "Sì. Prepariamo le schede negli store e gestiamo l'invio, il riscontro della revisione e il rilascio tramite i vostri account sviluppatore."
+          },
+          {
+            "q": "Potete aggiungere funzionalità a un'app esistente?",
+            "a": "Sì. Esaminiamo il codice esistente, lo stabilizziamo se necessario e poi proseguiamo con lo sviluppo."
+          }
+        ]
+      },
+      {
+        "slug": "ai-ml-development",
+        "icon": "spark",
+        "name": "Intelligenza artificiale e machine learning",
+        "short": "Assistenti di AI generativa, automazione intelligente e modelli predittivi che risolvono problemi aziendali concreti.",
+        "metaTitle": "Sviluppo Soluzioni AI e Machine Learning | Seaneb.Net",
+        "metaDescription": "Sviluppo AI su misura: assistenti di AI generativa, RAG, elaborazione documenti, computer vision e analisi predittiva, realizzati in sicurezza.",
+        "intro": "L'intelligenza artificiale è utile quando è collegata ai vostri dati e ai vostri flussi di lavoro. Sviluppiamo funzionalità AI concrete — con una valutazione chiara, controlli sulla privacy e supervisione umana — che producono risultati misurabili.",
+        "offerings": [
+          {
+            "title": "Assistenti di AI generativa",
+            "text": "Chatbot e copilot basati sui vostri documenti e sistemi."
+          },
+          {
+            "title": "Retrieval-augmented generation",
+            "text": "Ricerca e risposte alle domande sulla vostra knowledge base, con citazione delle fonti."
+          },
+          {
+            "title": "Document intelligence",
+            "text": "Estrazione dei dati da fatture, moduli e contratti e smistamento automatico."
+          },
+          {
+            "title": "Analisi predittiva",
+            "text": "Previsione di domanda, abbandono dei clienti o rischio con modelli di machine learning."
+          },
+          {
+            "title": "Computer vision",
+            "text": "Analisi di immagini e video per ispezione, conteggio e riconoscimento."
+          },
+          {
+            "title": "Integrazione AI e MLOps",
+            "text": "Deploy, monitoraggio e valutazione sicuri dei modelli all'interno dei vostri prodotti esistenti."
+          }
+        ],
+        "outcomes": [
+          "Ore di lavoro manuale automatizzate",
+          "Risposte basate sui vostri dati",
+          "Controlli di privacy e accesso by design",
+          "Accuratezza misurata prima e dopo il lancio"
+        ],
+        "faq": [
+          {
+            "q": "I miei dati sono al sicuro quando uso l'AI?",
+            "a": "Progettiamo le funzionalità AI in modo che i dati sensibili restino presso fornitori approvati o nel vostro cloud, con controlli di accesso, logging e accordi che impediscono l'utilizzo dei vostri dati per addestrare modelli pubblici."
+          },
+          {
+            "q": "Come misurate se una funzionalità AI funziona?",
+            "a": "Prima dello sviluppo creiamo un set di valutazione a partire da esempi reali e, per tutta la durata del progetto, monitoriamo rispetto a esso accuratezza, costi e tempi di risposta."
+          },
+          {
+            "q": "È possibile aggiungere l'AI al nostro software esistente?",
+            "a": "Sì. Gran parte del nostro lavoro sull'AI consiste nell'aggiungere assistenti, automazione o previsioni ad applicazioni che i nostri clienti già utilizzano."
+          }
+        ]
+      },
+      {
+        "slug": "cloud-devops",
+        "icon": "cloud",
+        "name": "Cloud e DevOps",
+        "short": "Architettura cloud, migrazione, CI/CD e infrastructure as code per sistemi affidabili ed efficienti nei costi.",
+        "metaTitle": "Servizi Cloud e DevOps — AWS, Azure, GCP | Seaneb.Net",
+        "metaDescription": "Consulenza cloud e DevOps: architetture AWS, Azure e Google Cloud, migrazione, Kubernetes, CI/CD, infrastructure as code, monitoraggio e riduzione costi.",
+        "intro": "Una buona infrastruttura è invisibile: i rilasci sono di routine, i disservizi sono rari e la bolletta ha senso. Progettiamo, migriamo e gestiamo ambienti cloud che funzionano proprio così.",
+        "offerings": [
+          {
+            "title": "Architettura cloud",
+            "text": "Architetture sicure e ben progettate su AWS, Microsoft Azure e Google Cloud."
+          },
+          {
+            "title": "Migrazione al cloud",
+            "text": "Trasferimento di applicazioni e dati da infrastrutture on-premise o da altri cloud con un downtime minimo."
+          },
+          {
+            "title": "Pipeline CI/CD",
+            "text": "Build, test e deployment automatizzati, perché ogni modifica possa essere rilasciata in sicurezza."
+          },
+          {
+            "title": "Container e Kubernetes",
+            "text": "Configurazioni Docker e Kubernetes dimensionate correttamente per il vostro carico di lavoro."
+          },
+          {
+            "title": "Infrastructure as code",
+            "text": "Terraform e strumenti simili per ambienti replicabili e verificabili."
+          },
+          {
+            "title": "Monitoraggio e controllo dei costi",
+            "text": "Osservabilità, alerting e revisioni periodiche dei costi per eliminare gli sprechi."
+          }
+        ],
+        "outcomes": [
+          "Rilasci più rapidi e sicuri",
+          "Maggiore uptime e ripristino più veloce",
+          "Costi cloud prevedibili e ottimizzati",
+          "Un'infrastruttura documentata che il vostro team può gestire in autonomia"
+        ],
+        "faq": [
+          {
+            "q": "Quali provider cloud supportate?",
+            "a": "Lavoriamo con Amazon Web Services, Microsoft Azure e Google Cloud, oltre che con piattaforme più semplici quando sono più adatte."
+          },
+          {
+            "q": "Potete ridurre i nostri costi cloud?",
+            "a": "Spesso sì. Analizziamo l'utilizzo, ridimensioniamo le risorse, aggiungiamo l'autoscaling e sfruttiamo capacità riservata o spot dove opportuno."
+          },
+          {
+            "q": "Offrite assistenza DevOps continuativa?",
+            "a": "Sì. Possiamo gestire ambienti, deployment e monitoraggio con un piano di assistenza mensile."
+          }
+        ]
+      },
+      {
+        "slug": "ui-ux-design",
+        "icon": "pen",
+        "name": "UI/UX design",
+        "short": "Product design basato sulla ricerca, prototipi e design system che rendono semplice da usare anche il software più complesso.",
+        "metaTitle": "UI/UX Design per App Web e Mobile | Seaneb.Net",
+        "metaDescription": "Ricerca utente, UX, wireframe, prototipi interattivi, UI design e design system per software web e mobile. Design accessibile e orientato alla conversione.",
+        "intro": "L'usabilità determina se le persone adotteranno il vostro software. I nostri designer lavorano a fianco degli sviluppatori per creare interfacce chiare, accessibili e realisticamente realizzabili.",
+        "offerings": [
+          {
+            "title": "Ricerca sugli utenti",
+            "text": "Interviste, analisi dei dati e customer journey mapping per individuare i problemi reali."
+          },
+          {
+            "title": "Architettura dell'informazione",
+            "text": "Strutture di navigazione e contenuti che aiutano gli utenti a trovare ciò che cercano."
+          },
+          {
+            "title": "Wireframe e prototipi",
+            "text": "Prototipi cliccabili per validare le idee prima dello sviluppo."
+          },
+          {
+            "title": "Design visivo dell'interfaccia",
+            "text": "Interfacce moderne e coerenti con il brand per web, mobile e dashboard."
+          },
+          {
+            "title": "Design system",
+            "text": "Componenti e token riutilizzabili condivisi da designer e sviluppatori."
+          },
+          {
+            "title": "Verifiche di accessibilità",
+            "text": "Controlli su contrasto, navigazione da tastiera e screen reader secondo le linee guida WCAG."
+          }
+        ],
+        "outcomes": [
+          "Maggiore adozione e conversione",
+          "Meno richieste di assistenza",
+          "Design coerente tra i prodotti",
+          "Sviluppo più rapido grazie a componenti pronti"
+        ],
+        "faq": [
+          {
+            "q": "Vi occupate solo del design o anche dello sviluppo?",
+            "a": "Di entrambi. Potete affidarci solo il design, ma i progetti filano più lisci quando lo stesso team progetta e sviluppa."
+          },
+          {
+            "q": "Quali strumenti di design utilizzate?",
+            "a": "Principalmente Figma per design e prototipazione, con design token esportati per l'utilizzo nel codice."
+          },
+          {
+            "q": "Potete migliorare la UX di un prodotto esistente?",
+            "a": "Sì. Partiamo da un audit UX, diamo priorità ai principali punti di attrito e li riprogettiamo passo dopo passo."
+          }
+        ]
+      },
+      {
+        "slug": "enterprise-software",
+        "icon": "building",
+        "name": "Software aziendale, ERP e CRM",
+        "short": "ERP, CRM e automazione dei processi aziendali su misura per le vostre attività e integrati con i vostri dati.",
+        "metaTitle": "Software Aziendale, ERP e CRM su Misura | Seaneb.Net",
+        "metaDescription": "Sviluppo di ERP, CRM e applicazioni aziendali su misura: magazzino, vendite, HR, finanza e automazione dei processi, integrati con i vostri sistemi esistenti.",
+        "intro": "Personalizzare suite ERP e CRM generiche costa spesso più che sviluppare ciò che vi serve davvero. Costruiamo software aziendale attorno alle vostre attività e lo colleghiamo agli strumenti su cui già contate.",
+        "offerings": [
+          {
+            "title": "ERP su misura",
+            "text": "Magazzino, approvvigionamenti, produzione, finanza e reportistica in un unico sistema."
+          },
+          {
+            "title": "CRM su misura",
+            "text": "Gestione lead, pipeline di vendita, customer service e marketing automation."
+          },
+          {
+            "title": "Strumenti HR e gestione del personale",
+            "text": "Presenze, dati per le buste paga, personale sul campo e flussi di selezione."
+          },
+          {
+            "title": "Automazione dei processi aziendali",
+            "text": "Flussi di approvazione, notifiche e generazione di documenti."
+          },
+          {
+            "title": "Reportistica e BI",
+            "text": "Dashboard e report che trasformano i dati operativi in decisioni."
+          },
+          {
+            "title": "Integrazione di sistemi",
+            "text": "Collegamento di contabilità, e-commerce, logistica e database legacy."
+          }
+        ],
+        "outcomes": [
+          "Un'unica fonte di verità per le attività operative",
+          "Nessuna sorpresa sulle licenze per utente",
+          "Processi che rispecchiano il vostro modo di lavorare",
+          "Visibilità in tempo reale per il management"
+        ],
+        "faq": [
+          {
+            "q": "Un ERP su misura è meglio di SAP, Odoo o Dynamics?",
+            "a": "Non sempre. Gli ERP standard sono eccellenti per i processi standard. Un ERP su misura conviene quando i vostri flussi di lavoro sono unici o quando i costi di licenza e personalizzazione continuano a crescere. Vi diremo con onestà quale soluzione è più adatta."
+          },
+          {
+            "q": "Potete integrarvi con il nostro software di contabilità?",
+            "a": "Sì. Ci integriamo con i più diffusi sistemi di contabilità, pagamento e fiscali tramite le loro API o uno scambio dati sicuro."
+          },
+          {
+            "q": "Come migrate i dati dai vecchi sistemi?",
+            "a": "Mappiamo, puliamo e migriamo i dati in fasi già provate in anticipo, verificando totali e record prima del passaggio definitivo."
+          }
+        ]
+      },
+      {
+        "slug": "qa-testing",
+        "icon": "check",
+        "name": "Software testing e QA",
+        "short": "Test manuali e automatizzati di funzionalità, prestazioni, sicurezza e accessibilità.",
+        "metaTitle": "Servizi di Software Testing e QA | Seaneb.Net",
+        "metaDescription": "Quality assurance e software testing: test manuali e automatizzati, end-to-end, API, prestazioni, sicurezza e accessibilità per app web e mobile.",
+        "intro": "I bug scoperti dagli utenti sono i più costosi. I nostri QA engineer integrano la qualità in ogni sprint, così i rilasci sono prevedibili e i vostri clienti si fidano del vostro prodotto.",
+        "offerings": [
+          {
+            "title": "Strategia di test",
+            "text": "Piani basati sul rischio che concentrano l'impegno dove i malfunzionamenti contano di più."
+          },
+          {
+            "title": "Test automation",
+            "text": "Test end-to-end, API e unitari eseguiti nella vostra pipeline CI."
+          },
+          {
+            "title": "Test manuali ed esplorativi",
+            "text": "Test eseguiti da persone su browser, dispositivi e scenari reali."
+          },
+          {
+            "title": "Performance testing",
+            "text": "Test di carico e di stress che rivelano i colli di bottiglia prima del lancio."
+          },
+          {
+            "title": "Security testing",
+            "text": "Scansione delle vulnerabilità e verifiche rispetto alla OWASP Top 10."
+          },
+          {
+            "title": "Test di accessibilità",
+            "text": "Audit su navigazione da tastiera, screen reader e contrasto dei colori."
+          }
+        ],
+        "outcomes": [
+          "Meno incidenti in produzione",
+          "Rilasci più rapidi e sicuri",
+          "Copertura dei test misurabile",
+          "Un'esperienza migliore per ogni utente"
+        ],
+        "faq": [
+          {
+            "q": "Potete testare software sviluppato da un altro team?",
+            "a": "Sì. Offriamo servizi di QA indipendenti per applicazioni sviluppate internamente o da altri fornitori."
+          },
+          {
+            "q": "Quali strumenti di automazione utilizzate?",
+            "a": "Playwright, Cypress, Selenium, Appium, Postman e k6, a seconda della piattaforma."
+          },
+          {
+            "q": "Fornite report dei test?",
+            "a": "Sì. Ogni ciclo produce report chiari con difetti, gravità, passaggi per riprodurli e copertura."
+          }
+        ]
+      },
+      {
+        "slug": "software-modernization",
+        "icon": "refresh",
+        "name": "Modernizzazione e assistenza",
+        "short": "Aggiornate i sistemi legacy, affidateci codebase esistenti e mantenete operativo il software critico senza intoppi.",
+        "metaTitle": "Modernizzazione Software Legacy e Manutenzione | Seaneb.Net",
+        "metaDescription": "Modernizzazione di software legacy, presa in carico del codice, refactoring, re-platforming sul cloud e assistenza continuativa con livelli di servizio chiari.",
+        "intro": "Molte aziende si reggono ancora su software datato, che però diventa sempre più difficile e rischioso da modificare. Lo modernizziamo passo dopo passo e supportiamo i sistemi in produzione, così nulla si rompe lungo il percorso.",
+        "offerings": [
+          {
+            "title": "Audit e presa in carico del codice",
+            "text": "Valutazione di qualità del codice, sicurezza e rischi, poi presa in carico in totale sicurezza."
+          },
+          {
+            "title": "Refactoring",
+            "text": "Miglioramento della struttura e della copertura dei test senza modificare il comportamento."
+          },
+          {
+            "title": "Re-platforming",
+            "text": "Passaggio da framework o server obsoleti a stack moderni e supportati."
+          },
+          {
+            "title": "Modernizzazione dei database",
+            "text": "Aggiornamento, ottimizzazione e migrazione dei database senza perdita di dati."
+          },
+          {
+            "title": "Manutenzione e assistenza",
+            "text": "Correzione di bug, patch di sicurezza, aggiornamento delle dipendenze e piccole migliorie."
+          },
+          {
+            "title": "Ottimizzazione delle prestazioni",
+            "text": "Individuazione e risoluzione di pagine, query e processi lenti."
+          }
+        ],
+        "outcomes": [
+          "Rischio tecnico ridotto",
+          "Costi di manutenzione inferiori",
+          "Sistemi su tecnologie supportate",
+          "Un partner disponibile quando conta davvero"
+        ],
+        "faq": [
+          {
+            "q": "Potete lavorare su software scritto da altri?",
+            "a": "Sì. Partiamo da un audit del codice, documentiamo ciò che troviamo e stabilizziamo il sistema prima di aggiungere nuove funzionalità."
+          },
+          {
+            "q": "Dobbiamo riscrivere tutto da zero?",
+            "a": "Raramente. Di solito modernizziamo in modo incrementale, sostituendo prima le parti più rischiose mentre il sistema continua a funzionare."
+          },
+          {
+            "q": "Cosa include un piano di assistenza?",
+            "a": "Monitoraggio, correzione di bug, aggiornamenti di sicurezza e un monte ore mensile per migliorie, con tempi di risposta concordati."
+          }
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "metaTitle": "Settori — Software Personalizzato per Settore | Seaneb.Net",
+    "metaDescription": "Software su misura per sanità, fintech, retail ed e-commerce, istruzione, logistica, manifattura, immobiliare e turismo, con competenze di settore.",
+    "eyebrow": "Settori",
+    "title": "Software personalizzato per il vostro settore",
+    "lead": "Ogni settore ha le proprie regole, i propri utenti e i propri dati. Portiamo soluzioni collaudate e le adattiamo alla vostra azienda.",
+    "examples": "Soluzioni tipiche",
+    "items": [
+      {
+        "icon": "health",
+        "name": "Sanità",
+        "text": "Software sicuro e attento alla privacy per cliniche, laboratori e startup in ambito sanitario.",
+        "examples": [
+          "Portali pazienti e telemedicina",
+          "Gestione appuntamenti e cliniche",
+          "Flussi di lavoro per laboratori e diagnostica"
+        ]
+      },
+      {
+        "icon": "bank",
+        "name": "Fintech e BFSI",
+        "text": "Sistemi affidabili e verificabili per società di finanziamento, assicurazioni e operatori di pagamento.",
+        "examples": [
+          "Erogazione prestiti e KYC",
+          "Integrazioni di pagamenti e wallet",
+          "Dashboard di rischio e compliance"
+        ]
+      },
+      {
+        "icon": "cart",
+        "name": "Retail ed e-commerce",
+        "text": "Piattaforme di commercio che collegano vendite online e in negozio.",
+        "examples": [
+          "Storefront e marketplace personalizzati",
+          "Gestione magazzino e ordini",
+          "Fidelizzazione e personalizzazione"
+        ]
+      },
+      {
+        "icon": "book",
+        "name": "Istruzione ed e-learning",
+        "text": "Piattaforme di apprendimento per scuole, università ed enti di formazione.",
+        "examples": [
+          "Learning management system",
+          "Valutazioni online",
+          "Gestione studenti e rette"
+        ]
+      },
+      {
+        "icon": "truck",
+        "name": "Logistica e supply chain",
+        "text": "Visibilità e automazione dal magazzino fino alla consegna.",
+        "examples": [
+          "Tracciamento flotte e consegne",
+          "Gestione del magazzino",
+          "Pianificazione dei percorsi"
+        ]
+      },
+      {
+        "icon": "factory",
+        "name": "Manifattura",
+        "text": "Strumenti digitali che collegano la produzione al management.",
+        "examples": [
+          "Pianificazione della produzione",
+          "App per il controllo qualità",
+          "Dashboard IoT e macchinari"
+        ]
+      },
+      {
+        "icon": "home",
+        "name": "Immobiliare ed edilizia",
+        "text": "Software per costruttori, agenzie immobiliari e team di progetto.",
+        "examples": [
+          "Portali immobiliari e CRM",
+          "Gestione progetti e cantieri",
+          "App per inquilini e facility management"
+        ]
+      },
+      {
+        "icon": "plane",
+        "name": "Turismo e ospitalità",
+        "text": "Esperienze di prenotazione e per gli ospiti che funzionano su tutti i canali.",
+        "examples": [
+          "Motori di prenotazione",
+          "Gestione hotel e ristoranti",
+          "App mobile per gli ospiti"
+        ]
+      }
+    ]
+  },
+  "technologies": {
+    "metaTitle": "Tecnologie — Il Nostro Stack Tecnologico | Seaneb.Net",
+    "metaDescription": "Seaneb.Net lavora con React, Next.js, Astro, Node.js, Python, .NET, Java, Flutter, Swift, Kotlin, AWS, Azure, Google Cloud, Kubernetes e PostgreSQL.",
+    "eyebrow": "Tecnologie",
+    "title": "Il nostro stack tecnologico",
+    "lead": "Siamo indipendenti dalle tecnologie, ma con idee chiare: consigliamo strumenti maturi e ben supportati, per i quali il vostro futuro team troverà facilmente professionisti.",
+    "groups": [
+      {
+        "key": "frontend",
+        "name": "Front-end"
+      },
+      {
+        "key": "backend",
+        "name": "Back-end"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobile"
+      },
+      {
+        "key": "cloud",
+        "name": "Cloud e DevOps"
+      },
+      {
+        "key": "data",
+        "name": "Dati e AI"
+      },
+      {
+        "key": "db",
+        "name": "Database"
+      },
+      {
+        "key": "qa",
+        "name": "Testing"
+      },
+      {
+        "key": "cms",
+        "name": "CMS ed e-commerce"
+      }
+    ],
+    "principlesTitle": "Come scegliamo le tecnologie",
+    "principles": [
+      {
+        "title": "Adatte allo scopo",
+        "text": "Lo stack più semplice che soddisfa i vostri requisiti di prestazioni, sicurezza e scalabilità."
+      },
+      {
+        "title": "Supporto a lungo termine",
+        "text": "Servizi cloud e open source maturi e mantenuti attivamente."
+      },
+      {
+        "title": "Facili da reperire",
+        "text": "Tecnologie diffuse, così non dipendete mai da un unico fornitore."
+      }
+    ]
+  },
+  "hire": {
+    "metaTitle": "Sviluppatori Software Dedicati dall'India | Seaneb.Net",
+    "metaDescription": "Sviluppatori e team dedicati: React, Node.js, Python, .NET, Java, Flutter, DevOps, QA e UI/UX. Modelli flessibili e codice sempre di vostra proprietà.",
+    "eyebrow": "Sviluppatori dedicati",
+    "title": "Sviluppatori e team dedicati",
+    "lead": "Ampliate il vostro team con ingegneri esperti che lavorano con i vostri strumenti, nei vostri sprint e in fasce orarie condivise — con la gestione di Seaneb.Net.",
+    "rolesTitle": "Profili disponibili",
+    "roles": [
+      {
+        "name": "Sviluppatori front-end",
+        "stack": "React, Next.js, Vue, Angular, Astro"
+      },
+      {
+        "name": "Sviluppatori back-end",
+        "stack": "Node.js, Python, .NET, Java, PHP"
+      },
+      {
+        "name": "Sviluppatori full-stack",
+        "stack": "TypeScript, React e Node.js"
+      },
+      {
+        "name": "Sviluppatori mobile",
+        "stack": "Flutter, React Native, Swift, Kotlin"
+      },
+      {
+        "name": "Ingegneri AI e data engineer",
+        "stack": "Python, API di LLM, RAG, pipeline di ML"
+      },
+      {
+        "name": "Ingegneri DevOps",
+        "stack": "AWS, Azure, GCP, Docker, Kubernetes, Terraform"
+      },
+      {
+        "name": "QA engineer",
+        "stack": "Playwright, Cypress, Appium, k6"
+      },
+      {
+        "name": "UI/UX designer",
+        "stack": "Figma, prototipazione, design system"
+      }
+    ],
+    "modelsTitle": "Modelli di collaborazione",
+    "models": [
+      {
+        "name": "Prezzo fisso",
+        "best": "Ideale per un ambito ben definito",
+        "text": "Ambito, tempi e prezzo concordati. Perfetto per MVP, fasi di analisi e progetti con specifiche chiare.",
+        "points": [
+          "Budget prevedibile",
+          "Pagamenti a milestone",
+          "Richieste di modifica gestite in modo trasparente"
+        ]
+      },
+      {
+        "name": "Team dedicato",
+        "best": "Ideale per prodotti a lungo termine",
+        "text": "Un team a tempo pieno che lavora esclusivamente sul vostro prodotto e cresce con la vostra roadmap.",
+        "points": [
+          "Tariffa mensile per ingegnere",
+          "Comunicazione diretta con il team",
+          "Team ampliabile o riducibile con preavviso"
+        ]
+      },
+      {
+        "name": "Time & materials",
+        "best": "Ideale per requisiti in evoluzione",
+        "text": "Pagate le ore effettivamente lavorate, con la massima flessibilità nel cambiare le priorità.",
+        "points": [
+          "Timesheet dettagliati",
+          "Avvio rapido",
+          "Ideale per assistenza e iterazioni"
+        ]
+      }
+    ],
+    "stepsTitle": "Come funziona",
+    "steps": [
+      {
+        "title": "Descriveteci le vostre esigenze",
+        "text": "Indicateci competenze, seniority e durata necessarie."
+      },
+      {
+        "title": "Conoscete gli ingegneri",
+        "text": "Colloquiate gli sviluppatori selezionati e valutatene l'idoneità."
+      },
+      {
+        "title": "Iniziate con uno sprint di prova",
+        "text": "Partite con una breve prova per verificare che la collaborazione funzioni."
+      },
+      {
+        "title": "Crescete con fiducia",
+        "text": "Aggiungete persone o competenze man mano che la vostra roadmap cresce."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Chi siamo — Seaneb.Net, un'azienda Seaneb Technologies",
+    "metaDescription": "Seaneb.Net è la divisione di sviluppo software personalizzato di Seaneb Technologies Pvt Ltd, con sede ad Anand (Gujarat, India), per clienti in tutto il mondo.",
+    "eyebrow": "Chi siamo",
+    "title": "Software personalizzato, dal team che ha creato Seaneb",
+    "lead": "Seaneb.Net è la divisione di sviluppo software personalizzato di Seaneb Technologies Pvt Ltd, azienda tecnologica con sede ad Anand, nello stato del Gujarat, in India.",
+    "storyTitle": "Chi siamo",
+    "story": [
+      "Seaneb Technologies sviluppa prodotti digitali utilizzati da attività commerciali e comunità locali. Seaneb.Net porta lo stesso team di ingegneri, gli stessi processi e gli stessi standard nei progetti per i clienti.",
+      "Aiutiamo startup, piccole e medie imprese e grandi aziende a trasformare idee e processi manuali in software affidabile — e restiamo al loro fianco per l'assistenza dopo il lancio.",
+      "Lavorando dall'India con clienti in Europa, Medio Oriente e oltre, uniamo solide competenze ingegneristiche alla sovrapposizione di fuso orario e alla comunicazione necessarie per una stretta collaborazione."
+    ],
+    "valuesTitle": "In cosa crediamo",
+    "values": [
+      {
+        "title": "Onestà, non promesse",
+        "text": "Vi diciamo cosa funzionerà, cosa no e quanto costerà davvero."
+      },
+      {
+        "title": "Responsabilità",
+        "text": "Ci assumiamo la responsabilità dei risultati, non solo delle attività."
+      },
+      {
+        "title": "Cura del mestiere",
+        "text": "Codice pulito, buoni test e documentazione chiara fanno parte del lavoro."
+      },
+      {
+        "title": "Privacy e sicurezza",
+        "text": "Trattiamo i vostri dati e quelli dei vostri utenti come se fossero nostri."
+      }
+    ],
+    "factsTitle": "L'azienda in breve",
+    "facts": [
+      {
+        "label": "Ragione sociale",
+        "value": "Seaneb Technologies Pvt Ltd"
+      },
+      {
+        "label": "Divisione",
+        "value": "Seaneb.Net — sviluppo software personalizzato"
+      },
+      {
+        "label": "Sede",
+        "value": "Anand, Gujarat, India"
+      },
+      {
+        "label": "Riconoscimento",
+        "value": "Startup riconosciuta dal DPIIT (DIPP30161)"
+      }
+    ]
+  },
+  "contact": {
+    "metaTitle": "Contatti Seaneb.Net — Avviate il vostro progetto software",
+    "metaDescription": "Contattate Seaneb.Net per sviluppo software personalizzato, app web o mobile. Scrivete a hello@seaneb.net o visitate il nostro ufficio ad Anand, Gujarat, India.",
+    "eyebrow": "Contatti",
+    "title": "Parliamo del vostro progetto",
+    "lead": "Inviateci una breve descrizione di ciò che volete realizzare. Leggiamo ogni messaggio e rispondiamo personalmente.",
+    "emailTitle": "Email",
+    "emailText": "Il modo più rapido per contattare il nostro team.",
+    "addressTitle": "Ufficio",
+    "addressLines": [
+      "F8 Madhav Arcade",
+      "Jol, Anand",
+      "Gujarat, India"
+    ],
+    "mapLink": "Apri in Google Maps",
+    "socialTitle": "Social media",
+    "briefTitle": "Cosa includere nella vostra email",
+    "brief": [
+      "Qualche riga sulla vostra azienda e sui vostri utenti",
+      "Il problema che volete risolvere o l'idea che volete realizzare",
+      "Eventuali sistemi, design o documenti esistenti",
+      "Tempistiche preferite e fascia di budget",
+      "Se vi serve un NDA prima di condividere i dettagli"
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Informativa sulla privacy | Seaneb.Net",
+    "metaDescription": "Come Seaneb.Net e Seaneb Technologies Pvt Ltd trattano i dati personali su questo sito web.",
+    "title": "Informativa sulla privacy",
+    "updated": "Ultimo aggiornamento: 5 dicembre 2026",
+    "sections": [
+      {
+        "h": "Chi siamo",
+        "p": "Questo sito web è gestito da Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, per la propria divisione di sviluppo software personalizzato Seaneb.Net."
+      },
+      {
+        "h": "Dati raccolti",
+        "p": "Questo sito web non utilizza moduli, account, pubblicità né cookie analitici. Se ci scrivete un'email, riceviamo il vostro indirizzo email e qualsiasi informazione scegliate di includere nel messaggio."
+      },
+      {
+        "h": "Come utilizziamo i vostri dati",
+        "p": "Utilizziamo le informazioni che ci inviate esclusivamente per rispondervi e per discutere o fornire i servizi richiesti. Non vendiamo i vostri dati personali."
+      },
+      {
+        "h": "Hosting",
+        "p": "Il sito web è un sito statico ospitato su GitHub Pages. Il fornitore di hosting può trattare dati tecnici, come gli indirizzi IP nei log del server, per finalità di sicurezza e affidabilità."
+      },
+      {
+        "h": "I vostri diritti",
+        "p": "Potete chiederci di accedere, rettificare o cancellare i dati personali che conserviamo su di voi, in conformità con le leggi applicabili, come il Digital Personal Data Protection Act indiano e il GDPR dell'UE. Scrivete a hello@seaneb.net."
+      },
+      {
+        "h": "Modifiche",
+        "p": "Potremmo aggiornare la presente informativa. La data riportata in alto indica l'ultima modifica."
+      }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Condizioni d'uso | Seaneb.Net",
+    "metaDescription": "Condizioni d’uso del sito Seaneb.Net, gestito da Seaneb Technologies Pvt Ltd, Anand, India: uso consentito, proprietà intellettuale e responsabilità.",
+    "title": "Condizioni d'uso",
+    "updated": "Ultimo aggiornamento: 5 dicembre 2026",
+    "sections": [
+      {
+        "h": "Utilizzo del sito web",
+        "p": "Questo sito web fornisce informazioni generali sui servizi di Seaneb.Net, divisione di Seaneb Technologies Pvt Ltd. Può essere utilizzato esclusivamente per scopi leciti."
+      },
+      {
+        "h": "Nessuna offerta o contratto",
+        "p": "I contenuti di questo sito web hanno finalità puramente informative e non costituiscono un'offerta né un contratto. I servizi vengono forniti esclusivamente sulla base di un accordo scritto separato."
+      },
+      {
+        "h": "Proprietà intellettuale",
+        "p": "Il nome Seaneb, i loghi e i contenuti del sito web appartengono a Seaneb Technologies Pvt Ltd, salvo diversa indicazione. I nomi e i marchi di terzi appartengono ai rispettivi titolari."
+      },
+      {
+        "h": "Link esterni",
+        "p": "I link ad altri siti web sono forniti per comodità. Non siamo responsabili dei loro contenuti né delle loro pratiche in materia di privacy."
+      },
+      {
+        "h": "Responsabilità",
+        "p": "Ci impegniamo a mantenere questo sito web accurato e disponibile, ma non forniamo alcuna garanzia in merito. Nei limiti consentiti dalla legge, non siamo responsabili di eventuali perdite derivanti dal suo utilizzo."
+      },
+      {
+        "h": "Legge applicabile",
+        "p": "Le presenti condizioni sono regolate dalla legge indiana; la giurisdizione spetta ai tribunali del Gujarat."
+      }
+    ]
+  }
+}
