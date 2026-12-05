@@ -1,24 +1,200 @@
 ---
+// A "debug console" 404. One static file serves every missing URL, so the script
+// below reads the address, switches to the visitor's language and suggests the closest real page.
 import Layout from '../layouts/Layout.astro';
-import { t, url, AVAILABLE_LANGS, LOCALES } from '../lib/i18n';
+import Icon from '../components/Icon.astro';
+import { t, url, ROUTES, AVAILABLE_LANGS, LOCALES, DEFAULT_LANG } from '../lib/i18n';
+
 const d = t('en');
+const routes = [
+  ...Object.values(ROUTES),
+  ...t('en').services.items.map((s) => `services/${s.slug}/`),
+];
+const i18n = Object.fromEntries(
+  AVAILABLE_LANGS.map((l) => {
+    const u = t(l).ui;
+    return [l, {
+      title: u.notFoundTitle, text: u.notFoundText, cta: u.notFoundCta, home: u.home, services: u.services, ai: u.ai,
+      contact: u.contact, about: u.about, dir: LOCALES[l].dir, hreflang: LOCALES[l].hreflang,
+    }];
+  }),
+);
+const data = { routes, langs: AVAILABLE_LANGS, def: DEFAULT_LANG, i18n };
 ---
-<Layout lang="en" route="" title={`${d.ui.notFoundTitle} | Seaneb.Net`} description={d.ui.notFoundText} noindex>
-  <section class="nf">
-    <div class="container">
-      <p class="eyebrow">404</p>
-      <h1>{d.ui.notFoundTitle}</h1>
-      <p class="lead">{d.ui.notFoundText}</p>
-      <p class="actions"><a class="btn btn-primary" href="/">{d.ui.notFoundCta}</a></p>
-      <ul class="chips langs">
-        {AVAILABLE_LANGS.filter((l) => l !== 'en').map((l) => <li><a class="chip" href={url(l)} lang={l}>{LOCALES[l].name}</a></li>)}
-      </ul>
+<Layout lang="en" route="" title={`404 — ${d.ui.notFoundTitle} | Seaneb.Net`} description={d.ui.notFoundText} noindex>
+  <section class="nf on-dark" aria-labelledby="nf-title">
+    <div class="nf-bg" aria-hidden="true"><div class="nf-grid"></div><div class="nf-orb"></div><div class="scan"></div></div>
+    <div class="container nf-wrap">
+      <div class="nf-copy">
+        <p class="code-pill"><span class="dot"></span><span dir="ltr">HTTP 404 · ROUTE_NOT_FOUND</span></p>
+        <p class="glitch" data-text="404" aria-hidden="true">404</p>
+        <h1 id="nf-title" data-t="title">{d.ui.notFoundTitle}</h1>
+        <p class="lead" data-t="text">{d.ui.notFoundText}</p>
+        <p class="suggest" dir="ltr" hidden data-suggest><Icon name="compass" size={18} /><span dir="ltr">did_you_mean(</span><a href="/" data-suggest-link></a><span dir="ltr">)</span></p>
+        <div class="nf-actions">
+          <a class="btn btn-light" href="/" data-home><Icon name="home" size={18} /><span data-t="cta">{d.ui.notFoundCta}</span></a>
+          <a class="btn btn-outline-light" href={url('en', ROUTES.services)} data-link="services"><span data-t="services">{d.ui.services}</span></a>
+          <a class="btn btn-outline-light" href={url('en', ROUTES.ai)} data-link="ai"><Icon name="spark" size={18} /><span data-t="ai">{d.ui.ai}</span></a>
+        </div>
+      </div>
+
+      <div class="term" dir="ltr">
+        <div class="term-bar"><i></i><i></i><i></i><span>seaneb@edge: ~/www.seaneb.net</span></div>
+        <div class="term-body" data-term aria-live="polite">
+          <p class="l" style="--n:0"><b class="ps">$</b> curl -I https://www.seaneb.net<span class="path" data-path>/unknown/</span></p>
+          <p class="l out" style="--n:1"><span class="bad">HTTP/2 404</span></p>
+          <p class="l out dim" style="--n:2">server: github.com · x-cache: MISS · content-type: text/html</p>
+          <p class="l" style="--n:3"><b class="ps">$</b> seaneb doctor --route <span class="path" data-path>/unknown/</span></p>
+          <p class="l out" style="--n:4"><span class="ok">✔</span> DNS resolved <span class="dim">www.seaneb.net</span></p>
+          <p class="l out" style="--n:5"><span class="ok">✔</span> TLS handshake <span class="dim">secure</span></p>
+          <p class="l out" style="--n:6"><span class="ok">✔</span> Server reachable <span class="dim">{routes.length * AVAILABLE_LANGS.length} pages online</span></p>
+          <p class="l out" style="--n:7"><span class="bad">✖</span> Route <span class="path" data-path>/unknown/</span> not found</p>
+          <p class="l out warn" style="--n:8" data-hint>→ Type <kbd>help</kbd> below, or use the buttons.</p>
+        </div>
+        <form class="term-input" data-form autocomplete="off">
+          <label for="cmd" class="ps">$</label>
+          <input id="cmd" name="cmd" type="text" spellcheck="false" autocapitalize="off" placeholder="help" aria-label="Terminal command, type help" />
+          <span class="caret" aria-hidden="true"></span>
+        </form>
+      </div>
     </div>
   </section>
+  <script type="application/json" id="nf-data" set:html={JSON.stringify(data)} />
 </Layout>
+
+<script>
+  type Data = { routes: string[]; langs: string[]; def: string; i18n: Record<string, Record<string, string>> };
+  const data: Data = JSON.parse(document.getElementById('nf-data')!.textContent || '{}');
+  const path = decodeURIComponent(location.pathname);
+  const seg = path.split('/').filter(Boolean);
+  const lang = data.langs.includes(seg[0]) && seg[0] !== data.def ? seg[0] : data.def;
+  const L = data.i18n[lang];
+  const href = (r: string) => (lang === data.def ? `/${r}` : `/${lang}/${r}`);
+
+  // Language: copy, direction and links follow the URL prefix.
+  if (lang !== data.def) {
+    document.documentElement.lang = L.hreflang;
+    document.documentElement.dir = L.dir;
+    document.querySelectorAll<HTMLElement>('[data-t]').forEach((el) => { el.textContent = L[el.dataset.t!] ?? el.textContent; });
+    document.title = `404 — ${L.title} | Seaneb.Net`;
+  }
+  const routeMap: Record<string, string> = { services: 'services/', ai: 'ai-solutions/', contact: 'contact/', about: 'about/', home: '' };
+  document.querySelectorAll<HTMLAnchorElement>('[data-home]').forEach((a) => (a.href = href('')));
+  document.querySelectorAll<HTMLAnchorElement>('[data-link]').forEach((a) => (a.href = href(routeMap[a.dataset.link!])));
+  const shown = path.length > 48 ? path.slice(0, 45) + '…' : path;
+  document.querySelectorAll('[data-path]').forEach((el) => (el.textContent = shown));
+
+  // "Did you mean": closest real route by edit distance.
+  const rest = (lang === data.def ? seg : seg.slice(1)).join('/').toLowerCase();
+  const lev = (a: string, b: string) => {
+    const m = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      let prev = m[0]; m[0] = i;
+      for (let j = 1; j <= b.length; j++) { const tmp = m[j]; m[j] = Math.min(m[j] + 1, m[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = tmp; }
+    }
+    return m[b.length];
+  };
+  if (rest) {
+    const restLast = rest.split('/').pop()!;
+    let best = '', score = Infinity;
+    for (const r of data.routes) {
+      if (!r) continue;
+      const key = r.replace(/\/$/, '');
+      const last = key.split('/').pop()!;
+      const s = Math.min(lev(rest, key), lev(restLast, last) + (key.includes('/') ? 1 : 0), key.includes(rest) || rest.includes(key) ? 1 : Infinity, restLast.length >= 3 && last.startsWith(restLast) ? 1 : Infinity);
+      if (s < score) { score = s; best = r; }
+    }
+    if (best && score <= Math.max(3, Math.floor(rest.length * 0.45))) {
+      const p = document.querySelector<HTMLElement>('[data-suggest]')!;
+      const a = document.querySelector<HTMLAnchorElement>('[data-suggest-link]')!;
+      a.href = href(best); a.textContent = href(best); p.hidden = false;
+    }
+  }
+
+  // Mini terminal.
+  const term = document.querySelector<HTMLElement>('[data-term]')!;
+  // Replay the diagnosis line by line (skipped for reduced motion; without JS all lines show).
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const lines = Array.from(term.querySelectorAll<HTMLElement>('.l'));
+    term.classList.add('typing');
+    lines.forEach((l, i) => setTimeout(() => { l.classList.add('shown'); if (i === lines.length - 1) term.classList.remove('typing'); }, 250 + i * 260));
+  }
+  const form = document.querySelector<HTMLFormElement>('[data-form]')!;
+  const input = form.querySelector('input')!;
+  const print = (text: string, cls = 'out') => { const p = document.createElement('p'); p.className = `l ${cls} now`; p.textContent = text; term.appendChild(p); term.scrollTop = term.scrollHeight; };
+  const go = (r: string) => { print(`→ ${href(r)}`, 'out ok'); setTimeout(() => (location.href = href(r)), 350); };
+  const cmds: Record<string, () => void> = {
+    help: () => print('commands: home · services · ai · contact · about · ls · whoami · clear · back'),
+    ls: () => data.routes.filter(Boolean).slice(0, 14).forEach((r) => print(`  ${href(r)}`, 'out dim')),
+    whoami: () => print('visitor@seaneb.net — curious, clearly. We like that.'),
+    clear: () => { term.innerHTML = ''; },
+    back: () => { print('← history.back()', 'out ok'); history.length > 1 ? history.back() : go(''); },
+    sudo: () => print('Permission denied. Even root cannot create this page — but we can build yours.', 'out warn'),
+    exit: () => go(''),
+  };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const raw = input.value.trim(); input.value = '';
+    if (!raw) return;
+    print(`$ ${raw}`, 'cmd');
+    const c = raw.toLowerCase().split(/\s+/)[0].replace(/^cd$/, raw.toLowerCase().split(/\s+/)[1] ?? 'home').replace(/^\/|\/$/g, '');
+    if (cmds[c]) cmds[c]();
+    else if (c in routeMap || c === '') go(routeMap[c] ?? '');
+    else if (c === 'rm') print('Nice try. Production is protected.', 'out warn');
+    else print(`command not found: ${c} — try "help"`, 'out bad');
+  });
+  term.addEventListener('click', () => input.focus());
+</script>
+
 <style>
-  .nf { padding-block: clamp(64px, 10vw, 140px); text-align: center; }
-  .lead { margin-top: 16px; }
-  .actions { margin-top: 28px; }
-  .langs { justify-content: center; margin-top: 32px; }
+  .nf { position: relative; overflow: hidden; background: #070915; color: var(--on-dark-muted); padding-block: clamp(48px, 7vw, 110px); min-height: calc(100vh - var(--header-height) - 1px); display: grid; align-items: center; }
+  .nf-bg { position: absolute; inset: 0; pointer-events: none; }
+  .nf-grid { position: absolute; inset: -50% -10% 0; background-image: linear-gradient(#3a2fd633 1px, transparent 1px), linear-gradient(90deg, #3a2fd633 1px, transparent 1px); background-size: 48px 48px; transform: perspective(600px) rotateX(58deg); transform-origin: 50% 100%; -webkit-mask-image: linear-gradient(transparent, #000 60%); mask-image: linear-gradient(transparent, #000 60%); animation: grid-move 6s linear infinite; }
+  .nf-orb { position: absolute; width: 700px; height: 700px; border-radius: 50%; background: var(--spectrum-conic); filter: blur(120px); opacity: .22; top: -320px; inset-inline-end: -200px; }
+  .scan { position: absolute; inset: 0; background: repeating-linear-gradient(#ffffff05 0 1px, transparent 1px 3px); }
+  .nf-wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .code-pill { display: inline-flex; align-items: center; gap: 10px; font: 600 .75rem/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .08em; color: #ffb4c4; padding: 8px 14px; border-radius: 999px; border: 1px solid #ff2d6f55; background: #ff2d6f14; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #ff2d6f; box-shadow: 0 0 0 4px #ff2d6f33; animation: blink 1.4s infinite; }
+  .glitch { position: relative; margin: 18px 0 8px; font: 800 clamp(6rem, 16vw, 11rem)/.9 var(--font-sans); letter-spacing: -.06em; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
+  .glitch::before, .glitch::after { content: attr(data-text); position: absolute; inset: 0; background: inherit; -webkit-background-clip: text; background-clip: text; }
+  .glitch::before { color: #00e5ff; -webkit-text-fill-color: #00e5ffaa; clip-path: inset(10% 0 60% 0); animation: g1 3s infinite steps(1); }
+  .glitch::after { -webkit-text-fill-color: #ff2d6faa; clip-path: inset(55% 0 15% 0); animation: g2 2.6s infinite steps(1); }
+  .nf h1 { color: #fff; font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); }
+  .nf .lead { color: var(--on-dark-muted); margin-top: 14px; max-width: 46ch; }
+  .suggest { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 18px; font: 500 .95rem ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #c9cfff; }
+  .suggest[hidden] { display: none; }
+  .suggest a { color: #7ee2a8; text-decoration: underline; text-underline-offset: 3px; direction: ltr; }
+  .nf-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+
+  .term { border-radius: 18px; background: #0b0e1cf2; border: 1px solid #ffffff1f; box-shadow: 0 40px 80px -30px #000, 0 0 0 1px #3a2fd622, 0 0 80px -20px #3a2fd666; overflow: hidden; font: 500 .85rem/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-align: left; position: relative; }
+  .term::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: var(--spectrum); }
+  .term-bar { display: flex; align-items: center; gap: 7px; padding: 13px 16px; border-bottom: 1px solid #ffffff14; color: #7d849b; font-size: .75rem; }
+  .term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
+  .term-bar i:nth-child(2) { background: #febc2e; } .term-bar i:nth-child(3) { background: #28c840; }
+  .term-bar span { margin-left: 8px; }
+  .term-body { padding: 18px 20px 6px; height: 300px; overflow-y: auto; color: #c4c8d8; scrollbar-width: thin; cursor: text; }
+  .l { margin: 0; white-space: pre-wrap; word-break: break-word; }
+  .out { padding-left: 16px; }
+  .ps { color: #b99bff; margin-right: 8px; font-weight: 700; }
+  .cmd { color: #fff; }
+  .path { color: #ffcf6a; }
+  .ok { color: #7ee2a8; } .bad { color: #ff6b8b; } .warn { color: #ffcf6a; } .dim { color: #7d849b; }
+  .l.ok, .l.bad, .l.warn { padding-left: 16px; }
+  kbd { font: inherit; padding: 1px 6px; border-radius: 5px; background: #ffffff14; border: 1px solid #ffffff26; color: #fff; }
+  .term-input { display: flex; align-items: center; gap: 0; padding: 12px 20px 16px; border-top: 1px solid #ffffff0f; position: relative; }
+  .term-input input { flex: 1; min-width: 0; background: none; border: 0; outline: none; color: #fff; font: inherit; caret-color: #7ee2a8; padding: 4px 0; }
+  .term-input input::placeholder { color: #ffffff40; }
+  .term-input:focus-within { box-shadow: inset 0 0 0 2px #a9b4ff66; }
+  .caret { display: none; }
+
+  .typing .l:not(.shown) { visibility: hidden; }
+  :global(html[dir='rtl']) .suggest { justify-content: flex-end; }
+  @keyframes blink { 50% { opacity: .35; } }
+  @keyframes grid-move { to { background-position: 0 48px; } }
+  @keyframes g1 { 0%, 100% { transform: none; } 8% { transform: translate(-4px, 2px); } 10% { transform: none; } 62% { transform: translate(5px, -1px); } 64% { transform: none; } }
+  @keyframes g2 { 0%, 100% { transform: none; } 20% { transform: translate(4px, 1px); } 22% { transform: none; } 80% { transform: translate(-3px, -2px); } 82% { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .nf-grid, .glitch::before, .glitch::after, .dot { animation: none !important; } }
+  @media (max-width: 900px) { .nf-wrap { grid-template-columns: 1fr; } .term-body { height: 260px; } }
+  @media (max-width: 480px) { .nf-actions .btn { width: 100%; } .term { font-size: .78rem; } }
+  @media (forced-colors: active) { .glitch { color: CanvasText; background: none; } .glitch::before, .glitch::after { display: none; } }
 </style>
