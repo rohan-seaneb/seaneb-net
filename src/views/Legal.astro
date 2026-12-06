@@ -3,17 +3,42 @@ import Layout from '../layouts/Layout.astro';
 import PageIntro from '../components/PageIntro.astro';
 import { t, url, ROUTES, type Lang } from '../lib/i18n';
 import { breadcrumbLd } from '../lib/schema';
-interface Props { lang: Lang; kind: 'privacy' | 'terms' }
+interface Props { lang: Lang; kind: 'privacy' | 'terms' | 'cookies' }
 const { lang, kind } = Astro.props;
 const d = t(lang);
-const p = d[kind];
+const p = d[kind] as typeof d.privacy & Partial<Pick<typeof d.cookies, 'tableTitle' | 'table' | 'rows'>>;
 const crumbs = [{ name: d.ui.home, href: url(lang) }, { name: p.title }];
 ---
 <Layout lang={lang} route={ROUTES[kind]} title={p.metaTitle} description={p.metaDescription} jsonld={[breadcrumbLd(crumbs)]}>
   <PageIntro title={p.title} lead={p.updated} crumbs={crumbs} label={d.ui.breadcrumb} />
   <section>
     <div class="container prose">
-      {p.sections.map((s) => <><h2>{s.h}</h2><p>{s.p}</p></>)}
+      {p.sections.map((s, i) => (
+        <>
+          <h2>{s.h}</h2><p>{s.p}</p>
+          {kind === 'cookies' && i === 1 && p.rows && p.table && (
+            <div class="table-wrap">
+              <table>
+                <caption>{p.tableTitle}</caption>
+                <thead><tr><th scope="col">{p.table.name}</th><th scope="col">{p.table.type}</th><th scope="col">{p.table.purpose}</th><th scope="col">{p.table.duration}</th></tr></thead>
+                <tbody>{p.rows.map((r) => <tr><th scope="row"><code dir="ltr">{r.name}</code></th><td>{r.type}</td><td>{r.purpose}</td><td>{r.duration}</td></tr>)}</tbody>
+              </table>
+            </div>
+          )}
+        </>
+      ))}
+      {kind === 'cookies' && <p class="cc-cta"><button type="button" class="btn btn-primary" data-consent-open>{d.ui.cookieSettings}</button></p>}
     </div>
   </section>
 </Layout>
+<style>
+  .table-wrap { overflow-x: auto; margin: 20px 0 8px; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+  caption { text-align: start; font-weight: 700; color: var(--ink); padding: 14px 16px 6px; }
+  th, td { text-align: start; padding: 12px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { background: var(--surface-2); color: var(--ink); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .06em; }
+  :lang(ar) thead th { letter-spacing: 0; }
+  tbody th { font-weight: 600; }
+  code { white-space: nowrap; font: 600 .85em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--surface-3); color: var(--ink); padding: 2px 6px; border-radius: 6px; }
+  .cc-cta { margin-top: 32px; }
+</style>

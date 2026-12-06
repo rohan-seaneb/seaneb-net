@@ -51,7 +51,9 @@
     "ai": "AI-oplossingen",
     "aiKicker": "AI-oplossingen",
     "menuAiDesc": "Generatieve AI, AI-agents en automatisering",
-    "allAi": "Bekijk AI-oplossingen"
+    "allAi": "Bekijk AI-oplossingen",
+    "cookies": "Cookiebeleid",
+    "cookieSettings": "Cookie-instellingen"
   },
   "home": {
     "metaTitle": "Maatwerk software laten ontwikkelen | Seaneb.Net",
@@ -1376,5 +1378,94 @@
     ],
     "ctaTitle": "Klaar om AI aan het werk te zetten?",
     "ctaLead": "Vertel ons welk proces u wilt verbeteren. Wij reageren met praktische AI-opties, risico's en vervolgstappen."
+  },
+  "consent": {
+    "label": "Cookietoestemming",
+    "title": "Uw privacy, uw keuze",
+    "text": "We slaan alleen op wat de website nodig heeft om te werken, zoals uw kleurthema en deze keuze. We gebruiken momenteel geen analytische of advertentiecookies; als we die ooit toevoegen, worden ze alleen met uw toestemming gebruikt.",
+    "accept": "Alles accepteren",
+    "reject": "Alles weigeren",
+    "settings": "Instellingen",
+    "save": "Keuzes opslaan",
+    "policy": "Lees het cookiebeleid",
+    "alwaysOn": "Altijd aan",
+    "close": "Sluiten",
+    "dialogTitle": "Cookie-instellingen",
+    "dialogLead": "Kies welke categorieën we mogen gebruiken. U kunt dit op elk moment wijzigen via de link “Cookie-instellingen” onderaan elke pagina.",
+    "saved": "Uw keuzes zijn opgeslagen.",
+    "cats": [
+      {
+        "key": "necessary",
+        "title": "Strikt noodzakelijk",
+        "text": "Onthouden uw kleurthema en uw cookiekeuzes. Zonder deze kan de website niet goed werken, daarom staan ze altijd aan."
+      },
+      {
+        "key": "analytics",
+        "title": "Analytisch",
+        "text": "Zouden ons met anonieme statistieken helpen begrijpen welke pagina’s nuttig zijn. Momenteel niet in gebruik."
+      },
+      {
+        "key": "marketing",
+        "title": "Marketing",
+        "text": "Zouden inhoud en ingesloten content van sociale netwerken en advertentiepartners mogelijk maken. Momenteel niet in gebruik."
+      }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Cookiebeleid | Seaneb.Net",
+    "metaDescription": "Welke cookies en browseropslag Seaneb.Net gebruikt, waarom, hoe lang, en hoe u uw keuzes op elk moment kunt wijzigen.",
+    "title": "Cookiebeleid",
+    "updated": "Laatst bijgewerkt: 6 december 2026",
+    "sections": [
+      {
+        "h": "Wat cookies zijn",
+        "p": "Cookies zijn kleine tekstbestanden die een website in uw browser opslaat. Vergelijkbare technieken, zoals lokale opslag (local storage), bewaren kleine stukjes informatie op uw apparaat. In dit beleid noemen we deze allemaal “cookies”."
+      },
+      {
+        "h": "Wat we gebruiken",
+        "p": "Deze website plaatst geen cookies. Ze bewaart twee kleine items in de lokale opslag van uw browser, vermeld in de onderstaande tabel, om uw kleurthema en uw cookiekeuzes te onthouden. Beide zijn strikt noodzakelijk en bevatten geen persoonsgegevens."
+      },
+      {
+        "h": "Wat we niet gebruiken",
+        "p": "We gebruiken geen analytische, advertentie-, tracking- of socialemediacookies. Onze lettertypen en afbeeldingen worden vanaf onze eigen website geladen, zodat geen derde partij gegevens ontvangt wanneer een pagina wordt geladen."
+      },
+      {
+        "h": "Websites van derden",
+        "p": "Links naar LinkedIn, Facebook, Instagram, YouTube, kaarten of ons moederbedrijf openen andere websites. Die websites kunnen hun eigen cookies plaatsen volgens hun eigen beleid zodra u ze bezoekt."
+      },
+      {
+        "h": "Toekomstige wijzigingen",
+        "p": "Als we analytische of marketingtools toevoegen, blijven die uitgeschakeld totdat u ze toestaat in de cookie-instellingen, en werken we eerst dit beleid en de onderstaande tabel bij."
+      },
+      {
+        "h": "Uw keuzes wijzigen",
+        "p": "Gebruik de link “Cookie-instellingen” onderaan elke pagina om uw keuzes te bekijken of te wijzigen. U kunt lokale opslag en cookies ook wissen of blokkeren in de instellingen van uw browser; de website blijft dan werken, maar onthoudt uw kleurthema niet meer."
+      },
+      {
+        "h": "Contact",
+        "p": "Vragen over dit beleid? Mail naar hello@seaneb.net. Meer informatie over hoe we met persoonsgegevens omgaan, vindt u in ons Privacybeleid."
+      }
+    ],
+    "tableTitle": "Opslag die op deze website wordt gebruikt",
+    "table": {
+      "name": "Naam",
+      "type": "Type",
+      "purpose": "Doel",
+      "duration": "Bewaartermijn"
+    },
+    "rows": [
+      {
+        "name": "seaneb-theme",
+        "type": "Lokale opslag · strikt noodzakelijk",
+        "purpose": "Onthoudt of u een licht, donker of systeemthema hebt gekozen.",
+        "duration": "Totdat u deze wist"
+      },
+      {
+        "name": "seaneb-consent",
+        "type": "Lokale opslag · strikt noodzakelijk",
+        "purpose": "Onthoudt uw cookiekeuzes, zodat we er niet op elke pagina opnieuw naar vragen.",
+        "duration": "12 maanden"
+      }
+    ]
   }
 }

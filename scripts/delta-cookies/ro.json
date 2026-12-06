@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "cookies": "Politica privind cookie-urile",
+    "cookieSettings": "Setări cookie"
+  },
+  "consent": {
+    "label": "Consimțământ pentru cookie-uri",
+    "title": "Confidențialitatea dumneavoastră, alegerea dumneavoastră",
+    "text": "Stocăm doar ceea ce este necesar pentru funcționarea site-ului, precum tema aleasă și această opțiune. În prezent nu folosim cookie-uri de analiză sau de publicitate, iar dacă le vom adăuga vreodată, acestea vor funcționa doar cu permisiunea dumneavoastră.",
+    "accept": "Acceptă toate",
+    "reject": "Respinge toate",
+    "settings": "Setări",
+    "save": "Salvează opțiunile",
+    "policy": "Citiți Politica privind cookie-urile",
+    "alwaysOn": "Mereu active",
+    "close": "Închide",
+    "dialogTitle": "Setări cookie",
+    "dialogLead": "Alegeți ce categorii putem folosi. Puteți modifica oricând această opțiune din linkul „Setări cookie” din partea de jos a fiecărei pagini.",
+    "saved": "Opțiunile dumneavoastră au fost salvate.",
+    "cats": [
+      { "key": "necessary", "title": "Strict necesare", "text": "Rețin tema și opțiunile dumneavoastră privind cookie-urile. Site-ul nu poate funcționa corect fără acestea, de aceea sunt mereu active." },
+      { "key": "analytics", "title": "Analiză", "text": "Ne-ar ajuta să înțelegem ce pagini sunt utile, folosind statistici anonime. Nu sunt folosite în prezent." },
+      { "key": "marketing", "title": "Marketing", "text": "Ar permite conținut și elemente încorporate de la rețele sociale și parteneri de publicitate. Nu sunt folosite în prezent." }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Politica privind cookie-urile | Seaneb.Net",
+    "metaDescription": "Ce cookie-uri și ce spațiu de stocare din browser folosește Seaneb.Net, de ce, pentru cât timp și cum vă puteți modifica oricând opțiunile.",
+    "title": "Politica privind cookie-urile",
+    "updated": "Ultima actualizare: 6 decembrie 2026",
+    "sections": [
+      { "h": "Ce sunt cookie-urile", "p": "Cookie-urile sunt fișiere text de mici dimensiuni pe care un site le stochează în browserul dumneavoastră. Tehnologii similare, precum stocarea locală, păstrează mici fragmente de informații pe dispozitivul dumneavoastră. În această politică le numim pe toate „cookie-uri”." },
+      { "h": "Ce folosim", "p": "Acest site nu setează niciun cookie. Păstrează două intrări mici în stocarea locală a browserului dumneavoastră, enumerate în tabelul de mai jos, pentru a reține tema și opțiunile dumneavoastră privind cookie-urile. Ambele sunt strict necesare și nu conțin date cu caracter personal." },
+      { "h": "Ce nu folosim", "p": "Nu folosim cookie-uri de analiză, de publicitate, de urmărire sau de rețele sociale. Fonturile și imaginile noastre sunt furnizate de pe propriul nostru site, astfel încât niciun terț nu primește date atunci când se încarcă o pagină." },
+      { "h": "Site-uri ale terților", "p": "Linkurile către LinkedIn, Facebook, Instagram, YouTube, hărți sau compania noastră-mamă deschid alte site-uri. Aceste site-uri pot seta propriile cookie-uri, conform propriilor politici, după ce le vizitați." },
+      { "h": "Modificări viitoare", "p": "Dacă vom adăuga instrumente de analiză sau de marketing, acestea vor rămâne dezactivate până când le permiteți în setările cookie, iar înainte de aceasta vom actualiza această politică și tabelul de mai jos." },
+      { "h": "Modificarea opțiunilor", "p": "Folosiți linkul „Setări cookie” din partea de jos a oricărei pagini pentru a vă revizui sau modifica opțiunile. De asemenea, puteți șterge sau bloca stocarea locală și cookie-urile din setările browserului; site-ul va funcționa în continuare, dar nu va mai reține tema aleasă." },
+      { "h": "Contact", "p": "Aveți întrebări despre această politică? Scrieți-ne la hello@seaneb.net. Mai multe detalii despre modul în care gestionăm datele cu caracter personal găsiți în Politica de confidențialitate." }
+    ],
+    "tableTitle": "Stocare folosită pe acest site",
+    "table": { "name": "Nume", "type": "Tip", "purpose": "Scop", "duration": "Durată" },
+    "rows": [
+      { "name": "seaneb-theme", "type": "Stocare locală · strict necesară", "purpose": "Reține dacă ați ales tema luminoasă, întunecată sau cea a sistemului.", "duration": "Până când o ștergeți" },
+      { "name": "seaneb-consent", "type": "Stocare locală · strict necesară", "purpose": "Reține opțiunile dumneavoastră privind cookie-urile, ca să nu vă întrebăm pe fiecare pagină.", "duration": "12 luni" }
+    ]
+  }
+}

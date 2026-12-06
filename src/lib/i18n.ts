@@ -62,6 +62,7 @@ export const ROUTES = {
   contact: 'contact/',
   privacy: 'privacy-policy/',
   terms: 'terms/',
+  cookies: 'cookie-policy/',
 } as const;
 
 export const serviceRoute = (slug: string) => `services/${slug}/`;

@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "cookies": "Política de cookies",
+    "cookieSettings": "Configuración de cookies"
+  },
+  "consent": {
+    "label": "Consentimiento de cookies",
+    "title": "Su privacidad, su decisión",
+    "text": "Solo almacenamos lo que el sitio necesita para funcionar, como su tema de color y esta elección. Actualmente no utilizamos cookies analíticas ni publicitarias y, si alguna vez las añadimos, solo se activarán con su permiso.",
+    "accept": "Aceptar todas",
+    "reject": "Rechazar todas",
+    "settings": "Configuración",
+    "save": "Guardar preferencias",
+    "policy": "Leer la Política de cookies",
+    "alwaysOn": "Siempre activas",
+    "close": "Cerrar",
+    "dialogTitle": "Configuración de cookies",
+    "dialogLead": "Elija qué categorías podemos utilizar. Puede cambiarlo en cualquier momento desde el enlace “Configuración de cookies” que aparece al pie de cada página.",
+    "saved": "Se han guardado sus preferencias.",
+    "cats": [
+      { "key": "necessary", "title": "Estrictamente necesarias", "text": "Recuerdan su tema de color y sus preferencias de cookies. Sin ellas el sitio no puede funcionar correctamente, por lo que están siempre activas." },
+      { "key": "analytics", "title": "Analíticas", "text": "Nos ayudarían a saber qué páginas resultan útiles mediante estadísticas anónimas. Actualmente no se utilizan." },
+      { "key": "marketing", "title": "Marketing", "text": "Permitirían mostrar contenido e integraciones de redes sociales y socios publicitarios. Actualmente no se utilizan." }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Política de cookies | Seaneb.Net",
+    "metaDescription": "Qué cookies y almacenamiento del navegador utiliza Seaneb.Net, para qué, durante cuánto tiempo y cómo cambiar sus preferencias en cualquier momento.",
+    "title": "Política de cookies",
+    "updated": "Última actualización: 6 de diciembre de 2026",
+    "sections": [
+      { "h": "Qué son las cookies", "p": "Las cookies son pequeños archivos de texto que un sitio web almacena en su navegador. Otras tecnologías similares, como el almacenamiento local, guardan pequeños fragmentos de información en su dispositivo. En esta política nos referimos a todas ellas como “cookies”." },
+      { "h": "Qué utilizamos", "p": "Este sitio web no instala ninguna cookie. Guarda dos pequeñas entradas en el almacenamiento local de su navegador, que se detallan en la tabla siguiente, para recordar su tema de color y sus preferencias de cookies. Ambas son estrictamente necesarias y no contienen datos personales." },
+      { "h": "Qué no utilizamos", "p": "No utilizamos cookies analíticas, publicitarias, de seguimiento ni de redes sociales. Nuestras fuentes e imágenes se sirven desde nuestro propio sitio web, por lo que ningún tercero recibe datos cuando se carga una página." },
+      { "h": "Sitios web de terceros", "p": "Los enlaces a LinkedIn, Facebook, Instagram, YouTube, a mapas o a nuestra empresa matriz abren otros sitios web. Esos sitios pueden instalar sus propias cookies, conforme a sus propias políticas, cuando los visite." },
+      { "h": "Cambios futuros", "p": "Si añadimos herramientas analíticas o de marketing, permanecerán desactivadas hasta que usted las permita en la configuración de cookies, y antes actualizaremos esta política y la tabla siguiente." },
+      { "h": "Cómo cambiar sus preferencias", "p": "Utilice el enlace “Configuración de cookies” que aparece al pie de cualquier página para revisar o cambiar sus preferencias. También puede borrar o bloquear el almacenamiento local y las cookies desde la configuración de su navegador; el sitio seguirá funcionando, pero no recordará su tema de color." },
+      { "h": "Contacto", "p": "¿Tiene preguntas sobre esta política? Escriba a hello@seaneb.net. Encontrará más información sobre cómo tratamos los datos personales en nuestra Política de privacidad." }
+    ],
+    "tableTitle": "Almacenamiento utilizado en este sitio web",
+    "table": { "name": "Nombre", "type": "Tipo", "purpose": "Finalidad", "duration": "Duración" },
+    "rows": [
+      { "name": "seaneb-theme", "type": "Almacenamiento local · estrictamente necesario", "purpose": "Recuerda si eligió el tema claro, oscuro o el del sistema.", "duration": "Hasta que lo borre" },
+      { "name": "seaneb-consent", "type": "Almacenamiento local · estrictamente necesario", "purpose": "Recuerda sus preferencias de cookies para no preguntarle en cada página.", "duration": "12 meses" }
+    ]
+  }
+}

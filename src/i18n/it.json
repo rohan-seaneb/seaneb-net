@@ -51,7 +51,9 @@
     "ai": "Soluzioni IA",
     "aiKicker": "Soluzioni IA",
     "menuAiDesc": "IA generativa, agenti IA e automazione",
-    "allAi": "Scoprite le soluzioni IA"
+    "allAi": "Scoprite le soluzioni IA",
+    "cookies": "Informativa sui cookie",
+    "cookieSettings": "Impostazioni cookie"
   },
   "home": {
     "metaTitle": "Sviluppo Software Personalizzato | Seaneb.Net",
@@ -1376,5 +1378,94 @@
     ],
     "ctaTitle": "Pronti a mettere l'IA al lavoro?",
     "ctaLead": "Raccontateci il processo che volete migliorare. Vi risponderemo con opzioni concrete di IA, rischi e prossimi passi."
+  },
+  "consent": {
+    "label": "Consenso ai cookie",
+    "title": "La vostra privacy, la vostra scelta",
+    "text": "Memorizziamo solo ciò che serve al funzionamento del sito, come il tema scelto e questa preferenza. Al momento non utilizziamo cookie analitici o pubblicitari; se in futuro li aggiungessimo, verranno attivati solo con il vostro consenso.",
+    "accept": "Accetta tutti",
+    "reject": "Rifiuta tutti",
+    "settings": "Impostazioni",
+    "save": "Salva le scelte",
+    "policy": "Leggi l'informativa sui cookie",
+    "alwaysOn": "Sempre attivi",
+    "close": "Chiudi",
+    "dialogTitle": "Impostazioni cookie",
+    "dialogLead": "Scegliete quali categorie possiamo utilizzare. Potete modificare la scelta in qualsiasi momento dal link “Impostazioni cookie” in fondo a ogni pagina.",
+    "saved": "Le vostre scelte sono state salvate.",
+    "cats": [
+      {
+        "key": "necessary",
+        "title": "Strettamente necessari",
+        "text": "Ricordano il tema e le vostre scelte sui cookie. Senza di essi il sito non può funzionare correttamente, per questo sono sempre attivi."
+      },
+      {
+        "key": "analytics",
+        "title": "Analitici",
+        "text": "Ci aiuterebbero a capire quali pagine sono utili, tramite statistiche anonime. Al momento non utilizzati."
+      },
+      {
+        "key": "marketing",
+        "title": "Marketing",
+        "text": "Consentirebbero contenuti e incorporamenti da social network e partner pubblicitari. Al momento non utilizzati."
+      }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Informativa sui cookie | Seaneb.Net",
+    "metaDescription": "Quali cookie e quale archiviazione del browser utilizza Seaneb.Net, perché, per quanto tempo e come modificare le vostre scelte in qualsiasi momento.",
+    "title": "Informativa sui cookie",
+    "updated": "Ultimo aggiornamento: 6 dicembre 2026",
+    "sections": [
+      {
+        "h": "Cosa sono i cookie",
+        "p": "I cookie sono piccoli file di testo che un sito web memorizza nel vostro browser. Tecnologie simili, come il local storage, conservano piccole informazioni sul vostro dispositivo. In questa informativa le chiamiamo tutte “cookie”."
+      },
+      {
+        "h": "Cosa utilizziamo",
+        "p": "Questo sito web non imposta alcun cookie. Conserva due piccole voci nel local storage del vostro browser, elencate nella tabella seguente, per ricordare il tema e le vostre scelte sui cookie. Entrambe sono strettamente necessarie e non contengono dati personali."
+      },
+      {
+        "h": "Cosa non utilizziamo",
+        "p": "Non utilizziamo cookie analitici, pubblicitari, di tracciamento o dei social media. I nostri font e le nostre immagini sono serviti dal nostro sito web, quindi nessun soggetto terzo riceve dati al caricamento di una pagina."
+      },
+      {
+        "h": "Siti web di terzi",
+        "p": "I link a LinkedIn, Facebook, Instagram, YouTube, alle mappe o alla nostra società capogruppo aprono altri siti web. Quando li visitate, tali siti possono impostare i propri cookie secondo le proprie informative."
+      },
+      {
+        "h": "Modifiche future",
+        "p": "Se aggiungeremo strumenti analitici o di marketing, resteranno disattivati finché non li autorizzerete nelle impostazioni cookie, e aggiorneremo prima questa informativa e la tabella seguente."
+      },
+      {
+        "h": "Modificare le vostre scelte",
+        "p": "Utilizzate il link “Impostazioni cookie” in fondo a qualsiasi pagina per rivedere o modificare le vostre scelte. Potete anche cancellare o bloccare il local storage e i cookie nelle impostazioni del browser; il sito continuerà a funzionare, ma non ricorderà il tema scelto."
+      },
+      {
+        "h": "Contatti",
+        "p": "Domande su questa informativa? Scrivete a hello@seaneb.net. Maggiori dettagli su come trattiamo i dati personali sono disponibili nella nostra Informativa sulla privacy."
+      }
+    ],
+    "tableTitle": "Archiviazione utilizzata su questo sito web",
+    "table": {
+      "name": "Nome",
+      "type": "Tipo",
+      "purpose": "Finalità",
+      "duration": "Durata"
+    },
+    "rows": [
+      {
+        "name": "seaneb-theme",
+        "type": "Local storage · strettamente necessario",
+        "purpose": "Ricorda se avete scelto il tema chiaro, scuro o di sistema.",
+        "duration": "Fino alla cancellazione"
+      },
+      {
+        "name": "seaneb-consent",
+        "type": "Local storage · strettamente necessario",
+        "purpose": "Ricorda le vostre scelte sui cookie, così non ve lo chiediamo a ogni pagina.",
+        "duration": "12 mesi"
+      }
+    ]
   }
 }

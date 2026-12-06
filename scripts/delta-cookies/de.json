@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "cookies": "Cookie-Richtlinie",
+    "cookieSettings": "Cookie-Einstellungen"
+  },
+  "consent": {
+    "label": "Cookie-Einwilligung",
+    "title": "Ihre Privatsphäre, Ihre Entscheidung",
+    "text": "Wir speichern nur, was die Website zum Funktionieren benötigt, etwa Ihr Farbschema und diese Auswahl. Derzeit verwenden wir keine Analyse- oder Werbe-Cookies. Sollten wir sie künftig einsetzen, werden sie nur mit Ihrer Einwilligung aktiviert.",
+    "accept": "Alle akzeptieren",
+    "reject": "Alle ablehnen",
+    "settings": "Einstellungen",
+    "save": "Auswahl speichern",
+    "policy": "Cookie-Richtlinie lesen",
+    "alwaysOn": "Immer aktiv",
+    "close": "Schließen",
+    "dialogTitle": "Cookie-Einstellungen",
+    "dialogLead": "Wählen Sie, welche Kategorien wir verwenden dürfen. Sie können Ihre Auswahl jederzeit über den Link „Cookie-Einstellungen“ unten auf jeder Seite ändern.",
+    "saved": "Ihre Auswahl wurde gespeichert.",
+    "cats": [
+      { "key": "necessary", "title": "Unbedingt erforderlich", "text": "Speichern Ihr Farbschema und Ihre Cookie-Auswahl. Ohne sie kann die Website nicht ordnungsgemäß funktionieren, daher sind sie immer aktiv." },
+      { "key": "analytics", "title": "Analyse", "text": "Würden uns mithilfe anonymer Statistiken helfen zu verstehen, welche Seiten nützlich sind. Derzeit nicht im Einsatz." },
+      { "key": "marketing", "title": "Marketing", "text": "Würden Inhalte und Einbettungen von sozialen Netzwerken und Werbepartnern ermöglichen. Derzeit nicht im Einsatz." }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Cookie-Richtlinie | Seaneb.Net",
+    "metaDescription": "Welche Cookies und welchen Browserspeicher Seaneb.Net verwendet, warum, wie lange und wie Sie Ihre Auswahl jederzeit ändern können.",
+    "title": "Cookie-Richtlinie",
+    "updated": "Stand: 6. Dezember 2026",
+    "sections": [
+      { "h": "Was Cookies sind", "p": "Cookies sind kleine Textdateien, die eine Website in Ihrem Browser speichert. Ähnliche Technologien wie der lokale Speicher (Local Storage) legen kleine Informationen auf Ihrem Gerät ab. In dieser Richtlinie bezeichnen wir all diese Technologien als „Cookies“." },
+      { "h": "Was wir verwenden", "p": "Diese Website setzt keine Cookies. Sie legt zwei kleine Einträge im lokalen Speicher Ihres Browsers ab, die in der Tabelle unten aufgeführt sind, um Ihr Farbschema und Ihre Cookie-Auswahl zu speichern. Beide sind unbedingt erforderlich und enthalten keine personenbezogenen Daten." },
+      { "h": "Was wir nicht verwenden", "p": "Wir verwenden keine Analyse-, Werbe-, Tracking- oder Social-Media-Cookies. Unsere Schriftarten und Bilder werden von unserer eigenen Website bereitgestellt, sodass beim Laden einer Seite keine Dritten Daten erhalten." },
+      { "h": "Websites Dritter", "p": "Links zu LinkedIn, Facebook, Instagram, YouTube, Karten oder unserer Muttergesellschaft öffnen andere Websites. Diese Websites können nach ihren eigenen Richtlinien eigene Cookies setzen, sobald Sie sie besuchen." },
+      { "h": "Künftige Änderungen", "p": "Sollten wir Analyse- oder Marketing-Tools hinzufügen, bleiben diese deaktiviert, bis Sie sie in den Cookie-Einstellungen erlauben. Zuvor werden wir diese Richtlinie und die Tabelle unten aktualisieren." },
+      { "h": "Ihre Auswahl ändern", "p": "Über den Link „Cookie-Einstellungen“ unten auf jeder Seite können Sie Ihre Auswahl überprüfen oder ändern. Sie können den lokalen Speicher und Cookies auch in Ihren Browsereinstellungen löschen oder blockieren; die Website funktioniert dann weiterhin, speichert Ihr Farbschema jedoch nicht mehr." },
+      { "h": "Kontakt", "p": "Fragen zu dieser Richtlinie? Schreiben Sie an hello@seaneb.net. Weitere Informationen zum Umgang mit personenbezogenen Daten finden Sie in unserer Datenschutzerklärung." }
+    ],
+    "tableTitle": "Auf dieser Website genutzter Speicher",
+    "table": { "name": "Name", "type": "Typ", "purpose": "Zweck", "duration": "Speicherdauer" },
+    "rows": [
+      { "name": "seaneb-theme", "type": "Lokaler Speicher · unbedingt erforderlich", "purpose": "Speichert, ob Sie das helle, dunkle oder System-Farbschema gewählt haben.", "duration": "Bis Sie ihn löschen" },
+      { "name": "seaneb-consent", "type": "Lokaler Speicher · unbedingt erforderlich", "purpose": "Speichert Ihre Cookie-Auswahl, damit wir nicht auf jeder Seite erneut fragen.", "duration": "12 Monate" }
+    ]
+  }
+}

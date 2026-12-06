@@ -1,0 +1,164 @@
+---
+// Cookie consent: a small non-blocking banner plus a settings dialog.
+// Choices live in localStorage "seaneb-consent" for 12 months. Today the site has no optional
+// cookies; to add one later, include it as <script type="text/plain" data-consent="analytics" src="…">
+// and it will only run after the visitor allows that category.
+import Icon from './Icon.astro';
+import { t, url, ROUTES, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = t(lang).consent;
+const policy = url(lang, ROUTES.cookies);
+---
+<section class="cc-banner" data-cc-banner hidden aria-labelledby="cc-title" aria-describedby="cc-text">
+  <div class="cc-head">
+    <span class="cc-ic" aria-hidden="true"><Icon name="shield" size={20} /></span>
+    <h2 id="cc-title">{c.title}</h2>
+  </div>
+  <p id="cc-text">{c.text} <a href={policy}>{c.policy}</a></p>
+  <div class="cc-actions">
+    <button type="button" class="btn btn-sm btn-secondary" data-cc="reject">{c.reject}</button>
+    <button type="button" class="btn btn-sm btn-secondary" data-cc="settings">{c.settings}</button>
+    <button type="button" class="btn btn-sm btn-primary" data-cc="accept">{c.accept}</button>
+  </div>
+</section>
+
+<dialog class="cc-dialog" data-cc-dialog aria-labelledby="cc-dtitle">
+  <form method="dialog" class="cc-form">
+    <div class="cc-dhead">
+      <h2 id="cc-dtitle">{c.dialogTitle}</h2>
+      <button type="button" class="icon-btn cc-x" data-cc="close" aria-label={c.close}><Icon name="close" size={20} /></button>
+    </div>
+    <p class="cc-lead">{c.dialogLead}</p>
+    <ul class="cc-cats">
+      {c.cats.map((cat, i) => (
+        <li class="cc-cat">
+          <div class="cc-cat-text">
+            <h3 id={`cc-cat-${cat.key}`}>{cat.title}</h3>
+            <p id={`cc-catd-${cat.key}`}>{cat.text}</p>
+          </div>
+          {i === 0 ? (
+            <span class="cc-always">{c.alwaysOn}</span>
+          ) : (
+            <label class="cc-switch">
+              <input type="checkbox" role="switch" name={cat.key} data-cc-cat={cat.key} aria-labelledby={`cc-cat-${cat.key}`} aria-describedby={`cc-catd-${cat.key}`} />
+              <span class="cc-track" aria-hidden="true"><span class="cc-thumb"></span></span>
+            </label>
+          )}
+        </li>
+      ))}
+    </ul>
+    <div class="cc-dactions">
+      <a href={policy} class="link-arrow">{c.policy}<Icon name="arrow" size={16} class="flip" /></a>
+      <span class="cc-spacer"></span>
+      <button type="button" class="btn btn-sm btn-secondary" data-cc="reject">{c.reject}</button>
+      <button type="button" class="btn btn-sm btn-secondary" data-cc="save">{c.save}</button>
+      <button type="button" class="btn btn-sm btn-primary" data-cc="accept">{c.accept}</button>
+    </div>
+    <p class="sr-only" role="status" data-cc-status></p>
+  </form>
+</dialog>
+<span hidden data-cc-saved={c.saved}></span>
+
+<script>
+  type Consent = { v: 1; analytics: boolean; marketing: boolean; ts: number };
+  const KEY = 'seaneb-consent';
+  const YEAR = 365 * 24 * 3600 * 1000;
+  const banner = document.querySelector<HTMLElement>('[data-cc-banner]')!;
+  const dialog = document.querySelector<HTMLDialogElement>('[data-cc-dialog]')!;
+  const status = document.querySelector<HTMLElement>('[data-cc-status]')!;
+  const savedMsg = document.querySelector<HTMLElement>('[data-cc-saved]')!.dataset.ccSaved || '';
+  const boxes = Array.from(dialog.querySelectorAll<HTMLInputElement>('[data-cc-cat]'));
+
+  const read = (): Consent | null => {
+    try {
+      const c = JSON.parse(localStorage.getItem(KEY) || 'null');
+      return c && c.v === 1 && Date.now() - c.ts < YEAR ? c : null;
+    } catch { return null; }
+  };
+  // Run any deferred scripts whose category is now allowed.
+  const activate = (c: Consent) => {
+    document.querySelectorAll<HTMLScriptElement>('script[type="text/plain"][data-consent]').forEach((s) => {
+      if (!c[s.dataset.consent as 'analytics' | 'marketing']) return;
+      const n = document.createElement('script');
+      for (const a of Array.from(s.attributes)) if (a.name !== 'type' && a.name !== 'data-consent') n.setAttribute(a.name, a.value);
+      n.text = s.text; s.replaceWith(n);
+    });
+  };
+  const write = (analytics: boolean, marketing: boolean) => {
+    const c: Consent = { v: 1, analytics, marketing, ts: Date.now() };
+    try { localStorage.setItem(KEY, JSON.stringify(c)); } catch {}
+    banner.hidden = true;
+    activate(c);
+    document.dispatchEvent(new CustomEvent('seaneb:consent', { detail: c }));
+    status.textContent = savedMsg;
+    if (dialog.open) dialog.close();
+  };
+  const openSettings = () => {
+    const c = read();
+    boxes.forEach((b) => (b.checked = !!c?.[b.dataset.ccCat as 'analytics' | 'marketing']));
+    dialog.showModal();
+  };
+
+  document.addEventListener('click', (e) => {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-cc], [data-consent-open]');
+    if (!el) return;
+    if (el.hasAttribute('data-consent-open')) { e.preventDefault(); openSettings(); return; }
+    const a = el.dataset.cc;
+    if (a === 'accept') write(true, true);
+    else if (a === 'reject') write(false, false);
+    else if (a === 'settings') openSettings();
+    else if (a === 'save') write(!!boxes.find((b) => b.dataset.ccCat === 'analytics')?.checked, !!boxes.find((b) => b.dataset.ccCat === 'marketing')?.checked);
+    else if (a === 'close') dialog.close();
+  });
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+
+  const existing = read();
+  if (existing) activate(existing); else banner.hidden = false;
+  (window as any).seanebConsent = { get: read, open: openSettings };
+</script>
+
+<style>
+  .cc-banner { position: fixed; z-index: 120; inset-block-end: 16px; inset-inline-start: 16px; width: min(440px, calc(100vw - 32px)); background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); padding: 20px 20px 18px; overflow: hidden; animation: cc-in .35s cubic-bezier(.2, .7, .2, 1); }
+  .cc-banner::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: var(--spectrum); }
+  .cc-banner[hidden] { display: none; }
+  .cc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .cc-ic { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: #fff; background: var(--brand-grad); flex-shrink: 0; }
+  .cc-banner h2 { font-size: 1.0625rem; letter-spacing: -.01em; }
+  .cc-banner p { font-size: var(--fs-sm); color: var(--muted); line-height: 1.55; }
+  .cc-banner p a, .cc-lead a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+  .cc-actions { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 16px; }
+  .cc-actions .btn { padding-inline: 10px; white-space: normal; min-height: 42px; }
+
+  .cc-dialog { width: min(600px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid var(--line); border-radius: var(--radius-xl); background: var(--surface); color: var(--text); box-shadow: var(--shadow-lg); }
+  .cc-dialog::backdrop { background: #070915b3; backdrop-filter: blur(4px); }
+  .cc-dialog[open] { animation: cc-pop .25s ease; }
+  .cc-form { padding: clamp(20px, 3vw, 32px); margin: 0; }
+  .cc-dhead { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .cc-dhead h2 { font-size: var(--fs-h3); }
+  .cc-x { flex-shrink: 0; }
+  .cc-lead { color: var(--muted); font-size: var(--fs-sm); margin-top: 8px; }
+  .cc-cats { display: grid; gap: 10px; margin: 20px 0; }
+  .cc-cat { display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
+  .cc-cat h3 { font-size: 1rem; }
+  .cc-cat p { font-size: var(--fs-sm); color: var(--muted); margin-top: 2px; }
+  .cc-always { font-size: var(--fs-xs); font-weight: 700; color: var(--success); white-space: nowrap; }
+  .cc-switch { position: relative; flex-shrink: 0; cursor: pointer; }
+  .cc-switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .cc-track { display: block; width: 48px; height: 28px; border-radius: 999px; background: var(--line-strong); transition: background .2s ease; position: relative; }
+  .cc-thumb { position: absolute; top: 3px; inset-inline-start: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #0004; transition: transform .2s ease; }
+  .cc-switch input:checked + .cc-track { background: var(--brand-btn); }
+  .cc-switch input:checked + .cc-track .cc-thumb { transform: translateX(20px); }
+  [dir='rtl'] .cc-switch input:checked + .cc-track .cc-thumb { transform: translateX(-20px); }
+  .cc-switch input:focus-visible + .cc-track { outline: 3px solid var(--focus); outline-offset: 3px; }
+  .cc-dactions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .cc-spacer { flex: 1; }
+  @keyframes cc-in { from { opacity: 0; transform: translateY(16px); } }
+  @keyframes cc-pop { from { opacity: 0; transform: scale(.97); } }
+  @media (max-width: 560px) {
+    .cc-banner { inset-inline: 8px; inset-block-end: 8px; width: auto; }
+    .cc-dactions .btn { flex: 1 1 100%; }
+    .cc-dactions .cc-spacer { display: none; }
+  }
+  @media print { .cc-banner { display: none; } }
+</style>

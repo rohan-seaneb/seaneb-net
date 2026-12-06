@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "cookies": "Politique de cookies",
+    "cookieSettings": "Paramètres des cookies"
+  },
+  "consent": {
+    "label": "Consentement aux cookies",
+    "title": "Votre vie privée, votre choix",
+    "text": "Nous enregistrons uniquement ce dont le site a besoin pour fonctionner, comme votre thème et ce choix. Nous n’utilisons aujourd’hui aucun cookie de mesure d’audience ni de publicité, et si nous en ajoutons un jour, ils ne fonctionneront qu’avec votre autorisation.",
+    "accept": "Tout accepter",
+    "reject": "Tout refuser",
+    "settings": "Paramètres",
+    "save": "Enregistrer mes choix",
+    "policy": "Lire la Politique de cookies",
+    "alwaysOn": "Toujours actif",
+    "close": "Fermer",
+    "dialogTitle": "Paramètres des cookies",
+    "dialogLead": "Choisissez les catégories que nous pouvons utiliser. Vous pouvez modifier ce choix à tout moment grâce au lien « Paramètres des cookies » en bas de chaque page.",
+    "saved": "Vos choix ont été enregistrés.",
+    "cats": [
+      { "key": "necessary", "title": "Strictement nécessaires", "text": "Mémorisent votre thème et vos choix en matière de cookies. Le site ne peut pas fonctionner correctement sans eux ; ils sont donc toujours actifs." },
+      { "key": "analytics", "title": "Mesure d’audience", "text": "Nous aideraient à comprendre quelles pages sont utiles, à l’aide de statistiques anonymes. Non utilisés actuellement." },
+      { "key": "marketing", "title": "Marketing", "text": "Permettraient d’afficher des contenus et des intégrations provenant de réseaux sociaux et de partenaires publicitaires. Non utilisés actuellement." }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Politique de cookies | Seaneb.Net",
+    "metaDescription": "Les cookies et le stockage du navigateur utilisés par Seaneb.Net, leur finalité, leur durée et comment modifier vos choix à tout moment.",
+    "title": "Politique de cookies",
+    "updated": "Dernière mise à jour : 6 décembre 2026",
+    "sections": [
+      { "h": "Qu’est-ce qu’un cookie ?", "p": "Les cookies sont de petits fichiers texte qu’un site web enregistre dans votre navigateur. Des technologies similaires, comme le stockage local, conservent de petites informations sur votre appareil. Dans cette politique, nous les désignons tous sous le terme « cookies »." },
+      { "h": "Ce que nous utilisons", "p": "Ce site web ne dépose aucun cookie. Il conserve deux petites entrées dans le stockage local de votre navigateur, indiquées dans le tableau ci-dessous, afin de mémoriser votre thème et vos choix en matière de cookies. Toutes deux sont strictement nécessaires et ne contiennent aucune donnée personnelle." },
+      { "h": "Ce que nous n’utilisons pas", "p": "Nous n’utilisons aucun cookie de mesure d’audience, de publicité, de suivi ou de réseaux sociaux. Nos polices et nos images sont fournies par notre propre site web : aucun tiers ne reçoit donc de données lors du chargement d’une page." },
+      { "h": "Sites web tiers", "p": "Les liens vers LinkedIn, Facebook, Instagram, YouTube, des cartes ou notre société mère ouvrent d’autres sites web. Ces sites peuvent déposer leurs propres cookies, selon leurs propres politiques, lorsque vous les consultez." },
+      { "h": "Évolutions futures", "p": "Si nous ajoutons des outils de mesure d’audience ou de marketing, ils resteront désactivés tant que vous ne les aurez pas autorisés dans les paramètres des cookies, et nous mettrons d’abord à jour cette politique et le tableau ci-dessous." },
+      { "h": "Modifier vos choix", "p": "Utilisez le lien « Paramètres des cookies » en bas de n’importe quelle page pour consulter ou modifier vos choix. Vous pouvez également effacer ou bloquer le stockage local et les cookies dans les paramètres de votre navigateur ; le site continuera de fonctionner, mais ne se souviendra plus de votre thème." },
+      { "h": "Contact", "p": "Des questions sur cette politique ? Écrivez-nous à hello@seaneb.net. Vous trouverez plus de détails sur la manière dont nous traitons les données personnelles dans notre Politique de confidentialité." }
+    ],
+    "tableTitle": "Stockage utilisé sur ce site web",
+    "table": { "name": "Nom", "type": "Type", "purpose": "Finalité", "duration": "Durée" },
+    "rows": [
+      { "name": "seaneb-theme", "type": "Stockage local · strictement nécessaire", "purpose": "Mémorise si vous avez choisi le thème clair, sombre ou celui du système.", "duration": "Jusqu’à ce que vous l’effaciez" },
+      { "name": "seaneb-consent", "type": "Stockage local · strictement nécessaire", "purpose": "Mémorise vos choix en matière de cookies afin de ne pas vous les redemander sur chaque page.", "duration": "12 mois" }
+    ]
+  }
+}

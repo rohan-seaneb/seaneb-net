@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "cookies": "Cookie Policy",
+    "cookieSettings": "Cookie settings"
+  },
+  "consent": {
+    "label": "Cookie consent",
+    "title": "Your privacy, your choice",
+    "text": "We only store what the site needs to work, such as your theme and this choice. We do not use analytics or advertising cookies today, and if we ever add them they will run only with your permission.",
+    "accept": "Accept all",
+    "reject": "Reject all",
+    "settings": "Settings",
+    "save": "Save choices",
+    "policy": "Read the Cookie Policy",
+    "alwaysOn": "Always on",
+    "close": "Close",
+    "dialogTitle": "Cookie settings",
+    "dialogLead": "Choose which categories we may use. You can change this at any time from the “Cookie settings” link at the bottom of every page.",
+    "saved": "Your choices have been saved.",
+    "cats": [
+      { "key": "necessary", "title": "Strictly necessary", "text": "Remember your theme and your cookie choices. The site cannot work properly without these, so they are always on." },
+      { "key": "analytics", "title": "Analytics", "text": "Would help us understand which pages are useful, using anonymous statistics. Not in use at the moment." },
+      { "key": "marketing", "title": "Marketing", "text": "Would allow content and embeds from social networks and advertising partners. Not in use at the moment." }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Cookie Policy | Seaneb.Net",
+    "metaDescription": "Which cookies and browser storage Seaneb.Net uses, why, for how long, and how you can change your choices at any time.",
+    "title": "Cookie Policy",
+    "updated": "Last updated: 6 December 2026",
+    "sections": [
+      { "h": "What cookies are", "p": "Cookies are small text files that a website stores in your browser. Similar technologies, such as local storage, keep small pieces of information on your device. In this policy we call all of them “cookies”." },
+      { "h": "What we use", "p": "This website does not set any cookies. It keeps two small entries in your browser’s local storage, listed in the table below, to remember your theme and your cookie choices. Both are strictly necessary and contain no personal data." },
+      { "h": "What we do not use", "p": "We do not use analytics, advertising, tracking or social media cookies. Our fonts and images are served from our own website, so no third party receives data when a page loads." },
+      { "h": "Third-party websites", "p": "Links to LinkedIn, Facebook, Instagram, YouTube, maps or our parent company open other websites. Those websites may set their own cookies under their own policies once you visit them." },
+      { "h": "Future changes", "p": "If we add analytics or marketing tools, they will stay switched off until you allow them in the cookie settings, and we will update this policy and the table below first." },
+      { "h": "Changing your choices", "p": "Use the “Cookie settings” link at the bottom of any page to review or change your choices. You can also clear or block local storage and cookies in your browser settings; the site will still work but will forget your theme." },
+      { "h": "Contact", "p": "Questions about this policy? Email hello@seaneb.net. More details on how we handle personal data are in our Privacy Policy." }
+    ],
+    "tableTitle": "Storage used on this website",
+    "table": { "name": "Name", "type": "Type", "purpose": "Purpose", "duration": "Duration" },
+    "rows": [
+      { "name": "seaneb-theme", "type": "Local storage · strictly necessary", "purpose": "Remembers whether you chose light, dark or system theme.", "duration": "Until you clear it" },
+      { "name": "seaneb-consent", "type": "Local storage · strictly necessary", "purpose": "Remembers your cookie choices so we do not ask on every page.", "duration": "12 months" }
+    ]
+  }
+}

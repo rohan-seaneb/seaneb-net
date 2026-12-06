@@ -5,7 +5,8 @@ import fs from 'node:fs';
 const lang = process.argv[2];
 const target = `src/i18n/${lang}.json`;
 const base = JSON.parse(fs.readFileSync(target, 'utf8'));
-const delta = JSON.parse(fs.readFileSync(`scripts/delta/${lang}.json`, 'utf8'));
+const dir = process.argv[3] || 'scripts/delta';
+const delta = JSON.parse(fs.readFileSync(`${dir}/${lang}.json`, 'utf8'));
 function merge(a, b) {
   for (const [k, v] of Object.entries(b)) {
     if (k.endsWith('+')) {

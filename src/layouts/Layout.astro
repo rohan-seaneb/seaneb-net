@@ -4,6 +4,7 @@ import '@fontsource-variable/noto-sans-arabic';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import CookieConsent from '../components/CookieConsent.astro';
 import { t, url, abs, LOCALES, AVAILABLE_LANGS, DEFAULT_LANG, SOCIALS, EMAIL, PARENT_URL, SITE, type Lang } from '../lib/i18n';
 
 interface Props {
@@ -92,6 +93,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [org, website, ...js
       <slot />
     </main>
     <Footer lang={lang} />
+    <CookieConsent lang={lang} />
     <script>
       // Reveal card groups as they scroll into view (styles skip this for reduced motion).
       const groups = document.querySelectorAll<HTMLElement>('.reveal-group, .reveal');

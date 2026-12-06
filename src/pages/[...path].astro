@@ -26,6 +26,7 @@ export function getStaticPaths() {
     { view: 'contact', route: ROUTES.contact },
     { view: 'privacy', route: ROUTES.privacy },
     { view: 'terms', route: ROUTES.terms },
+    { view: 'cookies', route: ROUTES.cookies },
   ];
   return AVAILABLE_LANGS.flatMap((lang) =>
     pages.map((p) => {
@@ -48,3 +49,4 @@ const { lang, view, slug } = Astro.props as { lang: Lang; view: string; slug?: s
 {view === 'contact' && <Contact lang={lang} />}
 {view === 'privacy' && <Legal lang={lang} kind="privacy" />}
 {view === 'terms' && <Legal lang={lang} kind="terms" />}
+{view === 'cookies' && <Legal lang={lang} kind="cookies" />}

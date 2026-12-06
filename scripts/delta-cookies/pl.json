@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "cookies": "Polityka plików cookie",
+    "cookieSettings": "Ustawienia cookie"
+  },
+  "consent": {
+    "label": "Zgoda na pliki cookie",
+    "title": "Państwa prywatność, Państwa wybór",
+    "text": "Przechowujemy wyłącznie to, czego strona potrzebuje do działania, np. wybrany motyw i tę decyzję. Obecnie nie używamy analitycznych ani reklamowych plików cookie, a jeśli kiedykolwiek je dodamy, będą działać wyłącznie za Państwa zgodą.",
+    "accept": "Akceptuj wszystkie",
+    "reject": "Odrzuć wszystkie",
+    "settings": "Ustawienia",
+    "save": "Zapisz wybór",
+    "policy": "Przeczytaj Politykę plików cookie",
+    "alwaysOn": "Zawsze włączone",
+    "close": "Zamknij",
+    "dialogTitle": "Ustawienia cookie",
+    "dialogLead": "Prosimy wybrać, z których kategorii możemy korzystać. Wybór można zmienić w dowolnym momencie za pomocą linku „Ustawienia cookie” na dole każdej strony.",
+    "saved": "Państwa wybór został zapisany.",
+    "cats": [
+      { "key": "necessary", "title": "Niezbędne", "text": "Zapamiętują wybrany motyw i Państwa ustawienia plików cookie. Bez nich strona nie może działać prawidłowo, dlatego są zawsze włączone." },
+      { "key": "analytics", "title": "Analityczne", "text": "Pomagałyby nam zrozumieć, które strony są przydatne, na podstawie anonimowych statystyk. Obecnie nieużywane." },
+      { "key": "marketing", "title": "Marketingowe", "text": "Umożliwiałyby wyświetlanie treści i osadzonych elementów z serwisów społecznościowych oraz od partnerów reklamowych. Obecnie nieużywane." }
+    ]
+  },
+  "cookies": {
+    "metaTitle": "Polityka plików cookie | Seaneb.Net",
+    "metaDescription": "Jakich plików cookie i pamięci przeglądarki używa Seaneb.Net, w jakim celu, jak długo oraz jak w każdej chwili zmienić swój wybór.",
+    "title": "Polityka plików cookie",
+    "updated": "Ostatnia aktualizacja: 6 grudnia 2026 r.",
+    "sections": [
+      { "h": "Czym są pliki cookie", "p": "Pliki cookie to niewielkie pliki tekstowe, które strona internetowa zapisuje w przeglądarce. Podobne technologie, takie jak pamięć lokalna (local storage), przechowują niewielkie porcje informacji na Państwa urządzeniu. W niniejszej polityce wszystkie te technologie nazywamy „plikami cookie”." },
+      { "h": "Z czego korzystamy", "p": "Ta strona nie zapisuje żadnych plików cookie. Przechowuje w pamięci lokalnej przeglądarki dwa niewielkie wpisy, wymienione w poniższej tabeli, aby zapamiętać wybrany motyw i Państwa ustawienia plików cookie. Oba są niezbędne i nie zawierają danych osobowych." },
+      { "h": "Z czego nie korzystamy", "p": "Nie używamy analitycznych, reklamowych, śledzących ani społecznościowych plików cookie. Czcionki i obrazy są udostępniane z naszej własnej strony, dlatego podczas ładowania strony żadne dane nie trafiają do podmiotów trzecich." },
+      { "h": "Strony podmiotów trzecich", "p": "Linki do serwisów LinkedIn, Facebook, Instagram, YouTube, map lub naszej spółki macierzystej otwierają inne strony internetowe. Po ich odwiedzeniu strony te mogą zapisywać własne pliki cookie zgodnie z własnymi zasadami." },
+      { "h": "Przyszłe zmiany", "p": "Jeśli dodamy narzędzia analityczne lub marketingowe, pozostaną one wyłączone, dopóki nie wyrażą Państwo na nie zgody w ustawieniach cookie, a wcześniej zaktualizujemy niniejszą politykę i poniższą tabelę." },
+      { "h": "Zmiana wyboru", "p": "Aby przejrzeć lub zmienić swój wybór, prosimy skorzystać z linku „Ustawienia cookie” na dole dowolnej strony. Pamięć lokalną i pliki cookie można też usunąć lub zablokować w ustawieniach przeglądarki; strona nadal będzie działać, ale nie zapamięta wybranego motywu." },
+      { "h": "Kontakt", "p": "Pytania dotyczące niniejszej polityki prosimy kierować na adres hello@seaneb.net. Więcej informacji o tym, jak przetwarzamy dane osobowe, zawiera nasza Polityka prywatności." }
+    ],
+    "tableTitle": "Pamięć wykorzystywana na tej stronie",
+    "table": { "name": "Nazwa", "type": "Rodzaj", "purpose": "Cel", "duration": "Okres przechowywania" },
+    "rows": [
+      { "name": "seaneb-theme", "type": "Pamięć lokalna · niezbędne", "purpose": "Zapamiętuje, czy wybrali Państwo motyw jasny, ciemny czy systemowy.", "duration": "Do momentu usunięcia" },
+      { "name": "seaneb-consent", "type": "Pamięć lokalna · niezbędne", "purpose": "Zapamiętuje Państwa ustawienia plików cookie, abyśmy nie pytali o nie na każdej stronie.", "duration": "12 miesięcy" }
+    ]
+  }
+}
