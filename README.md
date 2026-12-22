@@ -37,3 +37,11 @@ One-time setup:
 Current status (all done): DNS at GoDaddy points to GitHub Pages, the certificate is issued and **Enforce HTTPS** is on.
 `http://` and the bare `seaneb.net` both redirect with 301 to `https://www.seaneb.net/`. Pages also send
 `upgrade-insecure-requests`, and `/.well-known/security.txt` lists the security contact (renew its `Expires` date yearly).
+
+## Cookies and consent
+
+The site sets no cookies. It keeps two strictly necessary entries in local storage (`seaneb-theme`, `seaneb-consent`), listed on `/cookie-policy/`.
+The cookie banner is therefore off. It switches on by itself on any page that contains an optional script written as
+`<script type="text/plain" data-consent="analytics" src="…"></script>` (or `data-consent="marketing"`); such scripts run only after the visitor allows that category.
+To show the banner on every page anyway, set `FORCE_COOKIE_BANNER = true` in `src/lib/site-config.ts`.
+The footer link "Cookie settings" always opens the settings dialog. When you add a tool, also add it to the table in the Cookie Policy (`cookies.rows` in each `src/i18n/*.json`).

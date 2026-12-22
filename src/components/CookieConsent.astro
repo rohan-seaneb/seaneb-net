@@ -1,16 +1,18 @@
 ---
-// Cookie consent: a small non-blocking banner plus a settings dialog.
+// Cookie consent: a settings dialog (opened from the footer) plus a small banner that only
+// appears when the page has optional scripts or FORCE_COOKIE_BANNER is on (src/lib/site-config.ts).
 // Choices live in localStorage "seaneb-consent" for 12 months. Today the site has no optional
 // cookies; to add one later, include it as <script type="text/plain" data-consent="analytics" src="…">
 // and it will only run after the visitor allows that category.
 import Icon from './Icon.astro';
 import { t, url, ROUTES, type Lang } from '../lib/i18n';
+import { FORCE_COOKIE_BANNER } from '../lib/site-config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const c = t(lang).consent;
 const policy = url(lang, ROUTES.cookies);
 ---
-<section class="cc-banner" data-cc-banner hidden aria-labelledby="cc-title" aria-describedby="cc-text">
+<section class="cc-banner" data-cc-banner data-force={FORCE_COOKIE_BANNER ? 'true' : undefined} hidden aria-labelledby="cc-title" aria-describedby="cc-text">
   <div class="cc-head">
     <span class="cc-ic" aria-hidden="true"><Icon name="shield" size={20} /></span>
     <h2 id="cc-title">{c.title}</h2>
@@ -114,7 +116,9 @@ const policy = url(lang, ROUTES.cookies);
   dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
 
   const existing = read();
-  if (existing) activate(existing); else banner.hidden = false;
+  // The banner only appears when there is something optional to consent to.
+  const needed = banner.dataset.force === 'true' || !!document.querySelector('script[type="text/plain"][data-consent]');
+  if (existing) activate(existing); else if (needed) banner.hidden = false;
   (window as any).seanebConsent = { get: read, open: openSettings };
 </script>
 
