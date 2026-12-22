@@ -1,0 +1,41 @@
+{
+  "consent": {
+    "text": "Wir verwenden unbedingt erforderlichen Speicher, um diese Website zu betreiben. Mit Ihrer Erlaubnis würden wir zusätzlich Google Analytics einsetzen, um zu verstehen, wie die Website genutzt wird, sowie Google-Marketing-Tags, um unsere Kampagnen zu messen. Optionale Dienste werden erst aktiviert, wenn Sie Ihre Auswahl getroffen haben.",
+    "cats": [
+      { "key": "necessary", "title": "Unbedingt erforderlich", "text": "Speichern Ihr Farbschema und Ihre Cookie-Auswahl. Ohne sie kann die Website nicht ordnungsgemäß funktionieren, daher sind sie immer aktiv." },
+      { "key": "analytics", "title": "Analyse", "text": "Google Analytics, geladen über Google Tag Manager, zeigt uns, welche Seiten wie besucht werden, damit wir die Website verbessern können. Standardmäßig deaktiviert – nur mit Ihrer Zustimmung." },
+      { "key": "marketing", "title": "Marketing", "text": "Google-Werbe-Tags messen und personalisieren unsere Kampagnen und können Daten mit den Einstellungen Ihres Google-Kontos verknüpfen. Standardmäßig deaktiviert – nur mit Ihrer Zustimmung." }
+    ]
+  },
+  "cookies": {
+    "updated": "Stand: 22. Dezember 2026",
+    "sections": [
+      { "h": "Was Cookies sind", "p": "Cookies sind kleine Textdateien, die eine Website in Ihrem Browser speichert. Ähnliche Technologien wie der lokale Speicher (Local Storage) legen kleine Informationen auf Ihrem Gerät ab. In dieser Richtlinie bezeichnen wir all diese Technologien als „Cookies“." },
+      { "h": "Was wir verwenden", "p": "Zwei unbedingt erforderliche Einträge im lokalen Speicher Ihres Browsers speichern Ihr Farbschema und Ihre Cookie-Auswahl; sie sind immer aktiv und enthalten keine personenbezogenen Daten. Analyse- und Marketing-Cookies von Google werden nur gesetzt, wenn Sie diese erlauben. Alle sind in der Tabelle unten aufgeführt." },
+      { "h": "Bevor Sie eine Auswahl treffen", "p": "Solange Sie Analyse oder Marketing nicht erlauben, wird Google Tag Manager nicht geladen, keine Anfrage an Google gesendet und kein optionales Cookie gesetzt. Wenn Sie Ihre Einwilligung später widerrufen, löschen wir die Google-Cookies auf dieser Website und teilen den Google-Tags mit, dass die Einwilligung verweigert wurde." },
+      { "h": "Google als Anbieter", "p": "Analyse- und Marketing-Tags werden von Google bereitgestellt (Google Ireland Limited für Besucher in der EU und im Vereinigten Königreich, ansonsten Google LLC). Google kann Daten wie Ihre IP-Adresse, Geräte- und Browserinformationen sowie die von Ihnen besuchten Seiten gemäß seiner eigenen Datenschutzerklärung verarbeiten und in Länder außerhalb Ihres Landes übermitteln." },
+      { "h": "Websites Dritter", "p": "Links zu LinkedIn, Facebook, Instagram, YouTube, Karten oder unserer Muttergesellschaft öffnen andere Websites. Diese Websites können nach ihren eigenen Richtlinien eigene Cookies setzen, sobald Sie sie besuchen." },
+      { "h": "Ihre Auswahl ändern", "p": "Über den Link „Cookie-Einstellungen“ unten auf jeder Seite können Sie Ihre Auswahl jederzeit überprüfen oder ändern. Sie können Cookies und den lokalen Speicher auch in Ihren Browsereinstellungen löschen oder blockieren; die Website funktioniert dann weiterhin, speichert Ihr Farbschema und Ihre Auswahl jedoch nicht mehr." },
+      { "h": "Kontakt", "p": "Fragen zu dieser Richtlinie? Schreiben Sie an hello@seaneb.net. Weitere Informationen zum Umgang mit personenbezogenen Daten finden Sie in unserer Datenschutzerklärung." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Lokaler Speicher · unbedingt erforderlich", "purpose": "Speichert, ob Sie das helle, dunkle oder System-Farbschema gewählt haben.", "duration": "Bis Sie ihn löschen" },
+      { "name": "seaneb-consent", "type": "Lokaler Speicher · unbedingt erforderlich", "purpose": "Speichert Ihre Cookie-Auswahl, damit wir nicht auf jeder Seite erneut fragen.", "duration": "12 Monate" },
+      { "name": "_ga", "type": "Cookie · Analyse (Google Analytics)", "purpose": "Unterscheidet Besucher, damit Besuche gezählt werden können.", "duration": "2 Jahre" },
+      { "name": "_ga_<ID>", "type": "Cookie · Analyse (Google Analytics)", "purpose": "Speichert den Status Ihres aktuellen Besuchs.", "duration": "2 Jahre" },
+      { "name": "_gcl_au", "type": "Cookie · Marketing (Google Ads)", "purpose": "Misst, ob unsere Anzeigen zu Besuchen und Anfragen führen.", "duration": "90 Tage" }
+    ]
+  },
+  "privacy": {
+    "updated": "Stand: 22. Dezember 2026",
+    "sections": [
+      { "h": "Wer wir sind", "p": "Diese Website wird von der Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, Indien, für ihren Bereich für individuelle Softwareentwicklung Seaneb.Net betrieben." },
+      { "h": "Welche Daten wir erheben", "p": "Diese Website verwendet keine Formulare oder Benutzerkonten. Wenn Sie uns eine E-Mail senden, erhalten wir Ihre E-Mail-Adresse und alle Informationen, die Sie uns in Ihrer Nachricht mitteilen. Wenn Sie Analyse- oder Marketing-Cookies erlauben, erhebt Google Nutzungsdaten wie unten beschrieben." },
+      { "h": "Analyse und Marketing", "p": "Mit Ihrer Einwilligung verwenden wir Google Tag Manager, Google Analytics und Google-Werbe-Tags, um zu verstehen, wie die Website genutzt wird, und um unsere Kampagnen zu messen. Sie werden erst aktiviert, wenn Sie sie erlauben, und Sie können Ihre Einwilligung jederzeit über „Cookie-Einstellungen“ widerrufen. Einzelheiten finden Sie in unserer Cookie-Richtlinie." },
+      { "h": "Wie wir Ihre Daten verwenden", "p": "Wir verwenden die von Ihnen übermittelten Informationen ausschließlich, um Ihnen zu antworten und die angefragten Leistungen zu besprechen oder zu erbringen. Analysedaten verwenden wir nur in zusammengefasster Form, um die Website zu verbessern. Wir verkaufen Ihre personenbezogenen Daten nicht." },
+      { "h": "Hosting und Anbieter", "p": "Die Website ist eine statische Website, die auf GitHub Pages gehostet wird. Der Hosting-Anbieter kann zur Gewährleistung von Sicherheit und Zuverlässigkeit technische Daten wie IP-Adressen in Serverprotokollen verarbeiten. Google verarbeitet Analyse- und Marketingdaten gemäß seiner eigenen Datenschutzerklärung; dabei können Daten in Länder außerhalb Ihres Landes übermittelt werden." },
+      { "h": "Ihre Rechte", "p": "Sie können im Rahmen der geltenden Gesetze, etwa des indischen Digital Personal Data Protection Act und der EU-DSGVO, Auskunft über die bei uns gespeicherten personenbezogenen Daten sowie deren Berichtigung oder Löschung verlangen. Schreiben Sie dazu an hello@seaneb.net." },
+      { "h": "Änderungen", "p": "Wir können diese Datenschutzerklärung aktualisieren. Das Datum oben zeigt, wann sie zuletzt geändert wurde." }
+    ]
+  }
+}

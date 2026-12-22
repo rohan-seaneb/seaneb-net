@@ -38,10 +38,19 @@ Current status (all done): DNS at GoDaddy points to GitHub Pages, the certificat
 `http://` and the bare `seaneb.net` both redirect with 301 to `https://www.seaneb.net/`. Pages also send
 `upgrade-insecure-requests`, and `/.well-known/security.txt` lists the security contact (renew its `Expires` date yearly).
 
-## Cookies and consent
+## Analytics, cookies and consent
 
-The site sets no cookies. It keeps two strictly necessary entries in local storage (`seaneb-theme`, `seaneb-consent`), listed on `/cookie-policy/`.
-The cookie banner is therefore off. It switches on by itself on any page that contains an optional script written as
-`<script type="text/plain" data-consent="analytics" src="…"></script>` (or `data-consent="marketing"`); such scripts run only after the visitor allows that category.
-To show the banner on every page anyway, set `FORCE_COOKIE_BANNER = true` in `src/lib/site-config.ts`.
-The footer link "Cookie settings" always opens the settings dialog. When you add a tool, also add it to the table in the Cookie Policy (`cookies.rows` in each `src/i18n/*.json`).
+- **Google Tag Manager** container `GTM-T8QCWLQF` is set in `src/lib/site-config.ts` (`GTM_ID`; set it to `''` to remove GTM and the banner).
+- **Google Consent Mode v2** (`src/components/ConsentHead.astro`, first thing in `<head>`): every Google storage type defaults to `denied`;
+  a returning visitor's saved choice is applied before GTM starts.
+- **`CONSENT_MODE = 'basic'`** (default): GTM is not loaded at all until the visitor allows Analytics or Marketing. `'advanced'` loads GTM on every
+  page with everything denied (cookieless pings for modelling) — only switch if you accept that trade-off for EU visitors.
+- No `<noscript>` GTM iframe on purpose: it would load Google without consent.
+- Banner choices map to Google consent types: Analytics → `analytics_storage`; Marketing → `ad_storage`, `ad_user_data`, `ad_personalization`,
+  `personalization_storage`. Withdrawing consent deletes `_ga*` / `_gcl*` cookies on this site.
+- Each choice pushes `{event: 'seaneb_consent_update', consent_analytics, consent_marketing}` to the dataLayer, and every page pushes `site_language`.
+- **In GTM**: use the built-in *Consent Overview* (Admin → Container settings → enable consent overview). Set the GA4 tag to require `analytics_storage`
+  and ads tags to require `ad_storage`; fire on *Initialization – All Pages* (Consent Mode updates are already applied before `gtm.js`).
+- Other optional scripts can be added as `<script type="text/plain" data-consent="analytics|marketing" src="…"></script>`; they run only after consent.
+- When you add tags in GTM that set new cookies, add them to the Cookie Policy table (`cookies.rows` in every `src/i18n/*.json`).
+- The footer link "Cookie settings" reopens the dialog; choices are kept for 12 months.

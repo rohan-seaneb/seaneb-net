@@ -6,13 +6,13 @@
 // and it will only run after the visitor allows that category.
 import Icon from './Icon.astro';
 import { t, url, ROUTES, type Lang } from '../lib/i18n';
-import { FORCE_COOKIE_BANNER } from '../lib/site-config';
+import { FORCE_COOKIE_BANNER, GTM_ID } from '../lib/site-config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const c = t(lang).consent;
 const policy = url(lang, ROUTES.cookies);
 ---
-<section class="cc-banner" data-cc-banner data-force={FORCE_COOKIE_BANNER ? 'true' : undefined} hidden aria-labelledby="cc-title" aria-describedby="cc-text">
+<section class="cc-banner" data-cc-banner data-force={FORCE_COOKIE_BANNER || GTM_ID ? 'true' : undefined} hidden aria-labelledby="cc-title" aria-describedby="cc-text">
   <div class="cc-head">
     <span class="cc-ic" aria-hidden="true"><Icon name="shield" size={20} /></span>
     <h2 id="cc-title">{c.title}</h2>
@@ -92,6 +92,7 @@ const policy = url(lang, ROUTES.cookies);
     try { localStorage.setItem(KEY, JSON.stringify(c)); } catch {}
     banner.hidden = true;
     activate(c);
+    (window as any).seanebGtm?.update(c);
     document.dispatchEvent(new CustomEvent('seaneb:consent', { detail: c }));
     status.textContent = savedMsg;
     if (dialog.open) dialog.close();

@@ -1127,7 +1127,7 @@
     "metaTitle": "Privacy Policy | Seaneb.Net",
     "metaDescription": "How Seaneb.Net and Seaneb Technologies Pvt Ltd handle personal data on this website.",
     "title": "Privacy Policy",
-    "updated": "Last updated: 5 December 2026",
+    "updated": "Last updated: 22 December 2026",
     "sections": [
       {
         "h": "Who we are",
@@ -1135,15 +1135,19 @@
       },
       {
         "h": "Data we collect",
-        "p": "This website does not use forms, accounts, advertising or analytics cookies. If you email us, we receive your email address and whatever information you choose to include in your message."
+        "p": "This website has no forms or accounts. If you email us, we receive your email address and whatever information you choose to include in your message. If you allow analytics or marketing cookies, Google collects usage data as described below."
+      },
+      {
+        "h": "Analytics and marketing",
+        "p": "With your consent we use Google Tag Manager, Google Analytics and Google advertising tags to understand how the site is used and to measure our campaigns. They do not run until you allow them, and you can withdraw consent at any time through “Cookie settings”. Details are in our Cookie Policy."
       },
       {
         "h": "How we use your data",
-        "p": "We use the information you send only to reply to you and to discuss or deliver the services you ask about. We do not sell your personal data."
+        "p": "We use the information you send only to reply to you and to discuss or deliver the services you ask about. We use analytics only in aggregate to improve the website. We do not sell your personal data."
       },
       {
-        "h": "Hosting",
-        "p": "The website is a static site hosted on GitHub Pages. The hosting provider may process technical data such as IP addresses in server logs for security and reliability."
+        "h": "Hosting and providers",
+        "p": "The website is a static site hosted on GitHub Pages. The hosting provider may process technical data such as IP addresses in server logs for security and reliability. Google processes analytics and marketing data under its own privacy policy, and data may be transferred outside your country."
       },
       {
         "h": "Your rights",
@@ -1382,7 +1386,7 @@
   "consent": {
     "label": "Cookie consent",
     "title": "Your privacy, your choice",
-    "text": "We only store what the site needs to work, such as your theme and this choice. We do not use analytics or advertising cookies today, and if we ever add them they will run only with your permission.",
+    "text": "We use strictly necessary storage to run this site. With your permission we would also use Google Analytics to understand how the site is used, and Google marketing tags to measure our campaigns. Nothing optional runs until you choose.",
     "accept": "Accept all",
     "reject": "Reject all",
     "settings": "Settings",
@@ -1402,12 +1406,12 @@
       {
         "key": "analytics",
         "title": "Analytics",
-        "text": "Would help us understand which pages are useful, using anonymous statistics. Not in use at the moment."
+        "text": "Google Analytics, loaded through Google Tag Manager, shows us which pages are visited and how, so we can improve the site. Off unless you allow it."
       },
       {
         "key": "marketing",
         "title": "Marketing",
-        "text": "Would allow content and embeds from social networks and advertising partners. Not in use at the moment."
+        "text": "Google advertising tags measure and personalise our campaigns, and may combine data with your Google account settings. Off unless you allow it."
       }
     ]
   },
@@ -1415,7 +1419,7 @@
     "metaTitle": "Cookie Policy | Seaneb.Net",
     "metaDescription": "Which cookies and browser storage Seaneb.Net uses, why, for how long, and how you can change your choices at any time.",
     "title": "Cookie Policy",
-    "updated": "Last updated: 6 December 2026",
+    "updated": "Last updated: 22 December 2026",
     "sections": [
       {
         "h": "What cookies are",
@@ -1423,23 +1427,23 @@
       },
       {
         "h": "What we use",
-        "p": "This website does not set any cookies. It keeps two small entries in your browser’s local storage, listed in the table below, to remember your theme and your cookie choices. Both are strictly necessary and contain no personal data."
+        "p": "Two strictly necessary entries in your browser’s local storage remember your theme and your cookie choices; they are always on and contain no personal data. Analytics and marketing cookies from Google are set only if you allow them. All of them are listed in the table below."
       },
       {
-        "h": "What we do not use",
-        "p": "We do not use analytics, advertising, tracking or social media cookies. Our fonts and images are served from our own website, so no third party receives data when a page loads."
+        "h": "Before you choose",
+        "p": "Until you allow Analytics or Marketing, Google Tag Manager is not loaded, no request is sent to Google and no optional cookies are set. If you later withdraw your consent, we delete the Google cookies on this site and tell Google’s tags that consent is denied."
+      },
+      {
+        "h": "Google as a provider",
+        "p": "Analytics and marketing tags are provided by Google (Google Ireland Limited for visitors in the EU and UK, otherwise Google LLC). Google may process data such as your IP address, device and browser information and the pages you visit, under its own privacy policy, and may transfer it outside your country."
       },
       {
         "h": "Third-party websites",
         "p": "Links to LinkedIn, Facebook, Instagram, YouTube, maps or our parent company open other websites. Those websites may set their own cookies under their own policies once you visit them."
       },
       {
-        "h": "Future changes",
-        "p": "If we add analytics or marketing tools, they will stay switched off until you allow them in the cookie settings, and we will update this policy and the table below first."
-      },
-      {
         "h": "Changing your choices",
-        "p": "Use the “Cookie settings” link at the bottom of any page to review or change your choices. You can also clear or block local storage and cookies in your browser settings; the site will still work but will forget your theme."
+        "p": "Use the “Cookie settings” link at the bottom of any page to review or change your choices at any time. You can also clear or block cookies and local storage in your browser settings; the site will still work but will forget your theme and your choices."
       },
       {
         "h": "Contact",
@@ -1465,6 +1469,24 @@
         "type": "Local storage · strictly necessary",
         "purpose": "Remembers your cookie choices so we do not ask on every page.",
         "duration": "12 months"
+      },
+      {
+        "name": "_ga",
+        "type": "Cookie · analytics (Google Analytics)",
+        "purpose": "Distinguishes visitors so that visits can be counted.",
+        "duration": "2 years"
+      },
+      {
+        "name": "_ga_<ID>",
+        "type": "Cookie · analytics (Google Analytics)",
+        "purpose": "Keeps the state of your current visit.",
+        "duration": "2 years"
+      },
+      {
+        "name": "_gcl_au",
+        "type": "Cookie · marketing (Google Ads)",
+        "purpose": "Measures whether our ads lead to visits and enquiries.",
+        "duration": "90 days"
       }
     ]
   }

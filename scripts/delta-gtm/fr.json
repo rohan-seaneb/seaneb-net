@@ -1,0 +1,120 @@
+{
+  "consent": {
+    "text": "Nous utilisons un stockage strictement nécessaire au fonctionnement de ce site. Avec votre autorisation, nous utiliserions également Google Analytics pour comprendre comment le site est utilisé, ainsi que des balises marketing de Google pour mesurer nos campagnes. Aucun élément facultatif ne fonctionne tant que vous n’avez pas fait votre choix.",
+    "cats": [
+      {
+        "key": "necessary",
+        "title": "Strictement nécessaires",
+        "text": "Mémorisent votre thème et vos choix en matière de cookies. Le site ne peut pas fonctionner correctement sans eux ; ils sont donc toujours actifs."
+      },
+      {
+        "key": "analytics",
+        "title": "Mesure d’audience",
+        "text": "Google Analytics, chargé via Google Tag Manager, nous indique quelles pages sont consultées et de quelle manière, afin que nous puissions améliorer le site. Désactivé sauf si vous l’autorisez."
+      },
+      {
+        "key": "marketing",
+        "title": "Marketing",
+        "text": "Les balises publicitaires de Google mesurent et personnalisent nos campagnes, et peuvent combiner des données avec les paramètres de votre compte Google. Désactivées sauf si vous les autorisez."
+      }
+    ]
+  },
+  "cookies": {
+    "updated": "Dernière mise à jour : 22 décembre 2026",
+    "sections": [
+      {
+        "h": "Qu’est-ce qu’un cookie ?",
+        "p": "Les cookies sont de petits fichiers texte qu’un site web enregistre dans votre navigateur. Des technologies similaires, comme le stockage local, conservent de petites informations sur votre appareil. Dans cette politique, nous les désignons tous sous le terme « cookies »."
+      },
+      {
+        "h": "Ce que nous utilisons",
+        "p": "Deux entrées strictement nécessaires dans le stockage local de votre navigateur mémorisent votre thème et vos choix en matière de cookies ; elles sont toujours actives et ne contiennent aucune donnée personnelle. Les cookies de mesure d’audience et de marketing de Google ne sont déposés que si vous les autorisez. Ils sont tous indiqués dans le tableau ci-dessous."
+      },
+      {
+        "h": "Avant votre choix",
+        "p": "Tant que vous n’avez pas autorisé la mesure d’audience ou le marketing, Google Tag Manager n’est pas chargé, aucune requête n’est envoyée à Google et aucun cookie facultatif n’est déposé. Si vous retirez ultérieurement votre consentement, nous supprimons les cookies Google de ce site et indiquons aux balises de Google que le consentement est refusé."
+      },
+      {
+        "h": "Google en tant que fournisseur",
+        "p": "Les balises de mesure d’audience et de marketing sont fournies par Google (Google Ireland Limited pour les visiteurs de l’UE et du Royaume-Uni, Google LLC dans les autres cas). Google peut traiter des données telles que votre adresse IP, des informations sur votre appareil et votre navigateur, ainsi que les pages que vous consultez, conformément à sa propre politique de confidentialité, et peut les transférer hors de votre pays."
+      },
+      {
+        "h": "Sites web tiers",
+        "p": "Les liens vers LinkedIn, Facebook, Instagram, YouTube, des cartes ou notre société mère ouvrent d’autres sites web. Ces sites peuvent déposer leurs propres cookies, selon leurs propres politiques, lorsque vous les consultez."
+      },
+      {
+        "h": "Modifier vos choix",
+        "p": "Utilisez le lien « Paramètres des cookies » en bas de n’importe quelle page pour consulter ou modifier vos choix à tout moment. Vous pouvez également effacer ou bloquer les cookies et le stockage local dans les paramètres de votre navigateur ; le site continuera de fonctionner, mais ne se souviendra plus de votre thème ni de vos choix."
+      },
+      {
+        "h": "Contact",
+        "p": "Des questions sur cette politique ? Écrivez-nous à hello@seaneb.net. Vous trouverez plus de détails sur la manière dont nous traitons les données personnelles dans notre Politique de confidentialité."
+      }
+    ],
+    "rows": [
+      {
+        "name": "seaneb-theme",
+        "type": "Stockage local · strictement nécessaire",
+        "purpose": "Mémorise si vous avez choisi le thème clair, sombre ou celui du système.",
+        "duration": "Jusqu’à ce que vous l’effaciez"
+      },
+      {
+        "name": "seaneb-consent",
+        "type": "Stockage local · strictement nécessaire",
+        "purpose": "Mémorise vos choix en matière de cookies afin de ne pas vous les redemander sur chaque page.",
+        "duration": "12 mois"
+      },
+      {
+        "name": "_ga",
+        "type": "Cookie · mesure d’audience (Google Analytics)",
+        "purpose": "Distingue les visiteurs afin de pouvoir comptabiliser les visites.",
+        "duration": "2 ans"
+      },
+      {
+        "name": "_ga_<ID>",
+        "type": "Cookie · mesure d’audience (Google Analytics)",
+        "purpose": "Conserve l’état de votre visite en cours.",
+        "duration": "2 ans"
+      },
+      {
+        "name": "_gcl_au",
+        "type": "Cookie · marketing (Google Ads)",
+        "purpose": "Mesure si nos annonces génèrent des visites et des demandes.",
+        "duration": "90 jours"
+      }
+    ]
+  },
+  "privacy": {
+    "updated": "Dernière mise à jour : 22 décembre 2026",
+    "sections": [
+      {
+        "h": "Qui sommes-nous",
+        "p": "Ce site web est exploité par Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, Inde, pour sa division de développement de logiciels sur mesure Seaneb.Net."
+      },
+      {
+        "h": "Données collectées",
+        "p": "Ce site web n’utilise ni formulaires ni comptes. Si vous nous écrivez, nous recevons votre adresse e-mail ainsi que les informations que vous choisissez d’inclure dans votre message. Si vous autorisez les cookies de mesure d’audience ou de marketing, Google collecte des données d’utilisation comme décrit ci-dessous."
+      },
+      {
+        "h": "Mesure d’audience et marketing",
+        "p": "Avec votre consentement, nous utilisons Google Tag Manager, Google Analytics et les balises publicitaires de Google pour comprendre comment le site est utilisé et pour mesurer nos campagnes. Ces outils ne fonctionnent pas tant que vous ne les avez pas autorisés, et vous pouvez retirer votre consentement à tout moment via « Paramètres des cookies ». Vous trouverez plus de détails dans notre Politique de cookies."
+      },
+      {
+        "h": "Utilisation de vos données",
+        "p": "Nous utilisons les informations que vous nous transmettez uniquement pour vous répondre et pour échanger sur les services qui vous intéressent ou les fournir. Nous utilisons la mesure d’audience uniquement de manière agrégée, afin d’améliorer le site web. Nous ne vendons pas vos données personnelles."
+      },
+      {
+        "h": "Hébergement et prestataires",
+        "p": "Ce site web est un site statique hébergé sur GitHub Pages. L’hébergeur peut traiter des données techniques, telles que les adresses IP figurant dans les journaux serveur, à des fins de sécurité et de fiabilité. Google traite les données de mesure d’audience et de marketing conformément à sa propre politique de confidentialité, et ces données peuvent être transférées hors de votre pays."
+      },
+      {
+        "h": "Vos droits",
+        "p": "Vous pouvez nous demander d’accéder aux données personnelles que nous détenons à votre sujet, de les rectifier ou de les supprimer, conformément aux lois applicables telles que le Digital Personal Data Protection Act indien et le RGPD de l’Union européenne. Écrivez-nous à hello@seaneb.net."
+      },
+      {
+        "h": "Modifications",
+        "p": "Nous pouvons mettre à jour cette politique. La date indiquée en haut de page correspond à sa dernière modification."
+      }
+    ]
+  }
+}

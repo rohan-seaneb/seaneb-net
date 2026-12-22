@@ -1127,7 +1127,7 @@
     "metaTitle": "Polityka prywatności | Seaneb.Net",
     "metaDescription": "Jak Seaneb.Net i Seaneb Technologies Pvt Ltd przetwarzają dane osobowe w tym serwisie.",
     "title": "Polityka prywatności",
-    "updated": "Ostatnia aktualizacja: 5 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 22 grudnia 2026 r.",
     "sections": [
       {
         "h": "Kim jesteśmy",
@@ -1135,15 +1135,19 @@
       },
       {
         "h": "Jakie dane zbieramy",
-        "p": "Ta strona nie korzysta z formularzy, kont użytkowników, reklam ani analitycznych plików cookie. Jeśli napiszą Państwo do nas e-mail, otrzymamy Państwa adres e-mail oraz informacje, które zdecydują się Państwo zawrzeć w wiadomości."
+        "p": "Ta strona nie korzysta z formularzy ani kont użytkowników. Jeśli napiszą Państwo do nas e-mail, otrzymamy Państwa adres e-mail oraz informacje, które zdecydują się Państwo zawrzeć w wiadomości. Jeśli wyrażą Państwo zgodę na analityczne lub marketingowe pliki cookie, Google zbiera dane o korzystaniu ze strony w sposób opisany poniżej."
+      },
+      {
+        "h": "Analityka i marketing",
+        "p": "Za Państwa zgodą korzystamy z Google Tag Manager, Google Analytics oraz tagów reklamowych Google, aby zrozumieć, w jaki sposób strona jest używana, i mierzyć skuteczność naszych kampanii. Narzędzia te nie działają, dopóki nie wyrażą Państwo na nie zgody, a zgodę można w dowolnym momencie wycofać za pomocą linku „Ustawienia cookie”. Szczegóły zawiera nasza Polityka plików cookie."
       },
       {
         "h": "Jak wykorzystujemy dane",
-        "p": "Przesłane informacje wykorzystujemy wyłącznie po to, aby odpowiedzieć na wiadomość oraz omówić lub zrealizować usługi, o które Państwo pytają. Nie sprzedajemy danych osobowych."
+        "p": "Przesłane informacje wykorzystujemy wyłącznie po to, aby odpowiedzieć na wiadomość oraz omówić lub zrealizować usługi, o które Państwo pytają. Dane analityczne wykorzystujemy wyłącznie w formie zbiorczej, aby ulepszać stronę. Nie sprzedajemy danych osobowych."
       },
       {
-        "h": "Hosting",
-        "p": "Strona jest witryną statyczną hostowaną w GitHub Pages. Dostawca hostingu może przetwarzać dane techniczne, takie jak adresy IP w logach serwera, w celu zapewnienia bezpieczeństwa i niezawodności."
+        "h": "Hosting i dostawcy",
+        "p": "Strona jest witryną statyczną hostowaną w GitHub Pages. Dostawca hostingu może przetwarzać dane techniczne, takie jak adresy IP w logach serwera, w celu zapewnienia bezpieczeństwa i niezawodności. Google przetwarza dane analityczne i marketingowe zgodnie z własną polityką prywatności, a dane mogą być przekazywane poza Państwa kraj."
       },
       {
         "h": "Państwa prawa",
@@ -1382,7 +1386,7 @@
   "consent": {
     "label": "Zgoda na pliki cookie",
     "title": "Państwa prywatność, Państwa wybór",
-    "text": "Przechowujemy wyłącznie to, czego strona potrzebuje do działania, np. wybrany motyw i tę decyzję. Obecnie nie używamy analitycznych ani reklamowych plików cookie, a jeśli kiedykolwiek je dodamy, będą działać wyłącznie za Państwa zgodą.",
+    "text": "Do działania tej strony wykorzystujemy wyłącznie niezbędną pamięć przeglądarki. Za Państwa zgodą chcielibyśmy również korzystać z Google Analytics, aby zrozumieć, w jaki sposób strona jest używana, oraz z tagów marketingowych Google, aby mierzyć skuteczność naszych kampanii. Żadne opcjonalne narzędzia nie zostaną uruchomione, dopóki nie dokonają Państwo wyboru.",
     "accept": "Akceptuj wszystkie",
     "reject": "Odrzuć wszystkie",
     "settings": "Ustawienia",
@@ -1402,12 +1406,12 @@
       {
         "key": "analytics",
         "title": "Analityczne",
-        "text": "Pomagałyby nam zrozumieć, które strony są przydatne, na podstawie anonimowych statystyk. Obecnie nieużywane."
+        "text": "Google Analytics, ładowane za pośrednictwem Google Tag Manager, pokazuje nam, które strony są odwiedzane i w jaki sposób, abyśmy mogli ulepszać serwis. Wyłączone, dopóki nie wyrażą Państwo zgody."
       },
       {
         "key": "marketing",
         "title": "Marketingowe",
-        "text": "Umożliwiałyby wyświetlanie treści i osadzonych elementów z serwisów społecznościowych oraz od partnerów reklamowych. Obecnie nieużywane."
+        "text": "Tagi reklamowe Google mierzą skuteczność naszych kampanii i je personalizują, a także mogą łączyć dane z ustawieniami Państwa konta Google. Wyłączone, dopóki nie wyrażą Państwo zgody."
       }
     ]
   },
@@ -1415,7 +1419,7 @@
     "metaTitle": "Polityka plików cookie | Seaneb.Net",
     "metaDescription": "Jakich plików cookie i pamięci przeglądarki używa Seaneb.Net, w jakim celu, jak długo oraz jak w każdej chwili zmienić swój wybór.",
     "title": "Polityka plików cookie",
-    "updated": "Ostatnia aktualizacja: 6 grudnia 2026 r.",
+    "updated": "Ostatnia aktualizacja: 22 grudnia 2026 r.",
     "sections": [
       {
         "h": "Czym są pliki cookie",
@@ -1423,23 +1427,23 @@
       },
       {
         "h": "Z czego korzystamy",
-        "p": "Ta strona nie zapisuje żadnych plików cookie. Przechowuje w pamięci lokalnej przeglądarki dwa niewielkie wpisy, wymienione w poniższej tabeli, aby zapamiętać wybrany motyw i Państwa ustawienia plików cookie. Oba są niezbędne i nie zawierają danych osobowych."
+        "p": "Dwa niezbędne wpisy w pamięci lokalnej przeglądarki zapamiętują wybrany motyw i Państwa ustawienia plików cookie; są zawsze włączone i nie zawierają danych osobowych. Analityczne i marketingowe pliki cookie Google są zapisywane wyłącznie za Państwa zgodą. Wszystkie zostały wymienione w poniższej tabeli."
       },
       {
-        "h": "Z czego nie korzystamy",
-        "p": "Nie używamy analitycznych, reklamowych, śledzących ani społecznościowych plików cookie. Czcionki i obrazy są udostępniane z naszej własnej strony, dlatego podczas ładowania strony żadne dane nie trafiają do podmiotów trzecich."
+        "h": "Zanim dokonają Państwo wyboru",
+        "p": "Dopóki nie wyrażą Państwo zgody na kategorię Analityczne lub Marketingowe, Google Tag Manager nie jest ładowany, żadne żądanie nie jest wysyłane do Google i nie są zapisywane żadne opcjonalne pliki cookie. Jeśli później wycofają Państwo zgodę, usuniemy pliki cookie Google z tej strony i przekażemy tagom Google informację o odmowie zgody."
+      },
+      {
+        "h": "Google jako dostawca",
+        "p": "Tagi analityczne i marketingowe dostarcza Google (Google Ireland Limited w przypadku odwiedzających z UE i Wielkiej Brytanii, w pozostałych przypadkach Google LLC). Google może przetwarzać dane, takie jak adres IP, informacje o urządzeniu i przeglądarce oraz odwiedzane strony, zgodnie z własną polityką prywatności, a także może przekazywać je poza Państwa kraj."
       },
       {
         "h": "Strony podmiotów trzecich",
         "p": "Linki do serwisów LinkedIn, Facebook, Instagram, YouTube, map lub naszej spółki macierzystej otwierają inne strony internetowe. Po ich odwiedzeniu strony te mogą zapisywać własne pliki cookie zgodnie z własnymi zasadami."
       },
       {
-        "h": "Przyszłe zmiany",
-        "p": "Jeśli dodamy narzędzia analityczne lub marketingowe, pozostaną one wyłączone, dopóki nie wyrażą Państwo na nie zgody w ustawieniach cookie, a wcześniej zaktualizujemy niniejszą politykę i poniższą tabelę."
-      },
-      {
         "h": "Zmiana wyboru",
-        "p": "Aby przejrzeć lub zmienić swój wybór, prosimy skorzystać z linku „Ustawienia cookie” na dole dowolnej strony. Pamięć lokalną i pliki cookie można też usunąć lub zablokować w ustawieniach przeglądarki; strona nadal będzie działać, ale nie zapamięta wybranego motywu."
+        "p": "Aby w dowolnym momencie przejrzeć lub zmienić swój wybór, prosimy skorzystać z linku „Ustawienia cookie” na dole dowolnej strony. Pliki cookie i pamięć lokalną można też usunąć lub zablokować w ustawieniach przeglądarki; strona nadal będzie działać, ale nie zapamięta wybranego motywu ani Państwa wyboru."
       },
       {
         "h": "Kontakt",
@@ -1465,6 +1469,24 @@
         "type": "Pamięć lokalna · niezbędne",
         "purpose": "Zapamiętuje Państwa ustawienia plików cookie, abyśmy nie pytali o nie na każdej stronie.",
         "duration": "12 miesięcy"
+      },
+      {
+        "name": "_ga",
+        "type": "Plik cookie · analityczne (Google Analytics)",
+        "purpose": "Rozróżnia odwiedzających, aby umożliwić zliczanie wizyt.",
+        "duration": "2 lata"
+      },
+      {
+        "name": "_ga_<ID>",
+        "type": "Plik cookie · analityczne (Google Analytics)",
+        "purpose": "Przechowuje stan bieżącej wizyty.",
+        "duration": "2 lata"
+      },
+      {
+        "name": "_gcl_au",
+        "type": "Plik cookie · marketingowe (Google Ads)",
+        "purpose": "Mierzy, czy nasze reklamy prowadzą do odwiedzin i zapytań.",
+        "duration": "90 dni"
       }
     ]
   }

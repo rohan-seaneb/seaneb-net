@@ -1,0 +1,41 @@
+{
+  "consent": {
+    "text": "We use strictly necessary storage to run this site. With your permission we would also use Google Analytics to understand how the site is used, and Google marketing tags to measure our campaigns. Nothing optional runs until you choose.",
+    "cats": [
+      { "key": "necessary", "title": "Strictly necessary", "text": "Remember your theme and your cookie choices. The site cannot work properly without these, so they are always on." },
+      { "key": "analytics", "title": "Analytics", "text": "Google Analytics, loaded through Google Tag Manager, shows us which pages are visited and how, so we can improve the site. Off unless you allow it." },
+      { "key": "marketing", "title": "Marketing", "text": "Google advertising tags measure and personalise our campaigns, and may combine data with your Google account settings. Off unless you allow it." }
+    ]
+  },
+  "cookies": {
+    "updated": "Last updated: 22 December 2026",
+    "sections": [
+      { "h": "What cookies are", "p": "Cookies are small text files that a website stores in your browser. Similar technologies, such as local storage, keep small pieces of information on your device. In this policy we call all of them “cookies”." },
+      { "h": "What we use", "p": "Two strictly necessary entries in your browser’s local storage remember your theme and your cookie choices; they are always on and contain no personal data. Analytics and marketing cookies from Google are set only if you allow them. All of them are listed in the table below." },
+      { "h": "Before you choose", "p": "Until you allow Analytics or Marketing, Google Tag Manager is not loaded, no request is sent to Google and no optional cookies are set. If you later withdraw your consent, we delete the Google cookies on this site and tell Google’s tags that consent is denied." },
+      { "h": "Google as a provider", "p": "Analytics and marketing tags are provided by Google (Google Ireland Limited for visitors in the EU and UK, otherwise Google LLC). Google may process data such as your IP address, device and browser information and the pages you visit, under its own privacy policy, and may transfer it outside your country." },
+      { "h": "Third-party websites", "p": "Links to LinkedIn, Facebook, Instagram, YouTube, maps or our parent company open other websites. Those websites may set their own cookies under their own policies once you visit them." },
+      { "h": "Changing your choices", "p": "Use the “Cookie settings” link at the bottom of any page to review or change your choices at any time. You can also clear or block cookies and local storage in your browser settings; the site will still work but will forget your theme and your choices." },
+      { "h": "Contact", "p": "Questions about this policy? Email hello@seaneb.net. More details on how we handle personal data are in our Privacy Policy." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Local storage · strictly necessary", "purpose": "Remembers whether you chose light, dark or system theme.", "duration": "Until you clear it" },
+      { "name": "seaneb-consent", "type": "Local storage · strictly necessary", "purpose": "Remembers your cookie choices so we do not ask on every page.", "duration": "12 months" },
+      { "name": "_ga", "type": "Cookie · analytics (Google Analytics)", "purpose": "Distinguishes visitors so that visits can be counted.", "duration": "2 years" },
+      { "name": "_ga_<ID>", "type": "Cookie · analytics (Google Analytics)", "purpose": "Keeps the state of your current visit.", "duration": "2 years" },
+      { "name": "_gcl_au", "type": "Cookie · marketing (Google Ads)", "purpose": "Measures whether our ads lead to visits and enquiries.", "duration": "90 days" }
+    ]
+  },
+  "privacy": {
+    "updated": "Last updated: 22 December 2026",
+    "sections": [
+      { "h": "Who we are", "p": "This website is operated by Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, for its custom software development division Seaneb.Net." },
+      { "h": "Data we collect", "p": "This website has no forms or accounts. If you email us, we receive your email address and whatever information you choose to include in your message. If you allow analytics or marketing cookies, Google collects usage data as described below." },
+      { "h": "Analytics and marketing", "p": "With your consent we use Google Tag Manager, Google Analytics and Google advertising tags to understand how the site is used and to measure our campaigns. They do not run until you allow them, and you can withdraw consent at any time through “Cookie settings”. Details are in our Cookie Policy." },
+      { "h": "How we use your data", "p": "We use the information you send only to reply to you and to discuss or deliver the services you ask about. We use analytics only in aggregate to improve the website. We do not sell your personal data." },
+      { "h": "Hosting and providers", "p": "The website is a static site hosted on GitHub Pages. The hosting provider may process technical data such as IP addresses in server logs for security and reliability. Google processes analytics and marketing data under its own privacy policy, and data may be transferred outside your country." },
+      { "h": "Your rights", "p": "You may ask us to access, correct or delete personal data we hold about you, in line with applicable laws such as India's Digital Personal Data Protection Act and the EU GDPR. Write to hello@seaneb.net." },
+      { "h": "Changes", "p": "We may update this policy. The date at the top shows when it was last changed." }
+    ]
+  }
+}

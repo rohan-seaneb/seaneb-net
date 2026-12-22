@@ -1,0 +1,41 @@
+{
+  "consent": {
+    "text": "We gebruiken strikt noodzakelijke opslag om deze website te laten werken. Met uw toestemming gebruiken we daarnaast Google Analytics om te begrijpen hoe de website wordt gebruikt, en marketingtags van Google om onze campagnes te meten. Niets optioneels wordt uitgevoerd totdat u een keuze maakt.",
+    "cats": [
+      { "key": "necessary", "title": "Strikt noodzakelijk", "text": "Onthouden uw kleurthema en uw cookiekeuzes. Zonder deze kan de website niet goed werken, daarom staan ze altijd aan." },
+      { "key": "analytics", "title": "Analytisch", "text": "Google Analytics, geladen via Google Tag Manager, laat ons zien welke pagina’s worden bezocht en hoe, zodat we de website kunnen verbeteren. Uitgeschakeld tenzij u dit toestaat." },
+      { "key": "marketing", "title": "Marketing", "text": "Advertentietags van Google meten en personaliseren onze campagnes en kunnen gegevens combineren met de instellingen van uw Google-account. Uitgeschakeld tenzij u dit toestaat." }
+    ]
+  },
+  "cookies": {
+    "updated": "Laatst bijgewerkt: 22 december 2026",
+    "sections": [
+      { "h": "Wat cookies zijn", "p": "Cookies zijn kleine tekstbestanden die een website in uw browser opslaat. Vergelijkbare technieken, zoals lokale opslag (local storage), bewaren kleine stukjes informatie op uw apparaat. In dit beleid noemen we deze allemaal “cookies”." },
+      { "h": "Wat we gebruiken", "p": "Twee strikt noodzakelijke items in de lokale opslag van uw browser onthouden uw kleurthema en uw cookiekeuzes; ze staan altijd aan en bevatten geen persoonsgegevens. Analytische en marketingcookies van Google worden alleen geplaatst als u die toestaat. Ze staan allemaal vermeld in de onderstaande tabel." },
+      { "h": "Voordat u kiest", "p": "Totdat u Analytisch of Marketing toestaat, wordt Google Tag Manager niet geladen, wordt er geen verzoek naar Google verstuurd en worden er geen optionele cookies geplaatst. Als u uw toestemming later intrekt, verwijderen we de Google-cookies op deze website en laten we de tags van Google weten dat toestemming is geweigerd." },
+      { "h": "Google als aanbieder", "p": "Analytische en marketingtags worden geleverd door Google (Google Ireland Limited voor bezoekers in de EU en het VK, anders Google LLC). Google kan gegevens zoals uw IP-adres, apparaat- en browserinformatie en de pagina’s die u bezoekt verwerken volgens zijn eigen privacybeleid, en kan deze doorgeven buiten uw land." },
+      { "h": "Websites van derden", "p": "Links naar LinkedIn, Facebook, Instagram, YouTube, kaarten of ons moederbedrijf openen andere websites. Die websites kunnen hun eigen cookies plaatsen volgens hun eigen beleid zodra u ze bezoekt." },
+      { "h": "Uw keuzes wijzigen", "p": "Gebruik de link “Cookie-instellingen” onderaan elke pagina om uw keuzes op elk moment te bekijken of te wijzigen. U kunt cookies en lokale opslag ook wissen of blokkeren in de instellingen van uw browser; de website blijft dan werken, maar onthoudt uw kleurthema en uw keuzes niet meer." },
+      { "h": "Contact", "p": "Vragen over dit beleid? Mail naar hello@seaneb.net. Meer informatie over hoe we met persoonsgegevens omgaan, vindt u in ons Privacybeleid." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Lokale opslag · strikt noodzakelijk", "purpose": "Onthoudt of u een licht, donker of systeemthema hebt gekozen.", "duration": "Totdat u deze wist" },
+      { "name": "seaneb-consent", "type": "Lokale opslag · strikt noodzakelijk", "purpose": "Onthoudt uw cookiekeuzes, zodat we er niet op elke pagina opnieuw naar vragen.", "duration": "12 maanden" },
+      { "name": "_ga", "type": "Cookie · analytisch (Google Analytics)", "purpose": "Onderscheidt bezoekers, zodat bezoeken kunnen worden geteld.", "duration": "2 jaar" },
+      { "name": "_ga_<ID>", "type": "Cookie · analytisch (Google Analytics)", "purpose": "Bewaart de status van uw huidige bezoek.", "duration": "2 jaar" },
+      { "name": "_gcl_au", "type": "Cookie · marketing (Google Ads)", "purpose": "Meet of onze advertenties tot bezoeken en aanvragen leiden.", "duration": "90 dagen" }
+    ]
+  },
+  "privacy": {
+    "updated": "Laatst bijgewerkt: 22 december 2026",
+    "sections": [
+      { "h": "Wie we zijn", "p": "Deze website wordt beheerd door Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, voor haar divisie voor softwareontwikkeling op maat, Seaneb.Net." },
+      { "h": "Welke gegevens we verzamelen", "p": "Deze website heeft geen formulieren of accounts. Als u ons mailt, ontvangen we uw e-mailadres en de informatie die u zelf in uw bericht opneemt. Als u analytische of marketingcookies toestaat, verzamelt Google gebruiksgegevens zoals hieronder beschreven." },
+      { "h": "Analyse en marketing", "p": "Met uw toestemming gebruiken we Google Tag Manager, Google Analytics en advertentietags van Google om te begrijpen hoe de website wordt gebruikt en om onze campagnes te meten. Ze worden pas uitgevoerd nadat u ze toestaat, en u kunt uw toestemming op elk moment intrekken via “Cookie-instellingen”. Meer informatie vindt u in ons Cookiebeleid." },
+      { "h": "Hoe we uw gegevens gebruiken", "p": "We gebruiken de informatie die u stuurt alleen om u te antwoorden en om de diensten waarnaar u vraagt te bespreken of te leveren. We gebruiken analysegegevens alleen in geaggregeerde vorm om de website te verbeteren. We verkopen uw persoonsgegevens niet." },
+      { "h": "Hosting en aanbieders", "p": "De website is een statische site die wordt gehost op GitHub Pages. De hostingprovider kan technische gegevens, zoals IP-adressen in serverlogs, verwerken voor beveiliging en betrouwbaarheid. Google verwerkt analyse- en marketinggegevens volgens zijn eigen privacybeleid, en gegevens kunnen buiten uw land worden doorgegeven." },
+      { "h": "Uw rechten", "p": "U kunt ons vragen om persoonsgegevens die we over u bewaren in te zien, te corrigeren of te verwijderen, in overeenstemming met toepasselijke wetgeving zoals de Indiase Digital Personal Data Protection Act en de Europese AVG. Schrijf naar hello@seaneb.net." },
+      { "h": "Wijzigingen", "p": "We kunnen dit beleid bijwerken. De datum bovenaan geeft aan wanneer het voor het laatst is gewijzigd." }
+    ]
+  }
+}

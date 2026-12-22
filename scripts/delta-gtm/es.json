@@ -1,0 +1,41 @@
+{
+  "consent": {
+    "text": "Utilizamos almacenamiento estrictamente necesario para el funcionamiento de este sitio. Con su permiso, también utilizaríamos Google Analytics para saber cómo se usa el sitio y etiquetas de marketing de Google para medir nuestras campañas. No se activa nada opcional hasta que usted elija.",
+    "cats": [
+      { "key": "necessary", "title": "Estrictamente necesarias", "text": "Recuerdan su tema de color y sus preferencias de cookies. Sin ellas el sitio no puede funcionar correctamente, por lo que están siempre activas." },
+      { "key": "analytics", "title": "Analíticas", "text": "Google Analytics, cargado mediante Google Tag Manager, nos muestra qué páginas se visitan y cómo, para que podamos mejorar el sitio. Desactivadas salvo que usted las permita." },
+      { "key": "marketing", "title": "Marketing", "text": "Las etiquetas publicitarias de Google miden y personalizan nuestras campañas, y pueden combinar datos con la configuración de su cuenta de Google. Desactivadas salvo que usted las permita." }
+    ]
+  },
+  "cookies": {
+    "updated": "Última actualización: 22 de diciembre de 2026",
+    "sections": [
+      { "h": "Qué son las cookies", "p": "Las cookies son pequeños archivos de texto que un sitio web almacena en su navegador. Otras tecnologías similares, como el almacenamiento local, guardan pequeños fragmentos de información en su dispositivo. En esta política nos referimos a todas ellas como “cookies”." },
+      { "h": "Qué utilizamos", "p": "Dos entradas estrictamente necesarias en el almacenamiento local de su navegador recuerdan su tema de color y sus preferencias de cookies; están siempre activas y no contienen datos personales. Las cookies analíticas y de marketing de Google solo se instalan si usted las permite. Todas ellas se detallan en la tabla siguiente." },
+      { "h": "Antes de que elija", "p": "Hasta que usted permita las cookies analíticas o de marketing, Google Tag Manager no se carga, no se envía ninguna solicitud a Google y no se instala ninguna cookie opcional. Si posteriormente retira su consentimiento, eliminamos las cookies de Google de este sitio e indicamos a las etiquetas de Google que se ha denegado el consentimiento." },
+      { "h": "Google como proveedor", "p": "Las etiquetas analíticas y de marketing las proporciona Google (Google Ireland Limited para los visitantes de la UE y el Reino Unido y, en los demás casos, Google LLC). Google puede tratar datos como su dirección IP, la información de su dispositivo y navegador y las páginas que visita, conforme a su propia política de privacidad, y puede transferirlos fuera de su país." },
+      { "h": "Sitios web de terceros", "p": "Los enlaces a LinkedIn, Facebook, Instagram, YouTube, a mapas o a nuestra empresa matriz abren otros sitios web. Esos sitios pueden instalar sus propias cookies, conforme a sus propias políticas, cuando los visite." },
+      { "h": "Cómo cambiar sus preferencias", "p": "Utilice el enlace “Configuración de cookies” que aparece al pie de cualquier página para revisar o cambiar sus preferencias en cualquier momento. También puede borrar o bloquear las cookies y el almacenamiento local desde la configuración de su navegador; el sitio seguirá funcionando, pero no recordará su tema de color ni sus preferencias." },
+      { "h": "Contacto", "p": "¿Tiene preguntas sobre esta política? Escriba a hello@seaneb.net. Encontrará más información sobre cómo tratamos los datos personales en nuestra Política de privacidad." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Almacenamiento local · estrictamente necesario", "purpose": "Recuerda si eligió el tema claro, oscuro o el del sistema.", "duration": "Hasta que lo borre" },
+      { "name": "seaneb-consent", "type": "Almacenamiento local · estrictamente necesario", "purpose": "Recuerda sus preferencias de cookies para no preguntarle en cada página.", "duration": "12 meses" },
+      { "name": "_ga", "type": "Cookie · analítica (Google Analytics)", "purpose": "Distingue a los visitantes para poder contabilizar las visitas.", "duration": "2 años" },
+      { "name": "_ga_<ID>", "type": "Cookie · analítica (Google Analytics)", "purpose": "Conserva el estado de su visita actual.", "duration": "2 años" },
+      { "name": "_gcl_au", "type": "Cookie · marketing (Google Ads)", "purpose": "Mide si nuestros anuncios generan visitas y consultas.", "duration": "90 días" }
+    ]
+  },
+  "privacy": {
+    "updated": "Última actualización: 22 de diciembre de 2026",
+    "sections": [
+      { "h": "Quiénes somos", "p": "Este sitio web está gestionado por Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat (India), para su división de desarrollo de software a medida, Seaneb.Net." },
+      { "h": "Datos que recopilamos", "p": "Este sitio web no utiliza formularios ni cuentas de usuario. Si nos escribe por correo electrónico, recibimos su dirección de correo y la información que decida incluir en su mensaje. Si permite las cookies analíticas o de marketing, Google recopila datos de uso según se describe más adelante." },
+      { "h": "Analítica y marketing", "p": "Con su consentimiento, utilizamos Google Tag Manager, Google Analytics y etiquetas publicitarias de Google para saber cómo se usa el sitio y medir nuestras campañas. No se activan hasta que usted las permite, y puede retirar su consentimiento en cualquier momento desde “Configuración de cookies”. Encontrará más detalles en nuestra Política de cookies." },
+      { "h": "Cómo utilizamos sus datos", "p": "Utilizamos la información que nos envía únicamente para responderle y para tratar o prestar los servicios por los que pregunta. Utilizamos la analítica únicamente de forma agregada para mejorar el sitio web. No vendemos sus datos personales." },
+      { "h": "Alojamiento y proveedores", "p": "El sitio web es un sitio estático alojado en GitHub Pages. El proveedor de alojamiento puede tratar datos técnicos, como direcciones IP, en los registros del servidor por motivos de seguridad y fiabilidad. Google trata los datos analíticos y de marketing conforme a su propia política de privacidad, y los datos pueden transferirse fuera de su país." },
+      { "h": "Sus derechos", "p": "Puede solicitarnos el acceso, la rectificación o la supresión de los datos personales que tengamos sobre usted, de conformidad con la legislación aplicable, como la Ley de Protección de Datos Personales Digitales de la India (Digital Personal Data Protection Act) y el RGPD de la UE. Escriba a hello@seaneb.net." },
+      { "h": "Cambios", "p": "Podemos actualizar esta política. La fecha que figura al principio indica cuándo se modificó por última vez." }
+    ]
+  }
+}
