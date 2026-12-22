@@ -1135,19 +1135,19 @@
       },
       {
         "h": "Datele pe care le colectăm",
-        "p": "Acest site nu folosește formulare sau conturi. Dacă ne scrieți un e-mail, primim adresa dumneavoastră de e-mail și orice informații alegeți să includeți în mesaj. Dacă permiteți cookie-urile de analiză sau de marketing, Google colectează date de utilizare, așa cum este descris mai jos."
+        "p": "Acest site nu folosește formulare sau conturi și nu setează cookie-uri. Dacă ne scrieți un e-mail, primim adresa dumneavoastră de e-mail și orice informații alegeți să includeți în mesaj."
       },
       {
-        "h": "Analiză și marketing",
-        "p": "Cu consimțământul dumneavoastră, folosim Google Tag Manager, Google Analytics și etichete de publicitate Google pentru a înțelege cum este utilizat site-ul și pentru a măsura campaniile noastre. Acestea nu funcționează până când nu le permiteți și vă puteți retrage oricând consimțământul din „Setări cookie”. Detaliile se găsesc în Politica privind cookie-urile."
+        "h": "Statistici privind vizitatorii",
+        "p": "Folosim Cloudflare Web Analytics pentru a vedea câte persoane vizitează site-ul și ce pagini sunt utile. Acesta nu setează cookie-uri, nu creează profiluri și nu vă urmărește de la un site la altul. Cloudflare prelucrează date tehnice, precum adresa dumneavoastră IP, browserul, tipul de dispozitiv și paginile pe care le vizitați, pentru a genera statistici agregate. Detaliile se găsesc în Politica privind cookie-urile."
       },
       {
         "h": "Cum folosim datele dumneavoastră",
-        "p": "Folosim informațiile pe care ni le trimiteți doar pentru a vă răspunde și pentru a discuta sau a furniza serviciile despre care întrebați. Folosim datele de analiză doar în formă agregată, pentru a îmbunătăți site-ul. Nu vindem datele dumneavoastră cu caracter personal."
+        "p": "Folosim informațiile pe care ni le trimiteți doar pentru a vă răspunde și pentru a discuta sau a furniza serviciile despre care întrebați. Folosim statisticile privind vizitatorii doar în formă agregată, pentru a îmbunătăți site-ul. Nu vindem datele dumneavoastră cu caracter personal."
       },
       {
         "h": "Găzduire și furnizori",
-        "p": "Site-ul este un site static găzduit pe GitHub Pages. Furnizorul de găzduire poate prelucra date tehnice, precum adresele IP din jurnalele serverului, în scopuri de securitate și fiabilitate. Google prelucrează datele de analiză și de marketing conform propriei politici de confidențialitate, iar datele pot fi transferate în afara țării dumneavoastră."
+        "p": "Site-ul este un site static găzduit pe GitHub Pages. Furnizorul de găzduire poate prelucra date tehnice, precum adresele IP din jurnalele serverului, în scopuri de securitate și fiabilitate. Cloudflare prelucrează statisticile privind vizitatorii în numele nostru, iar datele pot fi prelucrate în afara țării dumneavoastră."
       },
       {
         "h": "Drepturile dumneavoastră",
@@ -1386,7 +1386,7 @@
   "consent": {
     "label": "Consimțământ pentru cookie-uri",
     "title": "Confidențialitatea dumneavoastră, alegerea dumneavoastră",
-    "text": "Folosim stocare strict necesară pentru funcționarea acestui site. Cu permisiunea dumneavoastră, am folosi și Google Analytics pentru a înțelege cum este utilizat site-ul, precum și etichete de marketing Google pentru a măsura campaniile noastre. Nimic opțional nu funcționează până când nu alegeți.",
+    "text": "Stocăm doar ceea ce este necesar pentru funcționarea site-ului, precum tema dumneavoastră și această opțiune. Nu folosim cookie-uri de analiză sau de publicitate; statisticile privind vizitatorii provin de la Cloudflare Web Analytics, care nu setează cookie-uri.",
     "accept": "Acceptă toate",
     "reject": "Respinge toate",
     "settings": "Setări",
@@ -1406,12 +1406,12 @@
       {
         "key": "analytics",
         "title": "Analiză",
-        "text": "Google Analytics, încărcat prin Google Tag Manager, ne arată ce pagini sunt vizitate și cum, astfel încât să putem îmbunătăți site-ul. Dezactivate dacă nu le permiteți."
+        "text": "Analiză bazată pe cookie-uri. Nu este utilizată: statisticile privind vizitatorii provin de la Cloudflare Web Analytics, care nu setează cookie-uri și nu vă urmărește."
       },
       {
         "key": "marketing",
         "title": "Marketing",
-        "text": "Etichetele de publicitate Google măsoară și personalizează campaniile noastre și pot combina date cu setările contului dumneavoastră Google. Dezactivate dacă nu le permiteți."
+        "text": "Ar permite conținut și elemente încorporate de la rețele sociale și parteneri de publicitate. Nu este utilizat în prezent."
       }
     ]
   },
@@ -1427,23 +1427,27 @@
       },
       {
         "h": "Ce folosim",
-        "p": "Două intrări strict necesare din stocarea locală a browserului dumneavoastră rețin tema și opțiunile dumneavoastră privind cookie-urile; acestea sunt mereu active și nu conțin date cu caracter personal. Cookie-urile de analiză și de marketing de la Google sunt setate doar dacă le permiteți. Toate sunt enumerate în tabelul de mai jos."
+        "p": "Acest site nu setează niciun cookie. Păstrează două intrări de mici dimensiuni în stocarea locală a browserului dumneavoastră, enumerate în tabelul de mai jos, pentru a reține tema și opțiunile dumneavoastră privind cookie-urile. Ambele sunt strict necesare și nu conțin date cu caracter personal."
       },
       {
-        "h": "Înainte de a alege",
-        "p": "Până când nu permiteți Analiză sau Marketing, Google Tag Manager nu este încărcat, nicio solicitare nu este trimisă către Google și niciun cookie opțional nu este setat. Dacă vă retrageți ulterior consimțământul, ștergem cookie-urile Google de pe acest site și informăm etichetele Google că consimțământul a fost refuzat."
+        "h": "Statistici privind vizitatorii",
+        "p": "Numărăm vizitele cu Cloudflare Web Analytics, furnizat de Cloudflare, Inc. Acesta nu setează cookie-uri, nu stochează nimic pe dispozitivul dumneavoastră și nu vă urmărește de la un site la altul. Cloudflare prelucrează date tehnice, precum adresa paginii, site-ul de proveniență, browserul, tipul de dispozitiv și țara, pentru a genera statistici agregate."
       },
       {
-        "h": "Google ca furnizor",
-        "p": "Etichetele de analiză și de marketing sunt furnizate de Google (Google Ireland Limited pentru vizitatorii din UE și Regatul Unit, în rest Google LLC). Google poate prelucra date precum adresa dumneavoastră IP, informații despre dispozitiv și browser și paginile pe care le vizitați, conform propriei politici de confidențialitate, și le poate transfera în afara țării dumneavoastră."
+        "h": "Ce nu folosim",
+        "p": "Nu folosim cookie-uri de publicitate, de urmărire sau de rețele sociale. Fonturile și imaginile noastre sunt furnizate de pe propriul nostru site."
       },
       {
         "h": "Site-uri ale terților",
         "p": "Linkurile către LinkedIn, Facebook, Instagram, YouTube, hărți sau compania noastră-mamă deschid alte site-uri. Aceste site-uri pot seta propriile cookie-uri, conform propriilor politici, după ce le vizitați."
       },
       {
+        "h": "Modificări viitoare",
+        "p": "Dacă vom adăuga instrumente care setează cookie-uri, acestea vor rămâne dezactivate până când le permiteți din setările cookie, iar înainte de aceasta vom actualiza această politică și tabelul de mai jos."
+      },
+      {
         "h": "Modificarea opțiunilor",
-        "p": "Folosiți linkul „Setări cookie” din partea de jos a oricărei pagini pentru a vă revizui sau modifica oricând opțiunile. De asemenea, puteți șterge sau bloca cookie-urile și stocarea locală din setările browserului; site-ul va funcționa în continuare, dar nu va mai reține tema și opțiunile dumneavoastră."
+        "p": "Folosiți linkul „Setări cookie” din partea de jos a oricărei pagini pentru a vă revizui sau modifica opțiunile. De asemenea, puteți șterge sau bloca stocarea locală și cookie-urile din setările browserului; site-ul va funcționa în continuare, dar nu va mai reține tema dumneavoastră."
       },
       {
         "h": "Contact",
@@ -1469,24 +1473,6 @@
         "type": "Stocare locală · strict necesară",
         "purpose": "Reține opțiunile dumneavoastră privind cookie-urile, ca să nu vă întrebăm pe fiecare pagină.",
         "duration": "12 luni"
-      },
-      {
-        "name": "_ga",
-        "type": "Cookie · analiză (Google Analytics)",
-        "purpose": "Distinge vizitatorii, astfel încât vizitele să poată fi numărate.",
-        "duration": "2 ani"
-      },
-      {
-        "name": "_ga_<ID>",
-        "type": "Cookie · analiză (Google Analytics)",
-        "purpose": "Păstrează starea vizitei dumneavoastră curente.",
-        "duration": "2 ani"
-      },
-      {
-        "name": "_gcl_au",
-        "type": "Cookie · marketing (Google Ads)",
-        "purpose": "Măsoară dacă reclamele noastre generează vizite și solicitări.",
-        "duration": "90 de zile"
       }
     ]
   }

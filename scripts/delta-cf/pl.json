@@ -1,0 +1,39 @@
+{
+  "consent": {
+    "text": "Przechowujemy wyłącznie to, czego strona potrzebuje do działania, na przykład wybrany motyw i ten wybór. Nie używamy analitycznych ani reklamowych plików cookie; statystyki odwiedzin pochodzą z Cloudflare Web Analytics, które nie zapisuje plików cookie.",
+    "cats": [
+      { "key": "necessary", "title": "Niezbędne", "text": "Zapamiętują wybrany motyw i Państwa ustawienia plików cookie. Bez nich strona nie może działać prawidłowo, dlatego są zawsze włączone." },
+      { "key": "analytics", "title": "Analityczne", "text": "Analityka oparta na plikach cookie. Nieużywane: statystyki odwiedzin pochodzą z Cloudflare Web Analytics, które nie zapisuje plików cookie i nie śledzi Państwa aktywności." },
+      { "key": "marketing", "title": "Marketingowe", "text": "Umożliwiałyby wyświetlanie treści i osadzonych elementów z serwisów społecznościowych oraz od partnerów reklamowych. Obecnie nieużywane." }
+    ]
+  },
+  "cookies": {
+    "updated": "Ostatnia aktualizacja: 22 grudnia 2026 r.",
+    "sections": [
+      { "h": "Czym są pliki cookie", "p": "Pliki cookie to niewielkie pliki tekstowe, które strona internetowa zapisuje w przeglądarce. Podobne technologie, takie jak pamięć lokalna (local storage), przechowują niewielkie porcje informacji na Państwa urządzeniu. W niniejszej polityce wszystkie te technologie nazywamy „plikami cookie”." },
+      { "h": "Z czego korzystamy", "p": "Ta strona nie zapisuje żadnych plików cookie. Przechowuje dwa niewielkie wpisy w pamięci lokalnej przeglądarki, wymienione w poniższej tabeli, aby zapamiętać wybrany motyw i Państwa ustawienia plików cookie. Oba są niezbędne i nie zawierają danych osobowych." },
+      { "h": "Statystyki odwiedzin", "p": "Odwiedziny zliczamy za pomocą Cloudflare Web Analytics, usługi dostarczanej przez Cloudflare, Inc. Nie zapisuje ona plików cookie, nie przechowuje niczego na Państwa urządzeniu i nie śledzi Państwa aktywności w innych witrynach. Cloudflare przetwarza dane techniczne, takie jak adres strony, strona odsyłająca, przeglądarka, rodzaj urządzenia i kraj, aby tworzyć zbiorcze statystyki." },
+      { "h": "Z czego nie korzystamy", "p": "Nie używamy reklamowych, śledzących ani społecznościowych plików cookie. Czcionki i obrazy są udostępniane z naszej własnej strony internetowej." },
+      { "h": "Strony podmiotów trzecich", "p": "Linki do serwisów LinkedIn, Facebook, Instagram, YouTube, map lub naszej spółki macierzystej otwierają inne strony internetowe. Po ich odwiedzeniu strony te mogą zapisywać własne pliki cookie zgodnie z własnymi zasadami." },
+      { "h": "Przyszłe zmiany", "p": "Jeśli dodamy narzędzia zapisujące pliki cookie, pozostaną one wyłączone, dopóki nie zezwolą Państwo na nie w ustawieniach plików cookie, a wcześniej zaktualizujemy niniejszą politykę i poniższą tabelę." },
+      { "h": "Zmiana wyboru", "p": "Aby przejrzeć lub zmienić swój wybór, prosimy skorzystać z linku „Ustawienia cookie” na dole dowolnej strony. Pamięć lokalną i pliki cookie można też usunąć lub zablokować w ustawieniach przeglądarki; strona nadal będzie działać, ale nie zapamięta wybranego motywu." },
+      { "h": "Kontakt", "p": "Pytania dotyczące niniejszej polityki prosimy kierować na adres hello@seaneb.net. Więcej informacji o tym, jak przetwarzamy dane osobowe, zawiera nasza Polityka prywatności." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Pamięć lokalna · niezbędne", "purpose": "Zapamiętuje, czy wybrali Państwo motyw jasny, ciemny czy systemowy.", "duration": "Do momentu usunięcia" },
+      { "name": "seaneb-consent", "type": "Pamięć lokalna · niezbędne", "purpose": "Zapamiętuje Państwa ustawienia plików cookie, abyśmy nie pytali o nie na każdej stronie.", "duration": "12 miesięcy" }
+    ]
+  },
+  "privacy": {
+    "updated": "Ostatnia aktualizacja: 22 grudnia 2026 r.",
+    "sections": [
+      { "h": "Kim jesteśmy", "p": "Operatorem tej strony internetowej jest Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, Indie, działająca na rzecz swojego działu tworzenia oprogramowania na zamówienie Seaneb.Net." },
+      { "h": "Jakie dane zbieramy", "p": "Ta strona nie korzysta z formularzy ani kont użytkowników i nie zapisuje plików cookie. Jeśli napiszą Państwo do nas e-mail, otrzymamy Państwa adres e-mail oraz informacje, które zdecydują się Państwo zawrzeć w wiadomości." },
+      { "h": "Statystyki odwiedzin", "p": "Korzystamy z Cloudflare Web Analytics, aby sprawdzać, ile osób odwiedza stronę i które podstrony są przydatne. Usługa ta nie zapisuje plików cookie, nie tworzy profili i nie śledzi Państwa aktywności w innych witrynach. Cloudflare przetwarza dane techniczne, takie jak adres IP, przeglądarka, rodzaj urządzenia i odwiedzane strony, aby tworzyć zbiorcze statystyki. Szczegóły zawiera nasza Polityka plików cookie." },
+      { "h": "Jak wykorzystujemy dane", "p": "Przesłane informacje wykorzystujemy wyłącznie po to, aby odpowiedzieć na wiadomość oraz omówić lub zrealizować usługi, o które Państwo pytają. Statystyki odwiedzin wykorzystujemy wyłącznie w formie zbiorczej, aby ulepszać stronę. Nie sprzedajemy danych osobowych." },
+      { "h": "Hosting i dostawcy", "p": "Strona jest witryną statyczną hostowaną w GitHub Pages. Dostawca hostingu może przetwarzać dane techniczne, takie jak adresy IP w logach serwera, w celu zapewnienia bezpieczeństwa i niezawodności. Cloudflare przetwarza statystyki odwiedzin w naszym imieniu, a dane mogą być przetwarzane poza Państwa krajem." },
+      { "h": "Państwa prawa", "p": "Mogą Państwo zażądać dostępu do posiadanych przez nas danych osobowych, ich sprostowania lub usunięcia, zgodnie z obowiązującymi przepisami, takimi jak indyjska ustawa o ochronie cyfrowych danych osobowych (Digital Personal Data Protection Act) oraz unijne RODO. Prosimy pisać na adres hello@seaneb.net." },
+      { "h": "Zmiany", "p": "Możemy aktualizować niniejszą politykę. Data na górze strony wskazuje, kiedy wprowadzono ostatnie zmiany." }
+    ]
+  }
+}

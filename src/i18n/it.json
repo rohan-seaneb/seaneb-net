@@ -1135,19 +1135,19 @@
       },
       {
         "h": "Dati raccolti",
-        "p": "Questo sito web non utilizza moduli né account. Se ci scrivete un'email, riceviamo il vostro indirizzo email e qualsiasi informazione scegliate di includere nel messaggio. Se autorizzate i cookie analitici o di marketing, Google raccoglie dati di utilizzo come descritto di seguito."
+        "p": "Questo sito web non utilizza moduli né account e non imposta alcun cookie. Se ci scrivete un'email, riceviamo il vostro indirizzo email e qualsiasi informazione scegliate di includere nel messaggio."
       },
       {
-        "h": "Analisi e marketing",
-        "p": "Con il vostro consenso utilizziamo Google Tag Manager, Google Analytics e i tag pubblicitari di Google per capire come viene utilizzato il sito e per misurare le nostre campagne. Non vengono attivati finché non li autorizzate e potete revocare il consenso in qualsiasi momento tramite “Impostazioni cookie”. I dettagli sono riportati nella nostra Informativa sui cookie."
+        "h": "Statistiche sui visitatori",
+        "p": "Utilizziamo Cloudflare Web Analytics per sapere quante persone visitano il sito e quali pagine sono utili. Non imposta alcun cookie e non crea profili né vi traccia tra siti web diversi. Cloudflare tratta dati tecnici quali il vostro indirizzo IP, il browser, il tipo di dispositivo e le pagine visitate per produrre statistiche aggregate. I dettagli sono riportati nella nostra Informativa sui cookie."
       },
       {
         "h": "Come utilizziamo i vostri dati",
-        "p": "Utilizziamo le informazioni che ci inviate esclusivamente per rispondervi e per discutere o fornire i servizi richiesti. Utilizziamo i dati analitici solo in forma aggregata per migliorare il sito web. Non vendiamo i vostri dati personali."
+        "p": "Utilizziamo le informazioni che ci inviate esclusivamente per rispondervi e per discutere o fornire i servizi richiesti. Utilizziamo le statistiche sui visitatori solo in forma aggregata per migliorare il sito web. Non vendiamo i vostri dati personali."
       },
       {
         "h": "Hosting e fornitori",
-        "p": "Il sito web è un sito statico ospitato su GitHub Pages. Il fornitore di hosting può trattare dati tecnici, come gli indirizzi IP nei log del server, per finalità di sicurezza e affidabilità. Google tratta i dati analitici e di marketing secondo la propria informativa sulla privacy e i dati possono essere trasferiti al di fuori del vostro paese."
+        "p": "Il sito web è un sito statico ospitato su GitHub Pages. Il fornitore di hosting può trattare dati tecnici, come gli indirizzi IP nei log del server, per finalità di sicurezza e affidabilità. Cloudflare tratta le statistiche sui visitatori per nostro conto e i dati possono essere trattati al di fuori del vostro paese."
       },
       {
         "h": "I vostri diritti",
@@ -1386,7 +1386,7 @@
   "consent": {
     "label": "Consenso ai cookie",
     "title": "La vostra privacy, la vostra scelta",
-    "text": "Utilizziamo un'archiviazione strettamente necessaria per il funzionamento di questo sito. Con il vostro consenso utilizzeremmo anche Google Analytics per capire come viene utilizzato il sito e i tag di marketing di Google per misurare le nostre campagne. Nulla di facoltativo viene attivato finché non effettuate la vostra scelta.",
+    "text": "Conserviamo solo ciò che serve al funzionamento del sito, come il tema e questa scelta. Non utilizziamo cookie analitici o pubblicitari; le statistiche sui visitatori provengono da Cloudflare Web Analytics, che non imposta alcun cookie.",
     "accept": "Accetta tutti",
     "reject": "Rifiuta tutti",
     "settings": "Impostazioni",
@@ -1406,12 +1406,12 @@
       {
         "key": "analytics",
         "title": "Analitici",
-        "text": "Google Analytics, caricato tramite Google Tag Manager, ci mostra quali pagine vengono visitate e in che modo, così da poter migliorare il sito. Disattivati salvo vostra autorizzazione."
+        "text": "Analisi basate sui cookie. Non utilizzati: le nostre statistiche sui visitatori provengono da Cloudflare Web Analytics, che non imposta alcun cookie e non vi traccia."
       },
       {
         "key": "marketing",
         "title": "Marketing",
-        "text": "I tag pubblicitari di Google misurano e personalizzano le nostre campagne e possono combinare i dati con le impostazioni del vostro account Google. Disattivati salvo vostra autorizzazione."
+        "text": "Consentirebbero contenuti e incorporamenti provenienti da social network e partner pubblicitari. Al momento non utilizzati."
       }
     ]
   },
@@ -1427,23 +1427,27 @@
       },
       {
         "h": "Cosa utilizziamo",
-        "p": "Due voci strettamente necessarie nel local storage del vostro browser ricordano il tema e le vostre scelte sui cookie; sono sempre attive e non contengono dati personali. I cookie analitici e di marketing di Google vengono impostati solo se li autorizzate. Sono tutti elencati nella tabella seguente."
+        "p": "Questo sito web non imposta alcun cookie. Conserva due piccole voci nel local storage del vostro browser, elencate nella tabella seguente, per ricordare il tema e le vostre scelte sui cookie. Entrambe sono strettamente necessarie e non contengono dati personali."
       },
       {
-        "h": "Prima della vostra scelta",
-        "p": "Finché non autorizzate i cookie Analitici o di Marketing, Google Tag Manager non viene caricato, nessuna richiesta viene inviata a Google e non viene impostato alcun cookie facoltativo. Se in seguito revocate il consenso, eliminiamo i cookie di Google su questo sito e comunichiamo ai tag di Google che il consenso è negato."
+        "h": "Statistiche sui visitatori",
+        "p": "Conteggiamo le visite con Cloudflare Web Analytics, fornito da Cloudflare, Inc. Non imposta alcun cookie, non memorizza nulla sul vostro dispositivo e non vi traccia tra siti web diversi. Cloudflare tratta dati tecnici quali l'indirizzo della pagina, il sito di provenienza, il browser, il tipo di dispositivo e il paese per produrre statistiche aggregate."
       },
       {
-        "h": "Google come fornitore",
-        "p": "I tag analitici e di marketing sono forniti da Google (Google Ireland Limited per i visitatori dell'UE e del Regno Unito, altrimenti Google LLC). Google può trattare dati quali il vostro indirizzo IP, le informazioni sul dispositivo e sul browser e le pagine visitate, secondo la propria informativa sulla privacy, e può trasferirli al di fuori del vostro paese."
+        "h": "Cosa non utilizziamo",
+        "p": "Non utilizziamo cookie pubblicitari, di tracciamento o dei social media. I nostri font e le nostre immagini sono forniti dal nostro stesso sito web."
       },
       {
         "h": "Siti web di terzi",
         "p": "I link a LinkedIn, Facebook, Instagram, YouTube, alle mappe o alla nostra società capogruppo aprono altri siti web. Quando li visitate, tali siti possono impostare i propri cookie secondo le proprie informative."
       },
       {
+        "h": "Modifiche future",
+        "p": "Se aggiungeremo strumenti che impostano cookie, questi resteranno disattivati finché non li autorizzerete nelle impostazioni dei cookie, e aggiorneremo prima la presente informativa e la tabella seguente."
+      },
+      {
         "h": "Modificare le vostre scelte",
-        "p": "Utilizzate il link “Impostazioni cookie” in fondo a qualsiasi pagina per rivedere o modificare le vostre scelte in qualsiasi momento. Potete anche cancellare o bloccare i cookie e il local storage nelle impostazioni del browser; il sito continuerà a funzionare, ma non ricorderà il tema e le vostre scelte."
+        "p": "Utilizzate il link “Impostazioni cookie” in fondo a qualsiasi pagina per rivedere o modificare le vostre scelte. Potete anche cancellare o bloccare il local storage e i cookie nelle impostazioni del browser; il sito continuerà a funzionare, ma non ricorderà il tema."
       },
       {
         "h": "Contatti",
@@ -1469,24 +1473,6 @@
         "type": "Local storage · strettamente necessario",
         "purpose": "Ricorda le vostre scelte sui cookie, così non ve lo chiediamo a ogni pagina.",
         "duration": "12 mesi"
-      },
-      {
-        "name": "_ga",
-        "type": "Cookie · analitico (Google Analytics)",
-        "purpose": "Distingue i visitatori affinché le visite possano essere conteggiate.",
-        "duration": "2 anni"
-      },
-      {
-        "name": "_ga_<ID>",
-        "type": "Cookie · analitico (Google Analytics)",
-        "purpose": "Conserva lo stato della visita in corso.",
-        "duration": "2 anni"
-      },
-      {
-        "name": "_gcl_au",
-        "type": "Cookie · marketing (Google Ads)",
-        "purpose": "Misura se i nostri annunci generano visite e richieste di informazioni.",
-        "duration": "90 giorni"
       }
     ]
   }

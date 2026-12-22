@@ -40,17 +40,12 @@ Current status (all done): DNS at GoDaddy points to GitHub Pages, the certificat
 
 ## Analytics, cookies and consent
 
-- **Google Tag Manager** container `GTM-T8QCWLQF` is set in `src/lib/site-config.ts` (`GTM_ID`; set it to `''` to remove GTM and the banner).
-- **Google Consent Mode v2** (`src/components/ConsentHead.astro`, first thing in `<head>`): every Google storage type defaults to `denied`;
-  a returning visitor's saved choice is applied before GTM starts.
-- **`CONSENT_MODE = 'basic'`** (default): GTM is not loaded at all until the visitor allows Analytics or Marketing. `'advanced'` loads GTM on every
-  page with everything denied (cookieless pings for modelling) — only switch if you accept that trade-off for EU visitors.
-- No `<noscript>` GTM iframe on purpose: it would load Google without consent.
-- Banner choices map to Google consent types: Analytics → `analytics_storage`; Marketing → `ad_storage`, `ad_user_data`, `ad_personalization`,
-  `personalization_storage`. Withdrawing consent deletes `_ga*` / `_gcl*` cookies on this site.
-- Each choice pushes `{event: 'seaneb_consent_update', consent_analytics, consent_marketing}` to the dataLayer, and every page pushes `site_language`.
-- **In GTM**: use the built-in *Consent Overview* (Admin → Container settings → enable consent overview). Set the GA4 tag to require `analytics_storage`
-  and ads tags to require `ad_storage`; fire on *Initialization – All Pages* (Consent Mode updates are already applied before `gtm.js`).
-- Other optional scripts can be added as `<script type="text/plain" data-consent="analytics|marketing" src="…"></script>`; they run only after consent.
-- When you add tags in GTM that set new cookies, add them to the Cookie Policy table (`cookies.rows` in every `src/i18n/*.json`).
-- The footer link "Cookie settings" reopens the dialog; choices are kept for 12 months.
+- **Cloudflare Web Analytics** measures visits. It sets no cookies and stores nothing on the visitor's device, so it needs no consent banner.
+  - DNS at GoDaddy (current): in Cloudflare → Analytics & Logs → Web Analytics → *Add a site* → copy the `token` from the JS snippet into
+    `CF_BEACON_TOKEN` in `src/lib/site-config.ts`, then push.
+  - Site proxied through Cloudflare: enable automatic setup in Cloudflare and leave `CF_BEACON_TOKEN` empty.
+- The site sets no cookies. Two strictly necessary local-storage entries (`seaneb-theme`, `seaneb-consent`) are listed on `/cookie-policy/`.
+- The cookie banner is off. It switches on by itself on any page with an optional script written as
+  `<script type="text/plain" data-consent="analytics|marketing" src="…"></script>`; such scripts run only after consent.
+  `FORCE_COOKIE_BANNER = true` in `src/lib/site-config.ts` shows it everywhere. The footer link "Cookie settings" always opens the dialog.
+- If you add a tool that sets cookies, add it to the Cookie Policy table (`cookies.rows` in every `src/i18n/*.json`).

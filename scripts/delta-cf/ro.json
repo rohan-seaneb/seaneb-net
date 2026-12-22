@@ -1,0 +1,39 @@
+{
+  "consent": {
+    "text": "Stocăm doar ceea ce este necesar pentru funcționarea site-ului, precum tema dumneavoastră și această opțiune. Nu folosim cookie-uri de analiză sau de publicitate; statisticile privind vizitatorii provin de la Cloudflare Web Analytics, care nu setează cookie-uri.",
+    "cats": [
+      { "key": "necessary", "title": "Strict necesare", "text": "Rețin tema și opțiunile dumneavoastră privind cookie-urile. Site-ul nu poate funcționa corect fără acestea, de aceea sunt mereu active." },
+      { "key": "analytics", "title": "Analiză", "text": "Analiză bazată pe cookie-uri. Nu este utilizată: statisticile privind vizitatorii provin de la Cloudflare Web Analytics, care nu setează cookie-uri și nu vă urmărește." },
+      { "key": "marketing", "title": "Marketing", "text": "Ar permite conținut și elemente încorporate de la rețele sociale și parteneri de publicitate. Nu este utilizat în prezent." }
+    ]
+  },
+  "cookies": {
+    "updated": "Ultima actualizare: 22 decembrie 2026",
+    "sections": [
+      { "h": "Ce sunt cookie-urile", "p": "Cookie-urile sunt fișiere text de mici dimensiuni pe care un site le stochează în browserul dumneavoastră. Tehnologii similare, precum stocarea locală, păstrează mici fragmente de informații pe dispozitivul dumneavoastră. În această politică le numim pe toate „cookie-uri”." },
+      { "h": "Ce folosim", "p": "Acest site nu setează niciun cookie. Păstrează două intrări de mici dimensiuni în stocarea locală a browserului dumneavoastră, enumerate în tabelul de mai jos, pentru a reține tema și opțiunile dumneavoastră privind cookie-urile. Ambele sunt strict necesare și nu conțin date cu caracter personal." },
+      { "h": "Statistici privind vizitatorii", "p": "Numărăm vizitele cu Cloudflare Web Analytics, furnizat de Cloudflare, Inc. Acesta nu setează cookie-uri, nu stochează nimic pe dispozitivul dumneavoastră și nu vă urmărește de la un site la altul. Cloudflare prelucrează date tehnice, precum adresa paginii, site-ul de proveniență, browserul, tipul de dispozitiv și țara, pentru a genera statistici agregate." },
+      { "h": "Ce nu folosim", "p": "Nu folosim cookie-uri de publicitate, de urmărire sau de rețele sociale. Fonturile și imaginile noastre sunt furnizate de pe propriul nostru site." },
+      { "h": "Site-uri ale terților", "p": "Linkurile către LinkedIn, Facebook, Instagram, YouTube, hărți sau compania noastră-mamă deschid alte site-uri. Aceste site-uri pot seta propriile cookie-uri, conform propriilor politici, după ce le vizitați." },
+      { "h": "Modificări viitoare", "p": "Dacă vom adăuga instrumente care setează cookie-uri, acestea vor rămâne dezactivate până când le permiteți din setările cookie, iar înainte de aceasta vom actualiza această politică și tabelul de mai jos." },
+      { "h": "Modificarea opțiunilor", "p": "Folosiți linkul „Setări cookie” din partea de jos a oricărei pagini pentru a vă revizui sau modifica opțiunile. De asemenea, puteți șterge sau bloca stocarea locală și cookie-urile din setările browserului; site-ul va funcționa în continuare, dar nu va mai reține tema dumneavoastră." },
+      { "h": "Contact", "p": "Aveți întrebări despre această politică? Scrieți-ne la hello@seaneb.net. Mai multe detalii despre modul în care gestionăm datele cu caracter personal găsiți în Politica de confidențialitate." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Stocare locală · strict necesară", "purpose": "Reține dacă ați ales tema luminoasă, întunecată sau cea a sistemului.", "duration": "Până când o ștergeți" },
+      { "name": "seaneb-consent", "type": "Stocare locală · strict necesară", "purpose": "Reține opțiunile dumneavoastră privind cookie-urile, ca să nu vă întrebăm pe fiecare pagină.", "duration": "12 luni" }
+    ]
+  },
+  "privacy": {
+    "updated": "Ultima actualizare: 22 decembrie 2026",
+    "sections": [
+      { "h": "Cine suntem", "p": "Acest site este administrat de Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, pentru divizia sa de dezvoltare software personalizat, Seaneb.Net." },
+      { "h": "Datele pe care le colectăm", "p": "Acest site nu folosește formulare sau conturi și nu setează cookie-uri. Dacă ne scrieți un e-mail, primim adresa dumneavoastră de e-mail și orice informații alegeți să includeți în mesaj." },
+      { "h": "Statistici privind vizitatorii", "p": "Folosim Cloudflare Web Analytics pentru a vedea câte persoane vizitează site-ul și ce pagini sunt utile. Acesta nu setează cookie-uri, nu creează profiluri și nu vă urmărește de la un site la altul. Cloudflare prelucrează date tehnice, precum adresa dumneavoastră IP, browserul, tipul de dispozitiv și paginile pe care le vizitați, pentru a genera statistici agregate. Detaliile se găsesc în Politica privind cookie-urile." },
+      { "h": "Cum folosim datele dumneavoastră", "p": "Folosim informațiile pe care ni le trimiteți doar pentru a vă răspunde și pentru a discuta sau a furniza serviciile despre care întrebați. Folosim statisticile privind vizitatorii doar în formă agregată, pentru a îmbunătăți site-ul. Nu vindem datele dumneavoastră cu caracter personal." },
+      { "h": "Găzduire și furnizori", "p": "Site-ul este un site static găzduit pe GitHub Pages. Furnizorul de găzduire poate prelucra date tehnice, precum adresele IP din jurnalele serverului, în scopuri de securitate și fiabilitate. Cloudflare prelucrează statisticile privind vizitatorii în numele nostru, iar datele pot fi prelucrate în afara țării dumneavoastră." },
+      { "h": "Drepturile dumneavoastră", "p": "Ne puteți solicita accesul la datele cu caracter personal pe care le deținem despre dumneavoastră, rectificarea sau ștergerea acestora, în conformitate cu legislația aplicabilă, precum Digital Personal Data Protection Act din India și GDPR al UE. Scrieți-ne la hello@seaneb.net." },
+      { "h": "Modificări", "p": "Putem actualiza această politică. Data din partea de sus arată când a fost modificată ultima dată." }
+    ]
+  }
+}

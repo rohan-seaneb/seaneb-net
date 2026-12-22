@@ -1,0 +1,39 @@
+{
+  "consent": {
+    "text": "We bewaren alleen wat de website nodig heeft om te werken, zoals uw kleurthema en deze keuze. We gebruiken geen analytische of advertentiecookies; onze bezoekersstatistieken komen van Cloudflare Web Analytics, dat geen cookies plaatst.",
+    "cats": [
+      { "key": "necessary", "title": "Strikt noodzakelijk", "text": "Onthouden uw kleurthema en uw cookiekeuzes. Zonder deze kan de website niet goed werken, daarom staan ze altijd aan." },
+      { "key": "analytics", "title": "Analytisch", "text": "Analyse op basis van cookies. Niet in gebruik: onze bezoekersstatistieken komen van Cloudflare Web Analytics, dat geen cookies plaatst en u niet volgt." },
+      { "key": "marketing", "title": "Marketing", "text": "Zou inhoud en ingesloten elementen van sociale netwerken en advertentiepartners toestaan. Momenteel niet in gebruik." }
+    ]
+  },
+  "cookies": {
+    "updated": "Laatst bijgewerkt: 22 december 2026",
+    "sections": [
+      { "h": "Wat cookies zijn", "p": "Cookies zijn kleine tekstbestanden die een website in uw browser opslaat. Vergelijkbare technieken, zoals lokale opslag (local storage), bewaren kleine stukjes informatie op uw apparaat. In dit beleid noemen we deze allemaal “cookies”." },
+      { "h": "Wat we gebruiken", "p": "Deze website plaatst geen cookies. Ze bewaart twee kleine items in de lokale opslag van uw browser, vermeld in de onderstaande tabel, om uw kleurthema en uw cookiekeuzes te onthouden. Beide zijn strikt noodzakelijk en bevatten geen persoonsgegevens." },
+      { "h": "Bezoekersstatistieken", "p": "We tellen bezoeken met Cloudflare Web Analytics, geleverd door Cloudflare, Inc. Het plaatst geen cookies, slaat niets op uw apparaat op en volgt u niet over websites heen. Cloudflare verwerkt technische gegevens zoals het paginaadres, de verwijzende website, de browser, het apparaattype en het land om geaggregeerde statistieken te maken." },
+      { "h": "Wat we niet gebruiken", "p": "We gebruiken geen advertentie-, tracking- of socialemediacookies. Onze lettertypen en afbeeldingen worden geleverd vanaf onze eigen website." },
+      { "h": "Websites van derden", "p": "Links naar LinkedIn, Facebook, Instagram, YouTube, kaarten of ons moederbedrijf openen andere websites. Die websites kunnen hun eigen cookies plaatsen volgens hun eigen beleid zodra u ze bezoekt." },
+      { "h": "Toekomstige wijzigingen", "p": "Als we hulpmiddelen toevoegen die cookies plaatsen, blijven die uitgeschakeld totdat u ze toestaat in de cookie-instellingen, en werken we eerst dit beleid en de onderstaande tabel bij." },
+      { "h": "Uw keuzes wijzigen", "p": "Gebruik de link “Cookie-instellingen” onderaan elke pagina om uw keuzes te bekijken of te wijzigen. U kunt lokale opslag en cookies ook wissen of blokkeren in de instellingen van uw browser; de website blijft dan werken, maar onthoudt uw kleurthema niet meer." },
+      { "h": "Contact", "p": "Vragen over dit beleid? Mail naar hello@seaneb.net. Meer informatie over hoe we met persoonsgegevens omgaan, vindt u in ons Privacybeleid." }
+    ],
+    "rows": [
+      { "name": "seaneb-theme", "type": "Lokale opslag · strikt noodzakelijk", "purpose": "Onthoudt of u een licht, donker of systeemthema hebt gekozen.", "duration": "Totdat u deze wist" },
+      { "name": "seaneb-consent", "type": "Lokale opslag · strikt noodzakelijk", "purpose": "Onthoudt uw cookiekeuzes, zodat we er niet op elke pagina opnieuw naar vragen.", "duration": "12 maanden" }
+    ]
+  },
+  "privacy": {
+    "updated": "Laatst bijgewerkt: 22 december 2026",
+    "sections": [
+      { "h": "Wie we zijn", "p": "Deze website wordt beheerd door Seaneb Technologies Pvt Ltd, F8 Madhav Arcade, Jol, Anand, Gujarat, India, voor haar divisie voor softwareontwikkeling op maat, Seaneb.Net." },
+      { "h": "Welke gegevens we verzamelen", "p": "Deze website heeft geen formulieren of accounts en plaatst geen cookies. Als u ons mailt, ontvangen we uw e-mailadres en de informatie die u zelf in uw bericht opneemt." },
+      { "h": "Bezoekersstatistieken", "p": "We gebruiken Cloudflare Web Analytics om te zien hoeveel mensen de website bezoeken en welke pagina’s nuttig zijn. Het plaatst geen cookies, stelt geen profielen op en volgt u niet over websites heen. Cloudflare verwerkt technische gegevens zoals uw IP-adres, browser, apparaattype en de pagina’s die u bezoekt om geaggregeerde statistieken te maken. Meer informatie vindt u in ons Cookiebeleid." },
+      { "h": "Hoe we uw gegevens gebruiken", "p": "We gebruiken de informatie die u stuurt alleen om u te antwoorden en om de diensten waarnaar u vraagt te bespreken of te leveren. We gebruiken bezoekersstatistieken alleen in geaggregeerde vorm om de website te verbeteren. We verkopen uw persoonsgegevens niet." },
+      { "h": "Hosting en aanbieders", "p": "De website is een statische site die wordt gehost op GitHub Pages. De hostingprovider kan technische gegevens, zoals IP-adressen in serverlogs, verwerken voor beveiliging en betrouwbaarheid. Cloudflare verwerkt bezoekersstatistieken namens ons, en gegevens kunnen buiten uw land worden verwerkt." },
+      { "h": "Uw rechten", "p": "U kunt ons vragen om persoonsgegevens die we over u bewaren in te zien, te corrigeren of te verwijderen, in overeenstemming met toepasselijke wetgeving zoals de Indiase Digital Personal Data Protection Act en de Europese AVG. Schrijf naar hello@seaneb.net." },
+      { "h": "Wijzigingen", "p": "We kunnen dit beleid bijwerken. De datum bovenaan geeft aan wanneer het voor het laatst is gewijzigd." }
+    ]
+  }
+}
